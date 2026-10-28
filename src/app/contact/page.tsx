@@ -1,50 +1,29 @@
-import type { ComponentType, ReactNode, SVGProps } from "react";
-
-import { BuildingIcon, InfoIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/icons";
+import { ContactForm } from "@/components/contact-form";
+import { InfoIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/icons";
 import { Pill, stagger } from "@/components/ui";
+import { inboxes, mailtoWithDetails, type Inbox } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Contact Us",
   description:
-    "Contact Travelo Services for bookings, account enquiries, payments, lost property, complaints or general enquiries. Call 0151 650 0000, 8am to 8pm.",
+    "Contact Travelo Services for bookings, account enquiries, payments, lost property, complaints, driver support or business enquiries across the UK, Malta and Pakistan.",
 });
 
 const { contact } = site;
 
-const cards: { label: string; icon: ComponentType<SVGProps<SVGSVGElement>>; value: ReactNode }[] = [
-  {
-    label: "Email",
-    icon: MailIcon,
-    value: (
-      <a href={`mailto:${contact.email}`} className="break-all hover:text-pink">
-        {contact.email}
-      </a>
-    ),
-  },
-  {
-    label: "Phone",
-    icon: PhoneIcon,
-    value: (
-      <a href={`tel:${contact.phoneE164}`} className="hover:text-pink">
-        {contact.phone}
-      </a>
-    ),
-  },
-  {
-    label: "Registered Address",
-    icon: MapPinIcon,
-    value: (
-      <address className="not-italic">
-        {site.name} {contact.address.postalCode},
-        <br />
-        {contact.address.country}
-      </address>
-    ),
-  },
-  { label: "Company", icon: BuildingIcon, value: site.name },
+const emailCards: { inbox: Inbox; title: string; detail: string }[] = [
+  { inbox: "support", title: "Passenger support", detail: "Bookings, payments, lost property & complaints" },
+  { inbox: "drivers", title: "Driver support", detail: "Applications, documents & driver accounts" },
+  { inbox: "info", title: "General & business", detail: "Corporate accounts, partnerships & press" },
 ];
+
+const cardClass =
+  "reveal lift flex gap-5 rounded-2xl border border-white/7 bg-[linear-gradient(180deg,#141414_0%,#0f0f0f_100%)] p-6 shadow-[0_4px_24px_rgb(0_0_0/0.35)]";
+const iconClass =
+  "flex size-11 shrink-0 items-center justify-center rounded-xl border border-maroon/27 bg-maroon/13 text-pink";
+const labelClass = "pb-1 text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/35 uppercase";
 
 export default function ContactPage() {
   return (
@@ -65,24 +44,52 @@ export default function ContactPage() {
           </p>
         </header>
 
-        <ul className="mt-16 grid gap-4 sm:grid-cols-2">
-          {cards.map(({ label, icon: Icon, value }, index) => (
-            <li
-              key={label}
-              style={stagger(index % 2)}
-              className="reveal lift flex gap-5 rounded-2xl border border-white/7 bg-[linear-gradient(180deg,#141414_0%,#0f0f0f_100%)] p-6 shadow-[0_4px_24px_rgb(0_0_0/0.35)]"
-            >
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-xl border border-maroon/27 bg-maroon/13 text-pink">
-                <Icon className="size-[22px]" />
+        <ul className="mt-16 grid gap-4 md:grid-cols-3">
+          {emailCards.map(({ inbox, title, detail }, index) => (
+            <li key={inbox} style={stagger(index)} className={`${cardClass} md:flex-col md:gap-4`}>
+              <span className={iconClass}>
+                <MailIcon className="size-[22px]" />
               </span>
               <div className="min-w-0">
-                <p className="pb-1 text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/35 uppercase">
-                  {label}
-                </p>
-                <div className="text-sm leading-[22.75px] font-semibold">{value}</div>
+                <p className={labelClass}>{title}</p>
+                <a
+                  href={mailtoWithDetails(inbox)}
+                  className="text-sm leading-[22.75px] font-semibold break-all hover:text-pink"
+                >
+                  {inboxes[inbox].address}
+                </a>
+                <p className="mt-1 text-xs leading-relaxed text-white/40">{detail}</p>
               </div>
             </li>
           ))}
+        </ul>
+
+        <ul className="mt-4 grid gap-4 sm:grid-cols-2">
+          <li style={stagger(0)} className={cardClass}>
+            <span className={iconClass}>
+              <PhoneIcon className="size-[22px]" />
+            </span>
+            <div>
+              <p className={labelClass}>Phone</p>
+              <a href={`tel:${contact.phoneE164}`} className="text-sm leading-[22.75px] font-semibold hover:text-pink">
+                {contact.phone}
+              </a>
+              <p className="mt-1 text-xs leading-relaxed text-white/40">Lines open {contact.supportHours}</p>
+            </div>
+          </li>
+          <li style={stagger(1)} className={cardClass}>
+            <span className={iconClass}>
+              <MapPinIcon className="size-[22px]" />
+            </span>
+            <div>
+              <p className={labelClass}>Registered Address</p>
+              <address className="text-sm leading-[22.75px] font-semibold not-italic">
+                {site.name} {contact.address.postalCode},
+                <br />
+                {contact.address.country}
+              </address>
+            </div>
+          </li>
         </ul>
 
         <section
@@ -98,7 +105,9 @@ export default function ContactPage() {
                 Customer Support
               </h2>
               <p className="mt-2 text-sm leading-[22.75px] text-white/50">
-                We aim to respond to all enquiries as quickly as possible.
+                We aim to respond to all enquiries as quickly as possible. When emailing us directly, please include{" "}
+                <span className="font-semibold text-white/70">your country</span> and{" "}
+                <span className="font-semibold text-white/70">booking or reference number</span> so we can help faster.
               </p>
               <p className="mt-1 text-sm leading-[22.75px] text-white/50">
                 For urgent booking enquiries, please call{" "}
@@ -109,6 +118,19 @@ export default function ContactPage() {
               </p>
             </div>
           </div>
+        </section>
+
+        <section
+          aria-labelledby="form-title"
+          className="reveal mt-8 rounded-3xl border border-white/7 bg-[linear-gradient(180deg,#141414_0%,#0e0e0e_100%)] p-6 shadow-[0_4px_24px_rgb(0_0_0/0.35)] sm:p-10"
+        >
+          <h2 id="form-title" className="text-2xl leading-8 font-extrabold">
+            Send us a message
+          </h2>
+          <p className="mt-2 mb-8 text-sm leading-relaxed text-white/45">
+            Tell us where you are and what it&apos;s about, and we&apos;ll pass it straight to the right team.
+          </p>
+          <ContactForm />
         </section>
       </div>
     </div>

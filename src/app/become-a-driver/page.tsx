@@ -1,5 +1,6 @@
 import { BigHeading, Block, ClosingCta, ContentPage, Kicker, PageTitle, Prose } from "@/components/content-page";
 import { Accent } from "@/components/ui";
+import { inboxes, mailtoWithDetails } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -121,6 +122,12 @@ export default function BecomeADriverPage() {
               <BigHeading id="ready-to-start">Ready to Start?</BigHeading>
               <p className="mt-12 max-w-[610px] text-2xl leading-[1.1] text-maroon sm:text-[32px]">
                 Join Travelo today and become part of a growing transport network.
+              </p>
+              <p className="mt-6 text-base leading-relaxed text-white/45">
+                Questions about driving with Travelo? Email{" "}
+                <a href={mailtoWithDetails("drivers")} className="font-semibold text-pink hover:underline">
+                  {inboxes.drivers.address}
+                </a>
               </p>
             </>
           }

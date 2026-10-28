@@ -11,6 +11,7 @@ import {
   XLogo,
 } from "@/components/brand-icons";
 import { LogoMark } from "@/components/site-header";
+import { inboxes, mailtoWithDetails } from "@/lib/contact";
 import { footerColumns, site } from "@/lib/site";
 
 const socialIcons = { x: XLogo, facebook: FacebookLogo, linkedin: LinkedInLogo, instagram: InstagramLogo };
@@ -81,8 +82,8 @@ export async function SiteFooter() {
 
         <ul className="mt-16 grid gap-6 rounded-2xl border border-white/6 bg-white/[0.024] p-6 text-center sm:grid-cols-3">
           <FooterContact icon={<MailLineIcon className="size-5" />} label="Email">
-            <a href={`mailto:${site.contact.footerEmail}`} className="hover:text-white">
-              {site.contact.footerEmail}
+            <a href={mailtoWithDetails("info")} className="hover:text-white">
+              {inboxes.info.address}
             </a>
           </FooterContact>
           <FooterContact icon={<PhoneLineIcon className="size-5" />} label="Phone">

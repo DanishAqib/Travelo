@@ -14,10 +14,7 @@ export const site = {
   themeColor: "#0c0c0c",
   brandColor: "#6b0f1a",
   contact: {
-    // Shown on the Contact page in the Figma design.
-    email: "traveloservices1@gmail.com",
-    // Shown in the footer in the Figma design.
-    footerEmail: "hello@traveloservices.com",
+    // Email addresses and routing live in src/lib/contact.ts (from the client's email brief).
     phone: "0151 650 0000",
     phoneE164: "+441516500000",
     supportHours: "8am to 8pm",
