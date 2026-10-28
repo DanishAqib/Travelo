@@ -1,0 +1,5164 @@
+{
+  "kind": "terms-and-conditions",
+  "version": "1.0",
+  "toc": [
+    {
+      "id": "1-introduction",
+      "text": "1. INTRODUCTION"
+    },
+    {
+      "id": "2-definitions",
+      "text": "2. DEFINITIONS"
+    },
+    {
+      "id": "3-acceptance-of-these-terms",
+      "text": "3. ACCEPTANCE OF THESE TERMS"
+    },
+    {
+      "id": "4-eligibility",
+      "text": "4. ELIGIBILITY"
+    },
+    {
+      "id": "5-user-accounts",
+      "text": "5. USER ACCOUNTS"
+    },
+    {
+      "id": "6-passenger-accounts",
+      "text": "6. PASSENGER ACCOUNTS"
+    },
+    {
+      "id": "7-driver-accounts",
+      "text": "7. DRIVER ACCOUNTS"
+    },
+    {
+      "id": "8-fleet-operators",
+      "text": "8. FLEET OPERATORS"
+    },
+    {
+      "id": "9-corporate-accounts",
+      "text": "9. CORPORATE ACCOUNTS"
+    },
+    {
+      "id": "10-identity-verification-kyc",
+      "text": "10. IDENTITY VERIFICATION (KYC)"
+    },
+    {
+      "id": "11-driver-licensing-and-regulatory-compliance",
+      "text": "11. DRIVER LICENSING AND REGULATORY COMPLIANCE"
+    },
+    {
+      "id": "12-otp-verification",
+      "text": "12. OTP VERIFICATION"
+    },
+    {
+      "id": "13-driver-bidding-system",
+      "text": "13. DRIVER BIDDING SYSTEM"
+    },
+    {
+      "id": "14-automatic-driver-allocation",
+      "text": "14. AUTOMATIC DRIVER ALLOCATION"
+    },
+    {
+      "id": "15-bookings",
+      "text": "15. BOOKINGS"
+    },
+    {
+      "id": "16-instant-bookings",
+      "text": "16. INSTANT BOOKINGS"
+    },
+    {
+      "id": "17-scheduled-bookings",
+      "text": "17. SCHEDULED BOOKINGS"
+    },
+    {
+      "id": "18-airport-transfers",
+      "text": "18. AIRPORT TRANSFERS"
+    },
+    {
+      "id": "19-fares-and-charges",
+      "text": "19. FARES AND CHARGES"
+    },
+    {
+      "id": "20-payments",
+      "text": "20. PAYMENTS"
+    },
+    {
+      "id": "21-driver-wallet-and-payouts",
+      "text": "21. DRIVER WALLET AND PAYOUTS"
+    },
+    {
+      "id": "22-commission-structure",
+      "text": "22. COMMISSION STRUCTURE"
+    },
+    {
+      "id": "23-cancellations",
+      "text": "23. CANCELLATIONS"
+    },
+    {
+      "id": "24-refunds",
+      "text": "24. REFUNDS"
+    },
+    {
+      "id": "25-promo-codes",
+      "text": "25. PROMO CODES"
+    },
+    {
+      "id": "26-referral-programme",
+      "text": "26. REFERRAL PROGRAMME"
+    },
+    {
+      "id": "27-ratings-and-reviews",
+      "text": "27. RATINGS AND REVIEWS"
+    },
+    {
+      "id": "28-customer-support",
+      "text": "28. CUSTOMER SUPPORT"
+    },
+    {
+      "id": "29-safety",
+      "text": "29. SAFETY"
+    },
+    {
+      "id": "30-panic-button",
+      "text": "30. PANIC BUTTON"
+    },
+    {
+      "id": "31-gps-tracking",
+      "text": "31. GPS TRACKING"
+    },
+    {
+      "id": "32-journey-history",
+      "text": "32. JOURNEY HISTORY"
+    },
+    {
+      "id": "33-lost-property",
+      "text": "33. LOST PROPERTY"
+    },
+    {
+      "id": "34-fraud-prevention",
+      "text": "34. FRAUD PREVENTION"
+    },
+    {
+      "id": "35-prohibited-activities",
+      "text": "35. PROHIBITED ACTIVITIES"
+    },
+    {
+      "id": "36-account-suspension-and-termination",
+      "text": "36. ACCOUNT SUSPENSION AND TERMINATION"
+    },
+    {
+      "id": "37-intellectual-property",
+      "text": "37. INTELLECTUAL PROPERTY"
+    },
+    {
+      "id": "38-privacy-and-data-protection",
+      "text": "38. PRIVACY AND DATA PROTECTION"
+    },
+    {
+      "id": "39-third-party-services",
+      "text": "39. THIRD-PARTY SERVICES"
+    },
+    {
+      "id": "40-service-availability",
+      "text": "40. SERVICE AVAILABILITY"
+    },
+    {
+      "id": "41-disclaimers",
+      "text": "41. DISCLAIMERS"
+    },
+    {
+      "id": "42-limitation-of-liability",
+      "text": "42. LIMITATION OF LIABILITY"
+    },
+    {
+      "id": "43-indemnity",
+      "text": "43. INDEMNITY"
+    },
+    {
+      "id": "44-force-majeure",
+      "text": "44. FORCE MAJEURE"
+    },
+    {
+      "id": "45-complaints",
+      "text": "45. COMPLAINTS"
+    },
+    {
+      "id": "46-dispute-resolution",
+      "text": "46. DISPUTE RESOLUTION"
+    },
+    {
+      "id": "47-governing-law-and-jurisdiction",
+      "text": "47. GOVERNING LAW AND JURISDICTION"
+    },
+    {
+      "id": "48-electronic-communications",
+      "text": "48. ELECTRONIC COMMUNICATIONS"
+    },
+    {
+      "id": "49-changes-to-these-terms",
+      "text": "49. CHANGES TO THESE TERMS"
+    },
+    {
+      "id": "50-assignment",
+      "text": "50. ASSIGNMENT"
+    },
+    {
+      "id": "51-severability",
+      "text": "51. SEVERABILITY"
+    },
+    {
+      "id": "52-waiver",
+      "text": "52. WAIVER"
+    },
+    {
+      "id": "53-entire-agreement",
+      "text": "53. ENTIRE AGREEMENT"
+    },
+    {
+      "id": "54-no-partnership-or-agency",
+      "text": "54. NO PARTNERSHIP OR AGENCY"
+    },
+    {
+      "id": "55-third-party-rights",
+      "text": "55. THIRD-PARTY RIGHTS"
+    },
+    {
+      "id": "56-notices",
+      "text": "56. NOTICES"
+    },
+    {
+      "id": "57-language",
+      "text": "57. LANGUAGE"
+    },
+    {
+      "id": "58-contact-information",
+      "text": "58. CONTACT INFORMATION"
+    },
+    {
+      "id": "59-effective-date-and-version",
+      "text": "59. EFFECTIVE DATE AND VERSION"
+    },
+    {
+      "id": "website-and-mobile-application-publication",
+      "text": "Website And Mobile Application Publication"
+    },
+    {
+      "id": "regulatory-compliance",
+      "text": "Regulatory Compliance"
+    },
+    {
+      "id": "interpretation",
+      "text": "Interpretation"
+    },
+    {
+      "id": "final-legal-statement",
+      "text": "Final Legal Statement"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "title",
+      "text": "TRAVELO SERVICES"
+    },
+    {
+      "type": "title",
+      "text": "TERMS AND CONDITIONS"
+    },
+    {
+      "type": "p",
+      "text": "Version: 1.0"
+    },
+    {
+      "type": "p",
+      "text": "Effective Date: {{date}}"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "1. INTRODUCTION",
+      "id": "1-introduction"
+    },
+    {
+      "type": "h3",
+      "text": "1.1 Agreement",
+      "id": "1-1-agreement"
+    },
+    {
+      "type": "p",
+      "text": "These Terms and Conditions (“Terms”) constitute a legally binding agreement between Travelo Services (“Travelo Services”, “Company”, “we”, “our”, or “us”) and every individual or organisation accessing or using our website, mobile applications, booking platform or related services (collectively, the “Platform”)."
+    },
+    {
+      "type": "p",
+      "text": "By accessing, registering for, downloading, installing or using the Platform, you acknowledge that you have read, understood and agree to be legally bound by these Terms together with any policies incorporated by reference."
+    },
+    {
+      "type": "p",
+      "text": "If you do not agree to these Terms, you must not access or use the Platform."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "1.2 Company Details",
+      "id": "1-2-company-details"
+    },
+    {
+      "type": "p",
+      "text": "Company Name:"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services"
+    },
+    {
+      "type": "p",
+      "text": "Registered Address:"
+    },
+    {
+      "type": "p",
+      "text": "CH49 4XL, United Kingdom"
+    },
+    {
+      "type": "p",
+      "text": "Website:"
+    },
+    {
+      "type": "p",
+      "text": "https://traveloservices.com"
+    },
+    {
+      "type": "p",
+      "text": "Support Email:"
+    },
+    {
+      "type": "p",
+      "text": "traveloservices1@gmail.com"
+    },
+    {
+      "type": "p",
+      "text": "Support Telephone:"
+    },
+    {
+      "type": "p",
+      "text": "0151 650 0000"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "1.3 Nature of the Platform",
+      "id": "1-3-nature-of-the-platform"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services operates an online technology platform which enables passengers to connect with licensed private hire drivers, taxi drivers, fleet operators and transportation providers."
+    },
+    {
+      "type": "p",
+      "text": "Unless expressly stated otherwise by applicable law, Travelo Services is not itself a transport provider and does not ordinarily provide transportation services."
+    },
+    {
+      "type": "p",
+      "text": "Transportation services are provided by independent licensed drivers or licensed fleet operators who use the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services provides technology services including booking management, payment processing, driver allocation, communications, customer support, fraud prevention and related digital services."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "1.4 Territorial Scope",
+      "id": "1-4-territorial-scope"
+    },
+    {
+      "type": "p",
+      "text": "The Platform is designed to support operations in multiple jurisdictions, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "United Kingdom"
+        },
+        {
+          "text": "Malta"
+        },
+        {
+          "text": "Pakistan"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for ensuring that their use of the Platform complies with the laws applicable within their jurisdiction."
+    },
+    {
+      "type": "p",
+      "text": "Where local legislation imposes mandatory legal rights or obligations, those rights shall prevail over any inconsistent provision of these Terms to the extent required by law."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "2. DEFINITIONS",
+      "id": "2-definitions"
+    },
+    {
+      "type": "p",
+      "text": "For the purposes of these Terms:"
+    },
+    {
+      "type": "p",
+      "text": "“Account” means a registered user profile on the Platform."
+    },
+    {
+      "type": "p",
+      "text": "“Additional Stop” means any extra destination added to a journey after booking or during travel."
+    },
+    {
+      "type": "p",
+      "text": "“Applicable Law” means all legislation, regulations, licensing conditions and statutory requirements applicable within the relevant jurisdiction."
+    },
+    {
+      "type": "p",
+      "text": "“Booking” means any transport request made through the Platform."
+    },
+    {
+      "type": "p",
+      "text": "“Business Customer” means any corporate customer, organisation or commercial account holder."
+    },
+    {
+      "type": "p",
+      "text": "“Cancellation Fee” means a fee payable following cancellation in accordance with these Terms."
+    },
+    {
+      "type": "p",
+      "text": "“Card Pre-authorisation” means a temporary authorisation placed on a payment card to verify payment capability before or during a journey."
+    },
+    {
+      "type": "p",
+      "text": "“Digital Wallet” means the electronic wallet operated through the Platform."
+    },
+    {
+      "type": "p",
+      "text": "“Driver” means any licensed transportation provider registered on the Platform."
+    },
+    {
+      "type": "p",
+      "text": "“Driver Wallet” means the electronic account through which earnings, deductions, commissions and payouts are recorded."
+    },
+    {
+      "type": "p",
+      "text": "“Fleet Operator” means an organisation managing multiple Drivers through the Platform."
+    },
+    {
+      "type": "p",
+      "text": "“Journey Fare” means the transportation fare excluding tolls, parking charges, tunnel charges, governmental fees and other approved third-party charges."
+    },
+    {
+      "type": "p",
+      "text": "“OTP” means a one-time verification code."
+    },
+    {
+      "type": "p",
+      "text": "“Passenger” means a customer requesting transportation services."
+    },
+    {
+      "type": "p",
+      "text": "“Platform” means all Travelo Services websites, mobile applications, APIs, software and related systems."
+    },
+    {
+      "type": "p",
+      "text": "“Payout” means payment of Driver earnings after deductions permitted under these Terms."
+    },
+    {
+      "type": "p",
+      "text": "“Waiting Time” means chargeable time after the free waiting period has expired."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "3. ACCEPTANCE OF THESE TERMS",
+      "id": "3-acceptance-of-these-terms"
+    },
+    {
+      "type": "p",
+      "text": "By creating an Account, accessing the Platform, requesting a Booking, accepting a Booking, receiving transportation services or otherwise using the Platform, you agree that these Terms form a legally binding contract between you and Travelo Services."
+    },
+    {
+      "type": "p",
+      "text": "You represent and warrant that:"
+    },
+    {
+      "type": "list",
+      "alpha": true,
+      "items": [
+        {
+          "text": "you have legal capacity to enter into contracts;",
+          "marker": "a"
+        },
+        {
+          "text": "all information supplied by you is accurate and complete;",
+          "marker": "b"
+        },
+        {
+          "text": "you will promptly update any information that becomes inaccurate;",
+          "marker": "c"
+        },
+        {
+          "text": "you will comply with all applicable laws and these Terms;",
+          "marker": "d"
+        },
+        {
+          "text": "you will use the Platform only for lawful purposes.",
+          "marker": "e"
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you are acting on behalf of a company, partnership or other legal entity, you warrant that you have authority to bind that entity to these Terms."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "4. ELIGIBILITY",
+      "id": "4-eligibility"
+    },
+    {
+      "type": "p",
+      "text": "To use the Platform, users must satisfy all applicable eligibility requirements."
+    },
+    {
+      "type": "p",
+      "text": "Passengers must be legally capable of entering contracts under applicable law."
+    },
+    {
+      "type": "p",
+      "text": "Drivers must satisfy all licensing, insurance, regulatory, vehicle and identity verification requirements applicable in the jurisdiction where they operate."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to refuse registration or suspend access where eligibility requirements are not met."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "5. USER ACCOUNTS",
+      "id": "5-user-accounts"
+    },
+    {
+      "type": "h3",
+      "text": "5.1 Registration",
+      "id": "5-1-registration"
+    },
+    {
+      "type": "p",
+      "text": "Users may register through the website or mobile application."
+    },
+    {
+      "type": "p",
+      "text": "Registration may require:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "full legal name;"
+        },
+        {
+          "text": "email address;"
+        },
+        {
+          "text": "mobile telephone number;"
+        },
+        {
+          "text": "verification code (OTP);"
+        },
+        {
+          "text": "payment information where applicable; and"
+        },
+        {
+          "text": "compliance."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "any additional information reasonably required for verification or regulatory"
+    },
+    {
+      "type": "p",
+      "text": "Users must provide truthful, complete and current information."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "5.2 Account Security",
+      "id": "5-2-account-security"
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for maintaining the confidentiality of their login credentials."
+    },
+    {
+      "type": "p",
+      "text": "Users must immediately notify Travelo Services if they suspect unauthorised access or compromise of their Account."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may suspend access pending investigation where security concerns arise."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "5.3 Multiple Accounts",
+      "id": "5-3-multiple-accounts"
+    },
+    {
+      "type": "p",
+      "text": "Users must not create multiple Accounts for fraudulent, deceptive or abusive purposes."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may merge, suspend or permanently close duplicate Accounts where reasonably necessary to protect the integrity of the Platform."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "5.4 Account Suspension",
+      "id": "5-4-account-suspension"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may suspend or terminate any Account immediately where it reasonably believes that:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "these Terms have been breached;"
+        },
+        {
+          "text": "fraudulent activity has occurred;"
+        },
+        {
+          "text": "identity verification fails;"
+        },
+        {
+          "text": "payment fraud is suspected;"
+        },
+        {
+          "text": "regulatory requirements require suspension;"
+        },
+        {
+          "text": "continued access presents safety, security or legal risks."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Suspension may remain in effect until all investigations have concluded."
+    },
+    {
+      "type": "h2",
+      "text": "6. PASSENGER ACCOUNTS",
+      "id": "6-passenger-accounts"
+    },
+    {
+      "type": "h3",
+      "text": "6.1 Passenger Responsibilities",
+      "id": "6-1-passenger-responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Passengers must use the Platform lawfully, honestly and in accordance with these Terms. Each Passenger is responsible for ensuring that all booking details provided are accurate, including pickup location, destination, contact details and any special requirements."
+    },
+    {
+      "type": "p",
+      "text": "Passengers must ensure they are present at the agreed pickup location at the scheduled time unless otherwise agreed with the Driver."
+    },
+    {
+      "type": "h3",
+      "text": "6.2 Accurate Information",
+      "id": "6-2-accurate-information"
+    },
+    {
+      "type": "p",
+      "text": "Passengers are responsible for providing complete and accurate information. Travelo Services and Drivers shall not be liable for delays, additional charges or failed journeys arising from incorrect booking information supplied by the Passenger."
+    },
+    {
+      "type": "h3",
+      "text": "6.3 Conduct",
+      "id": "6-3-conduct"
+    },
+    {
+      "type": "p",
+      "text": "Passengers must behave respectfully towards Drivers, customer support personnel and other users."
+    },
+    {
+      "type": "p",
+      "text": "Passengers must not:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "threaten, harass or abuse Drivers;"
+        },
+        {
+          "text": "discriminate against any individual;"
+        },
+        {
+          "text": "damage any vehicle;"
+        },
+        {
+          "text": "smoke or vape where prohibited;"
+        },
+        {
+          "text": "consume illegal drugs;"
+        },
+        {
+          "text": "transport illegal items;"
+        },
+        {
+          "text": "interfere with vehicle safety equipment;"
+        },
+        {
+          "text": "encourage Drivers to breach licensing or traffic laws."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Drivers may refuse or terminate a journey where Passenger conduct presents a safety risk or breaches these Terms."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "7. DRIVER ACCOUNTS",
+      "id": "7-driver-accounts"
+    },
+    {
+      "type": "h3",
+      "text": "7.1 Independent Contractor Status",
+      "id": "7-1-independent-contractor-status"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise required by applicable law, Drivers using the Platform operate as independent transportation providers and not as employees, workers, agents, partners or representatives of Travelo Services."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms creates an employment relationship between Travelo Services and any Driver."
+    },
+    {
+      "type": "h3",
+      "text": "7.2 Driver Eligibility",
+      "id": "7-2-driver-eligibility"
+    },
+    {
+      "type": "p",
+      "text": "Drivers must maintain throughout their use of the Platform:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "all licences required by law;"
+        },
+        {
+          "text": "valid private hire or taxi licences where applicable;"
+        },
+        {
+          "text": "valid driving licence;"
+        },
+        {
+          "text": "appropriate vehicle insurance;"
+        },
+        {
+          "text": "roadworthy vehicle;"
+        },
+        {
+          "text": "applicable vehicle inspections;"
+        },
+        {
+          "text": "regulatory approvals;"
+        },
+        {
+          "text": "right to work where required."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Drivers are solely responsible for maintaining these requirements."
+    },
+    {
+      "type": "h3",
+      "text": "7.3 Driver Obligations",
+      "id": "7-3-driver-obligations"
+    },
+    {
+      "type": "p",
+      "text": "Drivers agree to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "provide transportation professionally;"
+        },
+        {
+          "text": "comply with applicable laws;"
+        },
+        {
+          "text": "maintain courteous behaviour;"
+        },
+        {
+          "text": "keep vehicles clean and safe;"
+        },
+        {
+          "text": "maintain valid insurance;"
+        },
+        {
+          "text": "maintain required licences;"
+        },
+        {
+          "text": "arrive promptly where reasonably possible;"
+        },
+        {
+          "text": "notify Passengers of significant delays;"
+        },
+        {
+          "text": "comply with Platform safety policies."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "7.4 Driver Availability",
+      "id": "7-4-driver-availability"
+    },
+    {
+      "type": "p",
+      "text": "Drivers control when they make themselves available to receive Booking requests. Travelo Services does not guarantee any minimum level of work, income or Booking volume."
+    },
+    {
+      "type": "h3",
+      "text": "7.5 Driver Wallet",
+      "id": "7-5-driver-wallet"
+    },
+    {
+      "type": "p",
+      "text": "Each Driver shall have a Driver Wallet recording:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "journey earnings;"
+        },
+        {
+          "text": "commissions;"
+        },
+        {
+          "text": "adjustments;"
+        },
+        {
+          "text": "incentives;"
+        },
+        {
+          "text": "bonuses;"
+        },
+        {
+          "text": "refunds;"
+        },
+        {
+          "text": "deductions authorised under these Terms;"
+        },
+        {
+          "text": "payout history."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Driver Wallet balances do not constitute bank deposits and do not earn interest."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "8. FLEET OPERATORS",
+      "id": "8-fleet-operators"
+    },
+    {
+      "type": "h3",
+      "text": "8.1 Fleet Registration",
+      "id": "8-1-fleet-registration"
+    },
+    {
+      "type": "p",
+      "text": "Fleet Operators may register multiple Drivers and vehicles subject to approval by Travelo Services."
+    },
+    {
+      "type": "p",
+      "text": "Fleet Operators are responsible for ensuring all Drivers satisfy legal, licensing and regulatory requirements."
+    },
+    {
+      "type": "h3",
+      "text": "8.2 Responsibility",
+      "id": "8-2-responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Fleet Operators remain responsible for:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Driver compliance;"
+        },
+        {
+          "text": "vehicle compliance;"
+        },
+        {
+          "text": "insurance;"
+        },
+        {
+          "text": "licence validity;"
+        },
+        {
+          "text": "regulatory obligations;"
+        },
+        {
+          "text": "payment obligations where applicable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may suspend individual Drivers without suspending the Fleet Operator, or suspend an entire fleet where necessary."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "9. CORPORATE ACCOUNTS",
+      "id": "9-corporate-accounts"
+    },
+    {
+      "type": "h3",
+      "text": "9.1 Business Accounts",
+      "id": "9-1-business-accounts"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may offer Corporate Accounts to businesses and organisations."
+    },
+    {
+      "type": "p",
+      "text": "Corporate Accounts may include:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "centralised billing;"
+        },
+        {
+          "text": "multiple authorised users;"
+        },
+        {
+          "text": "booking management;"
+        },
+        {
+          "text": "expense reporting;"
+        },
+        {
+          "text": "monthly invoicing (where agreed);"
+        },
+        {
+          "text": "account managers;"
+        },
+        {
+          "text": "customised payment arrangements."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "9.2 Authorised Users",
+      "id": "9-2-authorised-users"
+    },
+    {
+      "type": "p",
+      "text": "Corporate Account holders are responsible for all activity carried out by their authorised users."
+    },
+    {
+      "type": "h3",
+      "text": "9.3 Payment Responsibility",
+      "id": "9-3-payment-responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise agreed in writing, the Corporate Account holder remains liable for all charges incurred through its account."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "10. IDENTITY VERIFICATION (KYC)",
+      "id": "10-identity-verification-kyc"
+    },
+    {
+      "type": "h3",
+      "text": "10.1 Verification",
+      "id": "10-1-verification"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may require identity verification before allowing access to certain Platform features."
+    },
+    {
+      "type": "p",
+      "text": "Verification may include:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "government-issued identification;"
+        },
+        {
+          "text": "proof of address;"
+        },
+        {
+          "text": "selfie verification;"
+        },
+        {
+          "text": "licence verification;"
+        },
+        {
+          "text": "biometric verification where permitted by law;"
+        },
+        {
+          "text": "database checks;"
+        },
+        {
+          "text": "fraud prevention checks."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "10.2 Ongoing Verification",
+      "id": "10-2-ongoing-verification"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may require additional verification at any time where reasonably necessary to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "prevent fraud;"
+        },
+        {
+          "text": "comply with legal obligations;"
+        },
+        {
+          "text": "protect Platform security;"
+        },
+        {
+          "text": "investigate suspicious activity."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Failure to complete verification may result in suspension or termination."
+    },
+    {
+      "type": "h3",
+      "text": "10.3 False Information",
+      "id": "10-3-false-information"
+    },
+    {
+      "type": "p",
+      "text": "Providing false, misleading or fraudulent information constitutes a material breach of these Terms and may result in immediate account termination, reporting to relevant authorities and legal action."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "11. DRIVER LICENSING AND REGULATORY COMPLIANCE",
+      "id": "11-driver-licensing-and-regulatory-compliance"
+    },
+    {
+      "type": "p",
+      "text": "Drivers warrant that they:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "hold all legally required licences;"
+        },
+        {
+          "text": "comply with licensing authority requirements;"
+        },
+        {
+          "text": "maintain valid insurance;"
+        },
+        {
+          "text": "comply with applicable road traffic legislation;"
+        },
+        {
+          "text": "maintain vehicle safety standards;"
+        },
+        {
+          "text": "operate."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "satisfy all regulatory obligations applicable in the jurisdiction in which they"
+    },
+    {
+      "type": "p",
+      "text": "Drivers must immediately notify Travelo Services of:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "licence suspension;"
+        },
+        {
+          "text": "licence expiry;"
+        },
+        {
+          "text": "licence revocation;"
+        },
+        {
+          "text": "criminal investigations affecting licensing;"
+        },
+        {
+          "text": "insurance cancellation;"
+        },
+        {
+          "text": "vehicle safety failures;"
+        },
+        {
+          "text": "regulatory enforcement action."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to suspend Driver access pending verification of continued compliance."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "12. OTP VERIFICATION",
+      "id": "12-otp-verification"
+    },
+    {
+      "type": "h3",
+      "text": "12.1 Account Verification",
+      "id": "12-1-account-verification"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may require One-Time Password (OTP) verification during:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "registration;"
+        },
+        {
+          "text": "login;"
+        },
+        {
+          "text": "password recovery;"
+        },
+        {
+          "text": "payment verification;"
+        },
+        {
+          "text": "Booking confirmation;"
+        },
+        {
+          "text": "security verification."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "12.2 Journey Verification",
+      "id": "12-2-journey-verification"
+    },
+    {
+      "type": "p",
+      "text": "Where enabled, Passengers may be required to provide an OTP to the Driver before the journey commences."
+    },
+    {
+      "type": "p",
+      "text": "Drivers should not begin the journey until the correct OTP has been entered into the Platform unless otherwise authorised by Travelo Services."
+    },
+    {
+      "type": "h3",
+      "text": "12.3 Security",
+      "id": "12-3-security"
+    },
+    {
+      "type": "p",
+      "text": "OTP codes:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "are confidential;"
+        },
+        {
+          "text": "must not be shared;"
+        },
+        {
+          "text": "expire automatically after a limited period;"
+        },
+        {
+          "text": "may only be used once."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services shall not be responsible for losses arising from users voluntarily disclosing OTP codes to third parties."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "13. DRIVER BIDDING SYSTEM",
+      "id": "13-driver-bidding-system"
+    },
+    {
+      "type": "h3",
+      "text": "13.1 Overview",
+      "id": "13-1-overview"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may operate a Driver Bidding System whereby eligible Drivers are invited to submit bids for available Booking requests."
+    },
+    {
+      "type": "p",
+      "text": "Passengers may receive one or more bid offers from Drivers and may select their preferred Driver based on factors such as proposed fare, estimated arrival time, vehicle type, driver rating or other information displayed within the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not guarantee that any minimum or maximum number of bids will be received for a Booking request."
+    },
+    {
+      "type": "h3",
+      "text": "13.2 Passenger Choice",
+      "id": "13-2-passenger-choice"
+    },
+    {
+      "type": "p",
+      "text": "Where the Driver Bidding System is available, the Passenger may:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "accept a Driver’s bid;"
+        },
+        {
+          "text": "reject all bids;"
+        },
+        {
+          "text": "allow the Booking request to expire; or"
+        },
+        {
+          "text": "choose another option offered by the Platform, including automatic driver allocation where available."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Acceptance of a bid creates a Booking between the Passenger and the selected Driver, subject to these Terms."
+    },
+    {
+      "type": "h3",
+      "text": "13.3 Driver Responsibilities",
+      "id": "13-3-driver-responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Drivers submitting bids must ensure that:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "the bid amount is genuine and intended to be honoured;"
+        },
+        {
+          "text": "they are available to complete the requested journey;"
+        },
+        {
+          "text": "the estimated arrival time is reasonable;"
+        },
+        {
+          "text": "they do not submit misleading, fraudulent or manipulative bids."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Repeated submission of false bids or failure to honour accepted bids may result in suspension or termination of Driver access."
+    },
+    {
+      "type": "h3",
+      "text": "13.4 Platform Discretion",
+      "id": "13-4-platform-discretion"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "determine which Drivers receive bidding opportunities;"
+        },
+        {
+          "text": "limit the number of bids shown to Passengers;"
+        },
+        {
+          "text": "remove bids that appear fraudulent or abusive;"
+        },
+        {
+          "text": "suspend bidding privileges where misuse is suspected; and"
+        },
+        {
+          "text": "modify or discontinue the Driver Bidding System at any time."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Driver Bidding System is a feature of the Platform and does not guarantee work, income or Booking opportunities for any Driver."
+    },
+    {
+      "type": "h2",
+      "text": "14. AUTOMATIC DRIVER ALLOCATION",
+      "id": "14-automatic-driver-allocation"
+    },
+    {
+      "type": "h3",
+      "text": "14.1 Automatic Allocation",
+      "id": "14-1-automatic-allocation"
+    },
+    {
+      "type": "p",
+      "text": "Where the Driver Bidding System is unavailable, declined, expires, or is not selected by the Passenger, Travelo Services may automatically allocate the Booking to an available Driver using the Platform’s allocation system."
+    },
+    {
+      "type": "p",
+      "text": "The allocation algorithm may consider factors including, but not limited to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Driver proximity to the pickup location;"
+        },
+        {
+          "text": "Estimated arrival time;"
+        },
+        {
+          "text": "Vehicle type and capacity;"
+        },
+        {
+          "text": "Driver availability;"
+        },
+        {
+          "text": "Driver acceptance history;"
+        },
+        {
+          "text": "Driver ratings and service quality;"
+        },
+        {
+          "text": "Regulatory or licensing restrictions;"
+        },
+        {
+          "text": "Safety considerations; and"
+        },
+        {
+          "text": "Other operational criteria determined by Travelo Services."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Automatic allocation does not guarantee the availability of a Driver or the completion of a Booking."
+    },
+    {
+      "type": "h3",
+      "text": "14.2 Reallocation",
+      "id": "14-2-reallocation"
+    },
+    {
+      "type": "p",
+      "text": "If an allocated Driver cancels, becomes unavailable, or cannot complete the Booking, Travelo Services may attempt to reallocate the Booking to another eligible Driver. Reallocation is subject to Driver availability and cannot be guaranteed."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "15. BOOKINGS",
+      "id": "15-bookings"
+    },
+    {
+      "type": "h3",
+      "text": "15.1 Booking Request",
+      "id": "15-1-booking-request"
+    },
+    {
+      "type": "p",
+      "text": "A Passenger may request transportation through the Platform by providing the required journey information, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Pickup location;"
+        },
+        {
+          "text": "Destination;"
+        },
+        {
+          "text": "Number of passengers (where applicable);"
+        },
+        {
+          "text": "Vehicle preference (if available);"
+        },
+        {
+          "text": "Date and time of travel;"
+        },
+        {
+          "text": "Additional stops (if any); and"
+        },
+        {
+          "text": "Any special instructions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Submission of a Booking request does not guarantee acceptance by a Driver."
+    },
+    {
+      "type": "h3",
+      "text": "15.2 Booking Confirmation",
+      "id": "15-2-booking-confirmation"
+    },
+    {
+      "type": "p",
+      "text": "A Booking is confirmed only when:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "A Driver accepts the Booking through the bidding system;"
+        },
+        {
+          "text": "A Driver is automatically allocated and accepts the Booking; or"
+        },
+        {
+          "text": "The Platform confirms that a Driver has been assigned."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Until confirmation, Travelo Services is under no obligation to provide transportation services."
+    },
+    {
+      "type": "h3",
+      "text": "15.3 Passenger Responsibilities",
+      "id": "15-3-passenger-responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Passengers must:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Be ready at the agreed pickup location;"
+        },
+        {
+          "text": "Ensure that the pickup location is safe and accessible;"
+        },
+        {
+          "text": "Provide accurate contact information;"
+        },
+        {
+          "text": "Respond promptly to Driver communications where necessary."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Failure to comply may result in cancellation fees or additional charges."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "16. INSTANT BOOKINGS",
+      "id": "16-instant-bookings"
+    },
+    {
+      "type": "p",
+      "text": "Instant Bookings are requests for transportation to commence as soon as reasonably possible."
+    },
+    {
+      "type": "p",
+      "text": "Estimated arrival times displayed within the Platform are estimates only and may vary due to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Traffic conditions;"
+        },
+        {
+          "text": "Weather;"
+        },
+        {
+          "text": "Road closures;"
+        },
+        {
+          "text": "Driver availability;"
+        },
+        {
+          "text": "Events beyond reasonable control."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not guarantee that a Driver will arrive within any estimated timeframe."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "17. SCHEDULED BOOKINGS",
+      "id": "17-scheduled-bookings"
+    },
+    {
+      "type": "h3",
+      "text": "17.1 Advance Reservations",
+      "id": "17-1-advance-reservations"
+    },
+    {
+      "type": "p",
+      "text": "Passengers may schedule Bookings for a future date and time."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services will use reasonable efforts to allocate a Driver before the scheduled pickup time but cannot guarantee Driver availability."
+    },
+    {
+      "type": "h3",
+      "text": "17.2 Passenger Responsibility",
+      "id": "17-2-passenger-responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Passengers must ensure that:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Booking details remain accurate;"
+        },
+        {
+          "text": "Any amendments are made before the applicable cut-off time;"
+        },
+        {
+          "text": "Contact information remains current."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "17.3 Changes",
+      "id": "17-3-changes"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to contact Passengers regarding changes affecting scheduled Bookings, including Driver substitutions where reasonably necessary."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "18. AIRPORT TRANSFERS",
+      "id": "18-airport-transfers"
+    },
+    {
+      "type": "h3",
+      "text": "18.1 Flight Information",
+      "id": "18-1-flight-information"
+    },
+    {
+      "type": "p",
+      "text": "Passengers using airport transfer services should provide accurate:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Flight number;"
+        },
+        {
+          "text": "Airline;"
+        },
+        {
+          "text": "Scheduled arrival time;"
+        },
+        {
+          "text": "Terminal (where known)."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Failure to provide accurate flight information may affect Driver waiting times and additional charges."
+    },
+    {
+      "type": "h3",
+      "text": "18.2 Flight Monitoring",
+      "id": "18-2-flight-monitoring"
+    },
+    {
+      "type": "p",
+      "text": "Where available, Travelo Services or the Driver may monitor publicly available flight information for operational purposes. Flight monitoring is provided on a reasonable efforts basis only and may not reflect real-time changes."
+    },
+    {
+      "type": "p",
+      "text": "Passengers remain responsible for informing Travelo Services or the Driver of material changes to their travel plans."
+    },
+    {
+      "type": "h3",
+      "text": "18.3 Airport Charges",
+      "id": "18-3-airport-charges"
+    },
+    {
+      "type": "p",
+      "text": "Airport pickup charges, airport access fees, parking charges and similar third-party charges may be added to the final fare where applicable."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "19. FARES AND CHARGES",
+      "id": "19-fares-and-charges"
+    },
+    {
+      "type": "h3",
+      "text": "19.1 Fare Calculation",
+      "id": "19-1-fare-calculation"
+    },
+    {
+      "type": "p",
+      "text": "Journey fares may be determined by one or more of the following:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Driver bid accepted by the Passenger;"
+        },
+        {
+          "text": "Platform-generated pricing;"
+        },
+        {
+          "text": "Distance travelled;"
+        },
+        {
+          "text": "Journey duration;"
+        },
+        {
+          "text": "Waiting time;"
+        },
+        {
+          "text": "Additional stops;"
+        },
+        {
+          "text": "Time of day;"
+        },
+        {
+          "text": "Demand levels;"
+        },
+        {
+          "text": "Applicable taxes or regulatory charges."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Estimated fares displayed before a Booking are estimates unless expressly stated to be fixed."
+    },
+    {
+      "type": "h3",
+      "text": "19.2 Dynamic Pricing",
+      "id": "19-2-dynamic-pricing"
+    },
+    {
+      "type": "p",
+      "text": "Prices may increase during periods of high demand, adverse weather, major events, traffic disruption or limited Driver availability."
+    },
+    {
+      "type": "p",
+      "text": "The Passenger will be shown the applicable fare or pricing method before confirming the Booking where reasonably practicable."
+    },
+    {
+      "type": "h3",
+      "text": "19.3 Waiting Time Charges",
+      "id": "19-3-waiting-time-charges"
+    },
+    {
+      "type": "p",
+      "text": "A reasonable complimentary waiting period may be provided before waiting time charges begin. The duration of any complimentary waiting period may vary depending on the type of Booking."
+    },
+    {
+      "type": "p",
+      "text": "Once the complimentary waiting period has expired, waiting time charges may accrue at the applicable rate until the journey commences or the Booking is cancelled."
+    },
+    {
+      "type": "p",
+      "text": "Waiting time charges form part of the Journey Fare for commission purposes."
+    },
+    {
+      "type": "h3",
+      "text": "19.4 Additional Stops",
+      "id": "19-4-additional-stops"
+    },
+    {
+      "type": "p",
+      "text": "Passengers may request one or more additional stops before or during the journey, subject to Driver agreement."
+    },
+    {
+      "type": "p",
+      "text": "Additional stop charges will be added to the Journey Fare where applicable."
+    },
+    {
+      "type": "p",
+      "text": "Additional stop charges form part of the Journey Fare for commission purposes."
+    },
+    {
+      "type": "h3",
+      "text": "19.5 Third-Party Charges",
+      "id": "19-5-third-party-charges"
+    },
+    {
+      "type": "p",
+      "text": "Certain charges may be incurred during a journey that are payable to third parties, including but not limited to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Toll charges;"
+        },
+        {
+          "text": "Parking charges;"
+        },
+        {
+          "text": "Tunnel charges;"
+        },
+        {
+          "text": "Congestion or environmental charges;"
+        },
+        {
+          "text": "Airport access fees;"
+        },
+        {
+          "text": "Government-imposed fees;"
+        },
+        {
+          "text": "Other approved third-party charges."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These charges may be passed directly to the Passenger where applicable."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "20. PAYMENTS",
+      "id": "20-payments"
+    },
+    {
+      "type": "h3",
+      "text": "20.1 Accepted Payment Methods",
+      "id": "20-1-accepted-payment-methods"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may accept one or more of the following payment methods:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Credit Cards;"
+        },
+        {
+          "text": "Debit Cards;"
+        },
+        {
+          "text": "Apple Pay;"
+        },
+        {
+          "text": "Google Pay;"
+        },
+        {
+          "text": "Digital Wallet;"
+        },
+        {
+          "text": "Driver Wallet (where applicable);"
+        },
+        {
+          "text": "Cash (where permitted); and"
+        },
+        {
+          "text": "Other payment methods introduced by Travelo Services from time to time."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Availability of payment methods may vary by jurisdiction."
+    },
+    {
+      "type": "h3",
+      "text": "20.2 Stripe Card Pre-authorisation",
+      "id": "20-2-stripe-card-pre-authorisation"
+    },
+    {
+      "type": "p",
+      "text": "To reduce payment failures and protect Drivers, Travelo Services may place a temporary preauthorisation on a Passenger’s payment card before the commencement of a journey."
+    },
+    {
+      "type": "p",
+      "text": "The pre-authorisation is not an immediate charge and is used to verify that sufficient funds or credit are available."
+    },
+    {
+      "type": "p",
+      "text": "Where additional costs arise during the journey, including waiting time or approved additional stops, Travelo Services may increase or refresh the pre-authorisation amount where supported by the payment provider and applicable law."
+    },
+    {
+      "type": "p",
+      "text": "Following completion of the journey, the final authorised amount may be captured up to the total amount properly payable by the Passenger."
+    },
+    {
+      "type": "p",
+      "text": "If the final fare is lower than the authorised amount, any unused portion of the authorisation will be released in accordance with the policies of the Passenger’s card issuer or payment provider."
+    },
+    {
+      "type": "p",
+      "text": "If pre-authorisation cannot be obtained or maintained, Travelo Services reserves the right to refuse, suspend or terminate the Booking."
+    },
+    {
+      "type": "h3",
+      "text": "20.3 Payment Processing",
+      "id": "20-3-payment-processing"
+    },
+    {
+      "type": "p",
+      "text": "Payments are processed through secure third-party payment providers."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not store complete payment card details except where permitted by applicable law and required for operational purposes."
+    },
+    {
+      "type": "h3",
+      "text": "20.4 Failed Payments",
+      "id": "20-4-failed-payments"
+    },
+    {
+      "type": "p",
+      "text": "If a payment fails, Travelo Services may:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Retry the payment;"
+        },
+        {
+          "text": "Request an alternative payment method;"
+        },
+        {
+          "text": "Suspend the Passenger’s Account;"
+        },
+        {
+          "text": "Restrict future Bookings;"
+        },
+        {
+          "text": "Recover outstanding amounts through lawful means."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Passengers remain responsible for all valid charges incurred through their Account."
+    },
+    {
+      "type": "h3",
+      "text": "20.5 Digital Wallet",
+      "id": "20-5-digital-wallet"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may provide a Digital Wallet that allows Passengers to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Store available credit;"
+        },
+        {
+          "text": "Receive refunds;"
+        },
+        {
+          "text": "Redeem promotional credits;"
+        },
+        {
+          "text": "Pay for eligible Bookings."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Digital Wallet balances:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Have no cash value unless required by law;"
+        },
+        {
+          "text": "Are non-transferable unless expressly authorised;"
+        },
+        {
+          "text": "May expire where permitted by applicable law and the applicable promotion;"
+        },
+        {
+          "text": "May be forfeited if obtained fraudulently or in breach of these Terms."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to adjust or remove Digital Wallet balances where necessary to correct errors, process refunds, prevent fraud or comply with legal obligations."
+    },
+    {
+      "type": "h2",
+      "text": "21. DRIVER WALLET AND PAYOUTS",
+      "id": "21-driver-wallet-and-payouts"
+    },
+    {
+      "type": "h3",
+      "text": "21.1 Driver Wallet",
+      "id": "21-1-driver-wallet"
+    },
+    {
+      "type": "p",
+      "text": "Each approved Driver shall be provided with a Driver Wallet within the Platform. The Driver Wallet records financial transactions relating to the Driver’s use of the Platform, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Journey fares;"
+        },
+        {
+          "text": "Waiting time charges;"
+        },
+        {
+          "text": "Additional stop charges;"
+        },
+        {
+          "text": "Platform commission;"
+        },
+        {
+          "text": "Incentives and bonuses;"
+        },
+        {
+          "text": "Promotional adjustments;"
+        },
+        {
+          "text": "Refund adjustments;"
+        },
+        {
+          "text": "Chargebacks;"
+        },
+        {
+          "text": "Cancellation fees where applicable;"
+        },
+        {
+          "text": "Other authorised credits or deductions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Driver Wallet is an accounting feature only and is not a bank account, payment account or regulated deposit account."
+    },
+    {
+      "type": "h3",
+      "text": "21.2 Wallet Balance",
+      "id": "21-2-wallet-balance"
+    },
+    {
+      "type": "p",
+      "text": "The Driver Wallet balance represents amounts recorded by the Platform and may include pending transactions that have not yet been settled."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to place temporary holds on funds where reasonably necessary to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "investigate fraud;"
+        },
+        {
+          "text": "resolve customer disputes;"
+        },
+        {
+          "text": "process chargebacks;"
+        },
+        {
+          "text": "comply with court orders or legal obligations;"
+        },
+        {
+          "text": "correct accounting errors; or"
+        },
+        {
+          "text": "protect the integrity of the Platform."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "21.3 Driver Payouts",
+      "id": "21-3-driver-payouts"
+    },
+    {
+      "type": "p",
+      "text": "Eligible Driver earnings may be paid to the Driver using the payout method selected within the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Payout frequency may vary depending upon:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "jurisdiction;"
+        },
+        {
+          "text": "banking arrangements;"
+        },
+        {
+          "text": "payment provider;"
+        },
+        {
+          "text": "fraud prevention requirements;"
+        },
+        {
+          "text": "compliance checks; and"
+        },
+        {
+          "text": "operational requirements."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may delay or suspend payouts where there are reasonable grounds to investigate fraud, regulatory concerns, disputes or payment irregularities."
+    },
+    {
+      "type": "h3",
+      "text": "21.4 Payment Errors",
+      "id": "21-4-payment-errors"
+    },
+    {
+      "type": "p",
+      "text": "Drivers must promptly notify Travelo Services of any suspected payment errors."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to recover overpayments and correct underpayments where reasonably necessary."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "22. COMMISSION STRUCTURE",
+      "id": "22-commission-structure"
+    },
+    {
+      "type": "h3",
+      "text": "22.1 Commission Basis",
+      "id": "22-1-commission-basis"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services charges Drivers a commission only on the following amounts:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Journey Fare;"
+        },
+        {
+          "text": "Waiting Time Charges; and"
+        },
+        {
+          "text": "Additional Stop Charges."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "No commission is charged on any other category unless expressly stated in these Terms or required by applicable law."
+    },
+    {
+      "type": "h3",
+      "text": "22.2 Excluded Charges",
+      "id": "22-2-excluded-charges"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not charge commission on the following amounts:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Toll charges;"
+        },
+        {
+          "text": "Parking charges;"
+        },
+        {
+          "text": "Tunnel charges;"
+        },
+        {
+          "text": "Congestion or environmental charges;"
+        },
+        {
+          "text": "Airport access charges payable to third parties;"
+        },
+        {
+          "text": "Government taxes or statutory fees collected on behalf of public authorities;"
+        },
+        {
+          "text": "Any other approved third-party charge that is passed through to the Passenger without markup."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These excluded amounts belong to the relevant third party or are reimbursements to the Driver and shall not be included when calculating Platform commission."
+    },
+    {
+      "type": "h3",
+      "text": "22.3 Commission Calculation",
+      "id": "22-3-commission-calculation"
+    },
+    {
+      "type": "p",
+      "text": "Platform commission shall be calculated using only the commissionable components of the Booking."
+    },
+    {
+      "type": "p",
+      "text": "For illustration only:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Journey Fare: Commissionable."
+        },
+        {
+          "text": "Waiting Time: Commissionable."
+        },
+        {
+          "text": "Additional Stops: Commissionable."
+        },
+        {
+          "text": "Toll Charges: Not commissionable."
+        },
+        {
+          "text": "Parking Charges: Not commissionable."
+        },
+        {
+          "text": "Tunnel Charges: Not commissionable."
+        },
+        {
+          "text": "Government Charges: Not commissionable."
+        },
+        {
+          "text": "Other approved third-party charges: Not commissionable."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may amend commission rates from time to time by providing reasonable notice through the Platform or by other appropriate means."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "23. CANCELLATIONS",
+      "id": "23-cancellations"
+    },
+    {
+      "type": "h3",
+      "text": "23.1 Passenger Cancellation",
+      "id": "23-1-passenger-cancellation"
+    },
+    {
+      "type": "p",
+      "text": "Passengers may cancel a Booking through the Platform."
+    },
+    {
+      "type": "p",
+      "text": "A cancellation fee may apply where:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "a Driver has already accepted the Booking;"
+        },
+        {
+          "text": "the Driver is travelling to the pickup location;"
+        },
+        {
+          "text": "the Driver has arrived at the pickup location;"
+        },
+        {
+          "text": "complimentary waiting time has expired; or"
+        },
+        {
+          "text": "other circumstances specified within the Platform apply."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The applicable cancellation fee will be determined in accordance with the pricing rules displayed at the time of Booking or otherwise communicated to the Passenger."
+    },
+    {
+      "type": "h3",
+      "text": "23.2 Driver Cancellation",
+      "id": "23-2-driver-cancellation"
+    },
+    {
+      "type": "p",
+      "text": "Drivers should only cancel Bookings where reasonably necessary, including where:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "the Passenger cannot be located;"
+        },
+        {
+          "text": "the Passenger fails to attend the pickup location;"
+        },
+        {
+          "text": "safety concerns arise;"
+        },
+        {
+          "text": "vehicle breakdown occurs;"
+        },
+        {
+          "text": "legal or regulatory requirements prevent completion of the journey;"
+        },
+        {
+          "text": "exceptional circumstances make completion impossible."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Repeated unnecessary Driver cancellations may result in warnings, temporary suspension or permanent removal from the Platform."
+    },
+    {
+      "type": "h3",
+      "text": "23.3 Cancellation by Travelo Services",
+      "id": "23-3-cancellation-by-travelo-services"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may cancel a Booking where necessary to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "comply with applicable law;"
+        },
+        {
+          "text": "protect user safety;"
+        },
+        {
+          "text": "prevent fraud;"
+        },
+        {
+          "text": "address payment failures;"
+        },
+        {
+          "text": "respond to technical failures;"
+        },
+        {
+          "text": "manage operational disruptions."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Where reasonably possible, Travelo Services will notify affected users."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "24. REFUNDS",
+      "id": "24-refunds"
+    },
+    {
+      "type": "h3",
+      "text": "24.1 General",
+      "id": "24-1-general"
+    },
+    {
+      "type": "p",
+      "text": "Refund requests will be assessed on their individual circumstances."
+    },
+    {
+      "type": "p",
+      "text": "Submission of a refund request does not guarantee that a refund will be issued."
+    },
+    {
+      "type": "h3",
+      "text": "24.2 Grounds for Refund",
+      "id": "24-2-grounds-for-refund"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may consider refunds in situations including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "duplicate payments;"
+        },
+        {
+          "text": "technical errors;"
+        },
+        {
+          "text": "overcharging;"
+        },
+        {
+          "text": "cancelled journeys;"
+        },
+        {
+          "text": "payment processing errors;"
+        },
+        {
+          "text": "service failures;"
+        },
+        {
+          "text": "other circumstances considered appropriate by Travelo Services."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "24.3 Partial Journeys",
+      "id": "24-3-partial-journeys"
+    },
+    {
+      "type": "p",
+      "text": "Where a journey has commenced but is not completed, Travelo Services may determine that only a partial refund is appropriate."
+    },
+    {
+      "type": "p",
+      "text": "The amount payable may take into account:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "distance travelled;"
+        },
+        {
+          "text": "journey duration;"
+        },
+        {
+          "text": "waiting time;"
+        },
+        {
+          "text": "additional stops completed;"
+        },
+        {
+          "text": "charges already incurred;"
+        },
+        {
+          "text": "applicable third-party charges."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "24.4 Payment Method",
+      "id": "24-4-payment-method"
+    },
+    {
+      "type": "p",
+      "text": "Approved refunds will normally be returned to the original payment method unless:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "prohibited by law;"
+        },
+        {
+          "text": "technically impossible; or"
+        },
+        {
+          "text": "otherwise agreed with the Passenger."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Processing times depend upon banks and payment providers."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "25. PROMO CODES",
+      "id": "25-promo-codes"
+    },
+    {
+      "type": "h3",
+      "text": "25.1 Availability",
+      "id": "25-1-availability"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may issue promotional codes offering discounts or credits."
+    },
+    {
+      "type": "p",
+      "text": "Promo codes:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "may be limited in number;"
+        },
+        {
+          "text": "may expire;"
+        },
+        {
+          "text": "may be subject to geographical restrictions;"
+        },
+        {
+          "text": "may apply only to selected services."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "25.2 Restrictions",
+      "id": "25-2-restrictions"
+    },
+    {
+      "type": "p",
+      "text": "Promo codes:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "cannot be sold;"
+        },
+        {
+          "text": "cannot be exchanged for cash unless required by law;"
+        },
+        {
+          "text": "may not be combined unless expressly permitted;"
+        },
+        {
+          "text": "may be withdrawn where fraud or misuse is suspected."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to cancel promotional benefits obtained through abuse or manipulation of the Platform."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "26. REFERRAL PROGRAMME",
+      "id": "26-referral-programme"
+    },
+    {
+      "type": "h3",
+      "text": "26.1 Referral Scheme",
+      "id": "26-1-referral-scheme"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may operate referral programmes allowing eligible users to invite new Passengers or Drivers."
+    },
+    {
+      "type": "p",
+      "text": "Eligibility, rewards and qualifying conditions shall be determined by the applicable referral programme."
+    },
+    {
+      "type": "h3",
+      "text": "26.2 Abuse",
+      "id": "26-2-abuse"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may withhold or cancel referral rewards where it reasonably believes that:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "fake accounts have been created;"
+        },
+        {
+          "text": "referrals are fraudulent;"
+        },
+        {
+          "text": "automated systems have been used;"
+        },
+        {
+          "text": "multiple accounts have been created by the same individual;"
+        },
+        {
+          "text": "these Terms have otherwise been breached."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Decisions relating to referral abuse shall be made at the reasonable discretion of Travelo Services."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "27. RATINGS AND REVIEWS",
+      "id": "27-ratings-and-reviews"
+    },
+    {
+      "type": "h3",
+      "text": "27.1 Mutual Ratings",
+      "id": "27-1-mutual-ratings"
+    },
+    {
+      "type": "p",
+      "text": "Passengers and Drivers may rate and review one another following completion of a journey."
+    },
+    {
+      "type": "p",
+      "text": "Ratings contribute to maintaining service quality and improving user experience."
+    },
+    {
+      "type": "h3",
+      "text": "27.2 Review Standards",
+      "id": "27-2-review-standards"
+    },
+    {
+      "type": "p",
+      "text": "Reviews must be:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "truthful;"
+        },
+        {
+          "text": "relevant;"
+        },
+        {
+          "text": "respectful; and"
+        },
+        {
+          "text": "based upon genuine experiences."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Users must not submit reviews that are:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "false;"
+        },
+        {
+          "text": "defamatory;"
+        },
+        {
+          "text": "discriminatory;"
+        },
+        {
+          "text": "abusive;"
+        },
+        {
+          "text": "threatening;"
+        },
+        {
+          "text": "obscene;"
+        },
+        {
+          "text": "misleading; or"
+        },
+        {
+          "text": "unlawful."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "27.3 Removal",
+      "id": "27-3-removal"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to remove, edit, moderate or decline to publish reviews that breach these Terms or applicable law."
+    },
+    {
+      "type": "p",
+      "text": "Repeated misuse of the review system may result in account suspension or termination."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "28. CUSTOMER SUPPORT",
+      "id": "28-customer-support"
+    },
+    {
+      "type": "h3",
+      "text": "28.1 Support Services",
+      "id": "28-1-support-services"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services provides customer support through available communication channels, which may include:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "email;"
+        },
+        {
+          "text": "telephone;"
+        },
+        {
+          "text": "in-app messaging;"
+        },
+        {
+          "text": "website contact forms; and"
+        },
+        {
+          "text": "other support channels introduced from time to time."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Support availability may vary by jurisdiction and operational requirements."
+    },
+    {
+      "type": "h3",
+      "text": "28.2 Complaints",
+      "id": "28-2-complaints"
+    },
+    {
+      "type": "p",
+      "text": "Users are encouraged to report complaints promptly and provide sufficient information to enable investigation."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services will use reasonable efforts to investigate complaints fairly and respond within a reasonable timeframe. Response times may vary depending on the complexity of the matter."
+    },
+    {
+      "type": "h3",
+      "text": "28.3 Cooperation",
+      "id": "28-3-cooperation"
+    },
+    {
+      "type": "p",
+      "text": "Users agree to cooperate with reasonable requests for information during investigations relating to complaints, safety incidents, payment disputes, fraud prevention or regulatory compliance."
+    },
+    {
+      "type": "p",
+      "text": "Failure to cooperate may affect the outcome of an investigation where relevant information cannot otherwise be obtained."
+    },
+    {
+      "type": "h2",
+      "text": "29. SAFETY",
+      "id": "29-safety"
+    },
+    {
+      "type": "h3",
+      "text": "29.1 Commitment to Safety",
+      "id": "29-1-commitment-to-safety"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services is committed to promoting a safe and reliable transportation platform for Passengers, Drivers, Fleet Operators and other authorised users."
+    },
+    {
+      "type": "p",
+      "text": "While Travelo Services provides technology, safety features and operational support, users remain responsible for exercising reasonable care and complying with all applicable laws throughout their use of the Platform."
+    },
+    {
+      "type": "p",
+      "text": "No safety feature can eliminate every risk associated with road travel."
+    },
+    {
+      "type": "h3",
+      "text": "29.2 Driver Responsibilities",
+      "id": "29-2-driver-responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Drivers must:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "operate vehicles safely and lawfully;"
+        },
+        {
+          "text": "comply with all applicable road traffic laws;"
+        },
+        {
+          "text": "hold all required licences and insurance;"
+        },
+        {
+          "text": "ensure vehicles remain roadworthy;"
+        },
+        {
+          "text": "refrain from driving while impaired by alcohol, drugs or fatigue;"
+        },
+        {
+          "text": "applicable; • ensure all occupants are able to use legally required safety restraints where stop a journey where continuing would present an unreasonable safety risk."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "29.3 Passenger Responsibilities",
+      "id": "29-3-passenger-responsibilities"
+    },
+    {
+      "type": "p",
+      "text": "Passengers must:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "enter and exit vehicles safely;"
+        },
+        {
+          "text": "wear seat belts where required by law;"
+        },
+        {
+          "text": "supervise children under their care;"
+        },
+        {
+          "text": "ensure child seats are provided where legally required unless otherwise agreed with the Driver; • avoid behaviour that distracts the Driver;"
+        },
+        {
+          "text": "comply with lawful instructions reasonably given by the Driver relating to safety."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "29.4 Emergency Situations",
+      "id": "29-4-emergency-situations"
+    },
+    {
+      "type": "p",
+      "text": "In any emergency threatening life, health or property, users should immediately contact the appropriate emergency services before contacting Travelo Services where circumstances permit."
+    },
+    {
+      "type": "p",
+      "text": "The availability of the Platform does not replace emergency response services."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "30. PANIC BUTTON",
+      "id": "30-panic-button"
+    },
+    {
+      "type": "h3",
+      "text": "30.1 Availability",
+      "id": "30-1-availability"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may include an emergency assistance feature commonly referred to as a Panic Button."
+    },
+    {
+      "type": "p",
+      "text": "Availability may vary depending on:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "jurisdiction;"
+        },
+        {
+          "text": "device compatibility;"
+        },
+        {
+          "text": "software version;"
+        },
+        {
+          "text": "network connectivity; and"
+        },
+        {
+          "text": "applicable legal or regulatory requirements."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "30.2 Purpose",
+      "id": "30-2-purpose"
+    },
+    {
+      "type": "p",
+      "text": "The Panic Button is designed to assist users in quickly contacting emergency services, nominated emergency contacts or Travelo Services support, depending on the functionality available within the relevant version of the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Activation of the Panic Button does not guarantee:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "immediate assistance;"
+        },
+        {
+          "text": "emergency service dispatch;"
+        },
+        {
+          "text": "continuous communication;"
+        },
+        {
+          "text": "accurate location transmission; or"
+        },
+        {
+          "text": "intervention by Travelo Services."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "30.3 User Responsibility",
+      "id": "30-3-user-responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Users remain responsible for determining whether emergency assistance is required and for contacting the appropriate emergency services where necessary."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services shall not be liable for delays, interruptions or failures affecting emergency communications that are outside its reasonable control."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "31. GPS TRACKING",
+      "id": "31-gps-tracking"
+    },
+    {
+      "type": "h3",
+      "text": "31.1 Location Services",
+      "id": "31-1-location-services"
+    },
+    {
+      "type": "p",
+      "text": "The Platform uses GPS and other location technologies to facilitate services including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Driver allocation;"
+        },
+        {
+          "text": "navigation assistance;"
+        },
+        {
+          "text": "journey tracking;"
+        },
+        {
+          "text": "estimated arrival times;"
+        },
+        {
+          "text": "fraud prevention;"
+        },
+        {
+          "text": "safety monitoring;"
+        },
+        {
+          "text": "customer support."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Users acknowledge that location information may not always be accurate due to factors beyond Travelo Services’ control."
+    },
+    {
+      "type": "h3",
+      "text": "31.2 Consent",
+      "id": "31-2-consent"
+    },
+    {
+      "type": "p",
+      "text": "By using the Platform, users consent to the collection, use and processing of location data in accordance with these Terms and the applicable Privacy Policy."
+    },
+    {
+      "type": "p",
+      "text": "Where required by law, users may be asked to grant separate device-level permissions for location services."
+    },
+    {
+      "type": "h3",
+      "text": "31.3 Limitations",
+      "id": "31-3-limitations"
+    },
+    {
+      "type": "p",
+      "text": "Location information may be affected by:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "satellite availability;"
+        },
+        {
+          "text": "weather conditions;"
+        },
+        {
+          "text": "network coverage;"
+        },
+        {
+          "text": "device settings;"
+        },
+        {
+          "text": "hardware limitations;"
+        },
+        {
+          "text": "mapping inaccuracies."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not warrant that GPS information will be continuously available or error free."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "32. JOURNEY HISTORY",
+      "id": "32-journey-history"
+    },
+    {
+      "type": "h3",
+      "text": "32.1 Journey Records",
+      "id": "32-1-journey-records"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may retain records of completed, cancelled or attempted Bookings, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "pickup and destination details;"
+        },
+        {
+          "text": "dates and times;"
+        },
+        {
+          "text": "journey routes where available;"
+        },
+        {
+          "text": "fare information;"
+        },
+        {
+          "text": "payment status;"
+        },
+        {
+          "text": "Driver details;"
+        },
+        {
+          "text": "Passenger details;"
+        },
+        {
+          "text": "ratings;"
+        },
+        {
+          "text": "customer support records."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "32.2 Access",
+      "id": "32-2-access"
+    },
+    {
+      "type": "p",
+      "text": "Journey history may be accessible through the Passenger or Driver Account for personal reference, expense reporting or customer support purposes."
+    },
+    {
+      "type": "p",
+      "text": "Availability of historical information may vary according to legal retention requirements and technical limitations."
+    },
+    {
+      "type": "h3",
+      "text": "32.3 Corrections",
+      "id": "32-3-corrections"
+    },
+    {
+      "type": "p",
+      "text": "Users who believe that journey records contain material inaccuracies should notify Travelo Services as soon as reasonably practicable."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "33. LOST PROPERTY",
+      "id": "33-lost-property"
+    },
+    {
+      "type": "h3",
+      "text": "33.1 Responsibility",
+      "id": "33-1-responsibility"
+    },
+    {
+      "type": "p",
+      "text": "Passengers are responsible for ensuring that all personal belongings are removed from the vehicle upon completion of each journey."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services cannot guarantee recovery of lost property."
+    },
+    {
+      "type": "h3",
+      "text": "33.2 Reporting",
+      "id": "33-2-reporting"
+    },
+    {
+      "type": "p",
+      "text": "Lost property should be reported promptly through the Platform or by contacting customer support."
+    },
+    {
+      "type": "p",
+      "text": "Users should provide sufficient information to assist in identifying the item, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "description;"
+        },
+        {
+          "text": "date of journey;"
+        },
+        {
+          "text": "approximate time;"
+        },
+        {
+          "text": "pickup and destination;"
+        },
+        {
+          "text": "Driver details if known."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "33.3 Recovery",
+      "id": "33-3-recovery"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may facilitate communication between the Passenger and Driver regarding lost property but does not guarantee:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "that an item will be found;"
+        },
+        {
+          "text": "that the Driver remains in possession of the item;"
+        },
+        {
+          "text": "successful recovery."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Where permitted by law, reasonable handling or delivery charges may apply for the return of recovered property."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "34. FRAUD PREVENTION",
+      "id": "34-fraud-prevention"
+    },
+    {
+      "type": "h3",
+      "text": "34.1 Fraud Monitoring",
+      "id": "34-1-fraud-monitoring"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may use automated systems and manual reviews to detect and prevent:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "payment fraud;"
+        },
+        {
+          "text": "identity theft;"
+        },
+        {
+          "text": "account misuse;"
+        },
+        {
+          "text": "fake Bookings;"
+        },
+        {
+          "text": "abusive behaviour;"
+        },
+        {
+          "text": "money laundering;"
+        },
+        {
+          "text": "suspicious transactions;"
+        },
+        {
+          "text": "regulatory breaches."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "34.2 Investigations",
+      "id": "34-2-investigations"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may investigate suspected fraud and may request additional information or documentation from any user."
+    },
+    {
+      "type": "p",
+      "text": "Users agree to cooperate fully with reasonable investigations."
+    },
+    {
+      "type": "h3",
+      "text": "34.3 Action",
+      "id": "34-3-action"
+    },
+    {
+      "type": "p",
+      "text": "Where fraud or suspected fraud is identified, Travelo Services may:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "suspend or terminate Accounts;"
+        },
+        {
+          "text": "withhold payouts;"
+        },
+        {
+          "text": "cancel Bookings;"
+        },
+        {
+          "text": "reverse promotional benefits;"
+        },
+        {
+          "text": "recover losses;"
+        },
+        {
+          "text": "report matters to payment providers;"
+        },
+        {
+          "text": "report matters to licensing authorities;"
+        },
+        {
+          "text": "report criminal activity to law enforcement agencies where appropriate."
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "35. PROHIBITED ACTIVITIES",
+      "id": "35-prohibited-activities"
+    },
+    {
+      "type": "p",
+      "text": "Users must not use the Platform to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "commit or facilitate criminal offences;"
+        },
+        {
+          "text": "engage in fraudulent conduct;"
+        },
+        {
+          "text": "impersonate another person;"
+        },
+        {
+          "text": "provide false identity documents;"
+        },
+        {
+          "text": "interfere with Platform security;"
+        },
+        {
+          "text": "attempt unauthorised access to systems or Accounts;"
+        },
+        {
+          "text": "upload malicious software or code;"
+        },
+        {
+          "text": "reverse engineer the Platform except where prohibited by law;"
+        },
+        {
+          "text": "manipulate fares, bids or pricing;"
+        },
+        {
+          "text": "abuse promotions or referral programmes;"
+        },
+        {
+          "text": "create duplicate Accounts for dishonest purposes;"
+        },
+        {
+          "text": "harass, threaten or discriminate against other users;"
+        },
+        {
+          "text": "transport illegal goods or prohibited items;"
+        },
+        {
+          "text": "breach applicable licensing or regulatory requirements;"
+        },
+        {
+          "text": "infringe intellectual property rights;"
+        },
+        {
+          "text": "Services."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "use automated bots or scripts without written authorisation from Travelo"
+    },
+    {
+      "type": "p",
+      "text": "Any breach of this clause may result in immediate suspension or termination and may be reported to relevant authorities."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "36. ACCOUNT SUSPENSION AND TERMINATION",
+      "id": "36-account-suspension-and-termination"
+    },
+    {
+      "type": "h3",
+      "text": "36.1 Suspension",
+      "id": "36-1-suspension"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may suspend any Account immediately where it reasonably believes that:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "these Terms have been breached;"
+        },
+        {
+          "text": "payment obligations have not been met;"
+        },
+        {
+          "text": "fraudulent activity is suspected;"
+        },
+        {
+          "text": "identity verification has failed;"
+        },
+        {
+          "text": "licensing requirements are no longer satisfied;"
+        },
+        {
+          "text": "continued access presents a safety, security or legal risk;"
+        },
+        {
+          "text": "suspension is required by law or a competent authority."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "During suspension, access to some or all Platform features may be restricted."
+    },
+    {
+      "type": "h3",
+      "text": "36.2 Termination by User",
+      "id": "36-2-termination-by-user"
+    },
+    {
+      "type": "p",
+      "text": "Users may close their Account at any time through the Platform or by contacting customer support, subject to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "settlement of outstanding payments;"
+        },
+        {
+          "text": "completion of ongoing investigations;"
+        },
+        {
+          "text": "compliance with legal retention obligations."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Termination of an Account does not affect any rights or obligations that accrued before termination."
+    },
+    {
+      "type": "h3",
+      "text": "36.3 Termination by Travelo Services",
+      "id": "36-3-termination-by-travelo-services"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may permanently terminate an Account where:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "serious or repeated breaches of these Terms occur;"
+        },
+        {
+          "text": "fraud or criminal activity is established;"
+        },
+        {
+          "text": "licensing or legal requirements are not met;"
+        },
+        {
+          "text": "continued use of the Platform presents unacceptable operational, regulatory or safety risks."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "36.4 Survival",
+      "id": "36-4-survival"
+    },
+    {
+      "type": "p",
+      "text": "The following provisions shall survive termination of these Terms to the extent necessary:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "payment obligations;"
+        },
+        {
+          "text": "commission obligations;"
+        },
+        {
+          "text": "dispute resolution;"
+        },
+        {
+          "text": "intellectual property rights;"
+        },
+        {
+          "text": "confidentiality obligations;"
+        },
+        {
+          "text": "indemnities;"
+        },
+        {
+          "text": "limitations of liability;"
+        },
+        {
+          "text": "governing law;"
+        },
+        {
+          "text": "any other provisions intended by their nature to survive termination."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "37. INTELLECTUAL PROPERTY",
+      "id": "37-intellectual-property"
+    },
+    {
+      "type": "h3",
+      "text": "37.1 Ownership",
+      "id": "37-1-ownership"
+    },
+    {
+      "type": "p",
+      "text": "Unless otherwise expressly stated, all intellectual property rights in and relating to the Platform are owned by or licensed to Travelo Services."
+    },
+    {
+      "type": "p",
+      "text": "This includes, without limitation:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "the Travelo Services name;"
+        },
+        {
+          "text": "logos;"
+        },
+        {
+          "text": "trademarks;"
+        },
+        {
+          "text": "trade names;"
+        },
+        {
+          "text": "domain names;"
+        },
+        {
+          "text": "software;"
+        },
+        {
+          "text": "source code;"
+        },
+        {
+          "text": "object code;"
+        },
+        {
+          "text": "databases;"
+        },
+        {
+          "text": "APIs;"
+        },
+        {
+          "text": "mobile applications;"
+        },
+        {
+          "text": "website content;"
+        },
+        {
+          "text": "user interface designs;"
+        },
+        {
+          "text": "graphics;"
+        },
+        {
+          "text": "icons;"
+        },
+        {
+          "text": "photographs;"
+        },
+        {
+          "text": "videos;"
+        },
+        {
+          "text": "audio recordings;"
+        },
+        {
+          "text": "documentation;"
+        },
+        {
+          "text": "algorithms;"
+        },
+        {
+          "text": "layouts;"
+        },
+        {
+          "text": "compilations; and"
+        },
+        {
+          "text": "all other content made available through the Platform."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These rights are protected by applicable copyright, trademark, database, trade secret and other intellectual property laws in the jurisdictions in which Travelo Services operates."
+    },
+    {
+      "type": "h3",
+      "text": "37.2 Limited Licence",
+      "id": "37-2-limited-licence"
+    },
+    {
+      "type": "p",
+      "text": "Subject to these Terms, Travelo Services grants users a limited, non-exclusive, nontransferable, non-sublicensable and revocable licence to access and use the Platform solely for its intended purpose."
+    },
+    {
+      "type": "p",
+      "text": "This licence does not transfer ownership of any intellectual property rights."
+    },
+    {
+      "type": "h3",
+      "text": "37.3 Restrictions",
+      "id": "37-3-restrictions"
+    },
+    {
+      "type": "p",
+      "text": "Except where expressly permitted by applicable law or with the prior written consent of Travelo Services, users must not:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "copy or reproduce any part of the Platform;"
+        },
+        {
+          "text": "modify or create derivative works;"
+        },
+        {
+          "text": "distribute or publish Platform content;"
+        },
+        {
+          "text": "sell, lease or commercially exploit the Platform;"
+        },
+        {
+          "text": "reverse engineer, decompile or disassemble software;"
+        },
+        {
+          "text": "remove copyright or proprietary notices;"
+        },
+        {
+          "text": "use automated systems to extract Platform data;"
+        },
+        {
+          "text": "register confusingly similar trademarks or domain names;"
+        },
+        {
+          "text": "use Travelo Services branding in a manner that suggests endorsement without written permission."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "37.4 User Content",
+      "id": "37-4-user-content"
+    },
+    {
+      "type": "p",
+      "text": "Users retain ownership of content they lawfully submit to the Platform, including ratings, reviews, profile photographs and other uploaded materials."
+    },
+    {
+      "type": "p",
+      "text": "By submitting such content, users grant Travelo Services a worldwide, non-exclusive, royaltyfree, transferable and sublicensable licence to host, store, reproduce, modify (for formatting purposes), display, distribute and otherwise use the content for the purposes of operating, improving, promoting and securing the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Users warrant that they own or have the necessary rights to submit such content and that it does not infringe the rights of any third party."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "38. PRIVACY AND DATA PROTECTION",
+      "id": "38-privacy-and-data-protection"
+    },
+    {
+      "type": "h3",
+      "text": "38.1 Privacy Policy",
+      "id": "38-1-privacy-policy"
+    },
+    {
+      "type": "p",
+      "text": "The collection, use, disclosure and processing of personal data are governed by the Travelo Services Privacy Policy, which forms part of these Terms by reference."
+    },
+    {
+      "type": "p",
+      "text": "Users should read the Privacy Policy carefully before using the Platform."
+    },
+    {
+      "type": "h3",
+      "text": "38.2 Personal Data",
+      "id": "38-2-personal-data"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may process personal information including, where applicable:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "names;"
+        },
+        {
+          "text": "contact details;"
+        },
+        {
+          "text": "payment information;"
+        },
+        {
+          "text": "booking history;"
+        },
+        {
+          "text": "journey information;"
+        },
+        {
+          "text": "location data;"
+        },
+        {
+          "text": "identification documents;"
+        },
+        {
+          "text": "licensing information;"
+        },
+        {
+          "text": "customer support communications;"
+        },
+        {
+          "text": "device information; and"
+        },
+        {
+          "text": "technical usage data."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Processing shall be carried out only for lawful purposes and in accordance with applicable data protection legislation."
+    },
+    {
+      "type": "h3",
+      "text": "38.3 International Operations",
+      "id": "38-3-international-operations"
+    },
+    {
+      "type": "p",
+      "text": "As Travelo Services operates across multiple jurisdictions, personal data may be processed or transferred internationally where necessary for the provision of services, customer support, payment processing, fraud prevention, regulatory compliance or other legitimate business purposes."
+    },
+    {
+      "type": "p",
+      "text": "Where required by applicable law, Travelo Services shall implement appropriate safeguards for international data transfers."
+    },
+    {
+      "type": "h3",
+      "text": "38.4 Security",
+      "id": "38-4-security"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services implements reasonable administrative, technical and organisational measures designed to protect personal data against unauthorised access, disclosure, alteration or destruction."
+    },
+    {
+      "type": "p",
+      "text": "No electronic system or internet transmission can be guaranteed to be completely secure, and users acknowledge the inherent risks associated with online services."
+    },
+    {
+      "type": "h3",
+      "text": "38.5 Data Retention",
+      "id": "38-5-data-retention"
+    },
+    {
+      "type": "p",
+      "text": "Personal data will be retained only for as long as reasonably necessary to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "provide the Platform;"
+        },
+        {
+          "text": "comply with legal obligations;"
+        },
+        {
+          "text": "resolve disputes;"
+        },
+        {
+          "text": "enforce these Terms;"
+        },
+        {
+          "text": "maintain business records; or"
+        },
+        {
+          "text": "protect legitimate business interests."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Retention periods may vary depending on the nature of the information and applicable legal requirements."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "39. THIRD-PARTY SERVICES",
+      "id": "39-third-party-services"
+    },
+    {
+      "type": "h3",
+      "text": "39.1 Third-Party Providers",
+      "id": "39-1-third-party-providers"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may integrate with third-party products and services, including but not limited to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "payment processors;"
+        },
+        {
+          "text": "mapping providers;"
+        },
+        {
+          "text": "navigation services;"
+        },
+        {
+          "text": "communication platforms;"
+        },
+        {
+          "text": "identity verification providers;"
+        },
+        {
+          "text": "cloud hosting providers;"
+        },
+        {
+          "text": "analytics providers;"
+        },
+        {
+          "text": "notification services; and"
+        },
+        {
+          "text": "regulatory service providers."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The availability of such services may change without notice."
+    },
+    {
+      "type": "h3",
+      "text": "39.2 Third-Party Terms",
+      "id": "39-2-third-party-terms"
+    },
+    {
+      "type": "p",
+      "text": "Use of third-party services may be subject to separate terms and conditions imposed by the relevant provider."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services is not responsible for the content, functionality or policies of independent third-party providers."
+    },
+    {
+      "type": "h3",
+      "text": "39.3 External Links",
+      "id": "39-3-external-links"
+    },
+    {
+      "type": "p",
+      "text": "The Platform may contain links to third-party websites or services."
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services does not control and is not responsible for the availability, security, accuracy or content of any external website."
+    },
+    {
+      "type": "p",
+      "text": "Users access third-party websites at their own risk."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "40. SERVICE AVAILABILITY",
+      "id": "40-service-availability"
+    },
+    {
+      "type": "h3",
+      "text": "40.1 Availability",
+      "id": "40-1-availability"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services aims to make the Platform available on a continuous basis but does not guarantee uninterrupted availability."
+    },
+    {
+      "type": "p",
+      "text": "The Platform may be unavailable due to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "scheduled maintenance;"
+        },
+        {
+          "text": "emergency maintenance;"
+        },
+        {
+          "text": "software updates;"
+        },
+        {
+          "text": "hardware failures;"
+        },
+        {
+          "text": "internet outages;"
+        },
+        {
+          "text": "cyber incidents;"
+        },
+        {
+          "text": "telecommunications failures;"
+        },
+        {
+          "text": "actions of third-party providers; or"
+        },
+        {
+          "text": "events beyond Travelo Services’ reasonable control."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "40.2 Maintenance",
+      "id": "40-2-maintenance"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may suspend access to all or part of the Platform to carry out maintenance, upgrades, security improvements or other operational work."
+    },
+    {
+      "type": "p",
+      "text": "Where reasonably practicable, advance notice will be provided for planned maintenance."
+    },
+    {
+      "type": "h3",
+      "text": "40.3 Modifications",
+      "id": "40-3-modifications"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services reserves the right to modify, replace, suspend or discontinue any feature, functionality or service offered through the Platform at any time, provided that any such changes comply with applicable law."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "41. DISCLAIMERS",
+      "id": "41-disclaimers"
+    },
+    {
+      "type": "h3",
+      "text": "41.1 Technology Platform",
+      "id": "41-1-technology-platform"
+    },
+    {
+      "type": "p",
+      "text": "To the fullest extent permitted by law, Travelo Services provides a technology platform that facilitates connections between Passengers and independent Drivers."
+    },
+    {
+      "type": "p",
+      "text": "Except where required by applicable law, Travelo Services does not guarantee that transportation services provided by independent Drivers will meet every user’s expectations or requirements."
+    },
+    {
+      "type": "h3",
+      "text": "41.2 No Warranty",
+      "id": "41-2-no-warranty"
+    },
+    {
+      "type": "p",
+      "text": "The Platform is provided on an “as available” and “as is” basis."
+    },
+    {
+      "type": "p",
+      "text": "To the fullest extent permitted by law, Travelo Services disclaims all warranties, representations and guarantees, whether express, implied or statutory, including warranties relating to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "merchantability;"
+        },
+        {
+          "text": "satisfactory quality;"
+        },
+        {
+          "text": "fitness for a particular purpose;"
+        },
+        {
+          "text": "uninterrupted availability;"
+        },
+        {
+          "text": "error-free operation;"
+        },
+        {
+          "text": "compatibility;"
+        },
+        {
+          "text": "security;"
+        },
+        {
+          "text": "accuracy of information; and"
+        },
+        {
+          "text": "non-infringement."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Nothing in this clause excludes any warranty that cannot lawfully be excluded."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "42. LIMITATION OF LIABILITY",
+      "id": "42-limitation-of-liability"
+    },
+    {
+      "type": "h3",
+      "text": "42.1 General",
+      "id": "42-1-general"
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms excludes or limits liability where such exclusion or limitation would be unlawful, including liability for:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "death or personal injury caused by negligence;"
+        },
+        {
+          "text": "fraud or fraudulent misrepresentation;"
+        },
+        {
+          "text": "any other liability that cannot legally be excluded or limited."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "42.2 Excluded Losses",
+      "id": "42-2-excluded-losses"
+    },
+    {
+      "type": "p",
+      "text": "Subject to Clause 42.1 and to the fullest extent permitted by applicable law, Travelo Services shall not be liable for any indirect, incidental, special, exemplary, punitive or consequential loss, including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "loss of profit;"
+        },
+        {
+          "text": "loss of revenue;"
+        },
+        {
+          "text": "loss of business;"
+        },
+        {
+          "text": "loss of opportunity;"
+        },
+        {
+          "text": "loss of contracts;"
+        },
+        {
+          "text": "loss of anticipated savings;"
+        },
+        {
+          "text": "loss of goodwill;"
+        },
+        {
+          "text": "loss of data;"
+        },
+        {
+          "text": "business interruption; or"
+        },
+        {
+          "text": "reputational damage, arising out of or in connection with the use of the Platform."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "42.3 Driver Services",
+      "id": "42-3-driver-services"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services is not responsible for the acts, omissions, conduct or negligence of independent Drivers, Passengers or third parties, except to the extent required by applicable law."
+    },
+    {
+      "type": "h3",
+      "text": "42.4 Monetary Limitation",
+      "id": "42-4-monetary-limitation"
+    },
+    {
+      "type": "p",
+      "text": "To the fullest extent permitted by applicable law, Travelo Services’ aggregate liability arising out of or relating to any single claim shall not exceed the greater of:"
+    },
+    {
+      "type": "list",
+      "alpha": true,
+      "items": [
+        {
+          "text": "the total amount paid by the Passenger for the specific Booking giving rise to the claim; or",
+          "marker": "a"
+        },
+        {
+          "text": "£100 (or the equivalent value in the applicable local currency), unless a greater amount is required by mandatory law.",
+          "marker": "b"
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "43. INDEMNITY",
+      "id": "43-indemnity"
+    },
+    {
+      "type": "p",
+      "text": "Users agree to indemnify, defend and hold harmless Travelo Services, its directors, officers, employees, contractors, affiliates, licensors and agents from and against any losses, liabilities, claims, damages, costs, expenses and legal fees arising from or relating to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "breach of these Terms;"
+        },
+        {
+          "text": "misuse of the Platform;"
+        },
+        {
+          "text": "violation of applicable law;"
+        },
+        {
+          "text": "infringement of third-party rights;"
+        },
+        {
+          "text": "fraudulent or dishonest conduct;"
+        },
+        {
+          "text": "negligent or unlawful acts or omissions by the user."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This indemnity survives termination of these Terms."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "44. FORCE MAJEURE",
+      "id": "44-force-majeure"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services shall not be liable for any delay, interruption or failure to perform its obligations where such failure results from events beyond its reasonable control, including but not limited to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "acts of God;"
+        },
+        {
+          "text": "severe weather;"
+        },
+        {
+          "text": "flooding;"
+        },
+        {
+          "text": "earthquakes;"
+        },
+        {
+          "text": "fire;"
+        },
+        {
+          "text": "epidemics or pandemics;"
+        },
+        {
+          "text": "war;"
+        },
+        {
+          "text": "terrorism;"
+        },
+        {
+          "text": "civil unrest;"
+        },
+        {
+          "text": "strikes or industrial disputes;"
+        },
+        {
+          "text": "governmental action;"
+        },
+        {
+          "text": "changes in law;"
+        },
+        {
+          "text": "power failures;"
+        },
+        {
+          "text": "internet outages;"
+        },
+        {
+          "text": "telecommunications failures;"
+        },
+        {
+          "text": "cyberattacks;"
+        },
+        {
+          "text": "failures of third-party service providers; or"
+        },
+        {
+          "text": "any other event beyond the reasonable control of Travelo Services."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Where a Force Majeure event continues for an extended period, Travelo Services may suspend or terminate affected services without liability, subject to applicable law."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "45. COMPLAINTS",
+      "id": "45-complaints"
+    },
+    {
+      "type": "h3",
+      "text": "45.1 Submitting Complaints",
+      "id": "45-1-submitting-complaints"
+    },
+    {
+      "type": "p",
+      "text": "Users who wish to raise a complaint regarding the Platform, a Booking, a payment, a Driver, a Passenger or any other matter should contact Travelo Services using the official support channels provided on the Platform."
+    },
+    {
+      "type": "p",
+      "text": "Complaints should include sufficient information to enable investigation, including, where applicable:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Booking reference;"
+        },
+        {
+          "text": "date and time of the journey;"
+        },
+        {
+          "text": "names of the parties involved (if known);"
+        },
+        {
+          "text": "description of the issue; and"
+        },
+        {
+          "text": "any supporting evidence."
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "45.2 Investigation",
+      "id": "45-2-investigation"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services will use reasonable efforts to investigate complaints fairly, impartially and within a reasonable timeframe."
+    },
+    {
+      "type": "p",
+      "text": "Users agree to cooperate with any reasonable requests for additional information during the investigation process."
+    },
+    {
+      "type": "h3",
+      "text": "45.3 Resolution",
+      "id": "45-3-resolution"
+    },
+    {
+      "type": "p",
+      "text": "Where appropriate, Travelo Services may take actions including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "facilitating communication between users;"
+        },
+        {
+          "text": "issuing refunds or adjustments where justified;"
+        },
+        {
+          "text": "issuing warnings;"
+        },
+        {
+          "text": "suspending or terminating Accounts;"
+        },
+        {
+          "text": "reporting matters to relevant authorities where required by law; or"
+        },
+        {
+          "text": "complaint."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "taking any other reasonable action considered necessary to resolve the"
+    },
+    {
+      "type": "h2",
+      "text": "46. DISPUTE RESOLUTION",
+      "id": "46-dispute-resolution"
+    },
+    {
+      "type": "h3",
+      "text": "46.1 Good Faith Resolution",
+      "id": "46-1-good-faith-resolution"
+    },
+    {
+      "type": "p",
+      "text": "Before commencing formal legal proceedings, users agree to use reasonable efforts to resolve any dispute by contacting Travelo Services through its official customer support channels."
+    },
+    {
+      "type": "p",
+      "text": "The parties should attempt to resolve disputes promptly and in good faith by exchanging relevant information and discussing possible solutions."
+    },
+    {
+      "type": "h3",
+      "text": "46.2 Internal Complaint Process",
+      "id": "46-2-internal-complaint-process"
+    },
+    {
+      "type": "p",
+      "text": "Where a dispute cannot be resolved through initial customer support, Travelo Services may conduct an internal review."
+    },
+    {
+      "type": "p",
+      "text": "Users agree to cooperate with any reasonable requests for documentation or information during the review process."
+    },
+    {
+      "type": "p",
+      "text": "The internal review procedure does not prevent either party from exercising any mandatory legal rights available under applicable law."
+    },
+    {
+      "type": "h3",
+      "text": "46.3 Mediation",
+      "id": "46-3-mediation"
+    },
+    {
+      "type": "p",
+      "text": "Where appropriate and permitted by applicable law, the parties may agree to attempt mediation before commencing court proceedings."
+    },
+    {
+      "type": "p",
+      "text": "Participation in mediation shall not prejudice either party’s legal rights if mediation is unsuccessful."
+    },
+    {
+      "type": "h3",
+      "text": "46.4 Court Proceedings",
+      "id": "46-4-court-proceedings"
+    },
+    {
+      "type": "p",
+      "text": "If a dispute cannot be resolved through negotiation or mediation, either party may commence legal proceedings before a court of competent jurisdiction in accordance with Clause 47."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms limits a user’s statutory right to bring proceedings before a court where such right cannot legally be restricted."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "47. GOVERNING LAW AND JURISDICTION",
+      "id": "47-governing-law-and-jurisdiction"
+    },
+    {
+      "type": "h3",
+      "text": "47.1 United Kingdom",
+      "id": "47-1-united-kingdom"
+    },
+    {
+      "type": "p",
+      "text": "For services provided within the United Kingdom, these Terms shall be governed by and construed in accordance with the laws of England and Wales unless mandatory law requires otherwise."
+    },
+    {
+      "type": "p",
+      "text": "Subject to any mandatory consumer protection legislation, the courts of England and Wales shall have exclusive jurisdiction over disputes arising from or relating to these Terms."
+    },
+    {
+      "type": "h3",
+      "text": "47.2 Malta",
+      "id": "47-2-malta"
+    },
+    {
+      "type": "p",
+      "text": "For services provided in Malta, Travelo Services and its users shall comply with all applicable Maltese laws and regulatory requirements governing passenger transport, consumer protection, electronic commerce and data protection."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms limits any mandatory rights granted under Maltese law."
+    },
+    {
+      "type": "h3",
+      "text": "47.3 Pakistan",
+      "id": "47-3-pakistan"
+    },
+    {
+      "type": "p",
+      "text": "For services provided in Pakistan, users must comply with all applicable federal, provincial and local laws, including any licensing or transport regulations applicable within the relevant jurisdiction."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in these Terms excludes or limits any mandatory rights available under Pakistani law."
+    },
+    {
+      "type": "h3",
+      "text": "47.4 Multi-Jurisdiction Operations",
+      "id": "47-4-multi-jurisdiction-operations"
+    },
+    {
+      "type": "p",
+      "text": "Where a Booking, Account or dispute involves more than one jurisdiction, Travelo Services may determine the most appropriate governing law and forum by taking into account factors including:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "where the Booking occurred;"
+        },
+        {
+          "text": "where the transportation service was performed;"
+        },
+        {
+          "text": "the location of the parties;"
+        },
+        {
+          "text": "applicable licensing requirements;"
+        },
+        {
+          "text": "mandatory legal provisions; and"
+        },
+        {
+          "text": "conflict of law principles."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Mandatory statutory rights available to consumers shall always prevail where required by applicable law."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "48. ELECTRONIC COMMUNICATIONS",
+      "id": "48-electronic-communications"
+    },
+    {
+      "type": "h3",
+      "text": "48.1 Consent",
+      "id": "48-1-consent"
+    },
+    {
+      "type": "p",
+      "text": "By using the Platform, users consent to receive communications electronically, including through:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "email;"
+        },
+        {
+          "text": "SMS;"
+        },
+        {
+          "text": "in-app notifications;"
+        },
+        {
+          "text": "push notifications;"
+        },
+        {
+          "text": "website notices; and"
+        },
+        {
+          "text": "other electronic communication methods supported by the Platform."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Electronic communications satisfy any legal requirement that communications be provided in writing, except where applicable law requires otherwise."
+    },
+    {
+      "type": "h3",
+      "text": "48.2 Service Communications",
+      "id": "48-2-service-communications"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may send communications relating to:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "Bookings;"
+        },
+        {
+          "text": "payment confirmations;"
+        },
+        {
+          "text": "receipts;"
+        },
+        {
+          "text": "security alerts;"
+        },
+        {
+          "text": "verification requests;"
+        },
+        {
+          "text": "service updates;"
+        },
+        {
+          "text": "changes to these Terms;"
+        },
+        {
+          "text": "operational announcements; and"
+        },
+        {
+          "text": "regulatory notices."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for keeping their contact details accurate and up to date."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "49. CHANGES TO THESE TERMS",
+      "id": "49-changes-to-these-terms"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may amend these Terms from time to time to reflect:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "changes in applicable law;"
+        },
+        {
+          "text": "regulatory requirements;"
+        },
+        {
+          "text": "improvements to the Platform;"
+        },
+        {
+          "text": "new features or services;"
+        },
+        {
+          "text": "operational changes;"
+        },
+        {
+          "text": "security requirements; or"
+        },
+        {
+          "text": "legitimate business needs."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Where required by law, users will be given reasonable notice of material changes before they take effect."
+    },
+    {
+      "type": "p",
+      "text": "Continued use of the Platform after revised Terms become effective constitutes acceptance of those revised Terms unless applicable law provides otherwise."
+    },
+    {
+      "type": "p",
+      "text": "If a user does not agree to the revised Terms, they must stop using the Platform and may close their Account."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "50. ASSIGNMENT",
+      "id": "50-assignment"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may assign, transfer, subcontract or otherwise deal with its rights and obligations under these Terms as part of:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "a corporate restructuring;"
+        },
+        {
+          "text": "merger;"
+        },
+        {
+          "text": "acquisition;"
+        },
+        {
+          "text": "sale of assets;"
+        },
+        {
+          "text": "financing transaction; or"
+        },
+        {
+          "text": "other legitimate business arrangement, provided that such assignment does not reduce any mandatory legal rights available to users."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Users may not assign or transfer their rights or obligations under these Terms without the prior written consent of Travelo Services."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "51. SEVERABILITY",
+      "id": "51-severability"
+    },
+    {
+      "type": "p",
+      "text": "If any provision of these Terms is found by a court or other competent authority to be unlawful, invalid or unenforceable, that provision shall be deemed severed only to the extent necessary."
+    },
+    {
+      "type": "p",
+      "text": "The remaining provisions shall remain in full force and effect."
+    },
+    {
+      "type": "p",
+      "text": "Where possible, any invalid provision shall be interpreted or replaced with a lawful provision that most closely reflects the original commercial intention."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "52. WAIVER",
+      "id": "52-waiver"
+    },
+    {
+      "type": "p",
+      "text": "Failure or delay by Travelo Services in exercising any right or remedy under these Terms shall not constitute a waiver of that right or remedy."
+    },
+    {
+      "type": "p",
+      "text": "A waiver shall be effective only if made in writing and signed by an authorised representative of Travelo Services."
+    },
+    {
+      "type": "p",
+      "text": "Any waiver of one breach shall not constitute a waiver of any subsequent breach."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "53. ENTIRE AGREEMENT",
+      "id": "53-entire-agreement"
+    },
+    {
+      "type": "p",
+      "text": "These Terms, together with any documents expressly incorporated by reference, including the Privacy Policy and any additional policies applicable to specific services, constitute the entire agreement between Travelo Services and the user concerning use of the Platform."
+    },
+    {
+      "type": "p",
+      "text": "These Terms supersede all prior agreements, representations, understandings and communications relating to the same subject matter, except where otherwise required by applicable law."
+    },
+    {
+      "type": "p",
+      "text": "Nothing in this clause excludes liability for fraudulent misrepresentation."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "54. NO PARTNERSHIP OR AGENCY",
+      "id": "54-no-partnership-or-agency"
+    },
+    {
+      "type": "p",
+      "text": "Nothing contained in these Terms shall be construed as creating:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "a partnership;"
+        },
+        {
+          "text": "joint venture;"
+        },
+        {
+          "text": "agency relationship;"
+        },
+        {
+          "text": "employment relationship; or"
+        },
+        {
+          "text": "fiduciary relationship between Travelo Services and any Passenger, Driver, Fleet Operator or other user, except where such relationship is expressly required by applicable law."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Drivers remain independent transportation providers unless mandatory legislation determines otherwise."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "55. THIRD-PARTY RIGHTS",
+      "id": "55-third-party-rights"
+    },
+    {
+      "type": "p",
+      "text": "Except where expressly provided by applicable law, no person who is not a party to these Terms shall have any right to enforce any provision of these Terms."
+    },
+    {
+      "type": "p",
+      "text": "This clause does not affect any legal rights that cannot lawfully be excluded."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "56. NOTICES",
+      "id": "56-notices"
+    },
+    {
+      "type": "h3",
+      "text": "56.1 Notices to Users",
+      "id": "56-1-notices-to-users"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services may provide notices by:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "email;"
+        },
+        {
+          "text": "SMS;"
+        },
+        {
+          "text": "in-app notification;"
+        },
+        {
+          "text": "website publication; or"
+        },
+        {
+          "text": "any other reasonable electronic communication method."
+        }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Notices shall be deemed received when transmitted, unless proven otherwise."
+    },
+    {
+      "type": "h3",
+      "text": "56.2 Notices to Travelo Services",
+      "id": "56-2-notices-to-travelo-services"
+    },
+    {
+      "type": "p",
+      "text": "Users may send formal notices to Travelo Services using the official contact details provided in Clause 58."
+    },
+    {
+      "type": "p",
+      "text": "Users are responsible for ensuring that any notice sent contains sufficient information to identify the relevant Account or Booking."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "57. LANGUAGE",
+      "id": "57-language"
+    },
+    {
+      "type": "p",
+      "text": "These Terms are drafted in the English language."
+    },
+    {
+      "type": "p",
+      "text": "Where Travelo Services provides translations for convenience, the English version shall prevail in the event of any inconsistency, unless mandatory local law requires otherwise."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "58. CONTACT INFORMATION",
+      "id": "58-contact-information"
+    },
+    {
+      "type": "p",
+      "text": "Users may contact Travelo Services using the following details:"
+    },
+    {
+      "type": "p",
+      "text": "Company Name: Travelo Services"
+    },
+    {
+      "type": "p",
+      "text": "Registered Address: CH49 4XL, United Kingdom"
+    },
+    {
+      "type": "p",
+      "text": "Website: https://traveloservices.com"
+    },
+    {
+      "type": "p",
+      "text": "Support Email: traveloservices1@gmail.com"
+    },
+    {
+      "type": "p",
+      "text": "Support Telephone: 0151 650 0000"
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "59. EFFECTIVE DATE AND VERSION",
+      "id": "59-effective-date-and-version"
+    },
+    {
+      "type": "p",
+      "text": "Document Title: Travelo Services Terms & Conditions"
+    },
+    {
+      "type": "p",
+      "text": "Version: 1.0"
+    },
+    {
+      "type": "p",
+      "text": "Effective Date: {{date}}"
+    },
+    {
+      "type": "p",
+      "text": "These Terms remain in force until amended or replaced by Travelo Services in accordance with Clause 49."
+    },
+    {
+      "type": "p",
+      "text": "Users are encouraged to review the latest version periodically to remain informed of any updates."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "Document Control",
+      "id": "document-control"
+    },
+    {
+      "type": "table",
+      "head": ["Document information", "Details"],
+      "rows": [
+        ["Document Title", "Travelo Services Terms & Conditions"],
+        ["Company", "Travelo Services"],
+        ["Version", "1.0"],
+        ["Status", "Final"],
+        ["Effective Date", "{{date}}"],
+        ["Last Review Date", "{{date}}"],
+        [
+          "Next Scheduled Review",
+          "12 months after the Effective Date, or earlier if required by law or business changes"
+        ],
+        ["Approved By", "Travelo Services"],
+        [
+          "Applies To",
+          "Website, Passenger App, Driver App, Fleet Portal, Corporate Portal, Admin Portal and all related Platform services"
+        ]
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h3",
+      "text": "Revision History",
+      "id": "revision-history"
+    },
+    {
+      "type": "table",
+      "head": ["Version", "Date", "Description"],
+      "rows": [["1.0", "{{date}}", "Initial commercial release of the Travelo Services Terms & Conditions."]]
+    },
+    {
+      "type": "p",
+      "text": "Future revisions may be made to reflect changes in applicable legislation, regulatory requirements, business operations, payment services, Platform functionality or user protections."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "Website And Mobile Application Publication",
+      "id": "website-and-mobile-application-publication"
+    },
+    {
+      "type": "p",
+      "text": "These Terms are intended to govern the use of:"
+    },
+    {
+      "type": "list",
+      "alpha": false,
+      "items": [
+        {
+          "text": "the Travelo Services website;"
+        },
+        {
+          "text": "Passenger mobile applications;"
+        },
+        {
+          "text": "Driver mobile applications;"
+        },
+        {
+          "text": "Fleet Operator portals;"
+        },
+        {
+          "text": "Corporate customer portals;"
+        },
+        {
+          "text": "administrative systems;"
+        },
+        {
+          "text": "customer support systems; and"
+        },
+        {
+          "text": "any future software, APIs or digital services operated by or on behalf of Travelo Services. Where specific services are subject to additional terms, those additional terms shall apply alongside these Terms. In the event of a conflict, the more specific terms shall prevail to the extent of the inconsistency."
+        }
+      ]
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "Regulatory Compliance",
+      "id": "regulatory-compliance"
+    },
+    {
+      "type": "p",
+      "text": "Travelo Services intends to operate its Platform in accordance with all applicable legislation, regulatory requirements and licensing obligations within each jurisdiction in which it provides services. Nothing in these Terms is intended to exclude, restrict or limit any statutory right or consumer protection that cannot lawfully be excluded. If any provision of these Terms conflicts with a mandatory legal requirement, that mandatory requirement shall prevail only to the extent necessary, and the remaining provisions shall continue in full force and effect."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "Interpretation",
+      "id": "interpretation"
+    },
+    {
+      "type": "p",
+      "text": "Headings and titles are included for convenience only and do not affect the interpretation of these Terms. Words importing the singular include the plural and vice versa where the context permits. References to any law include amendments, replacements, re-enactments and subordinate legislation made under that law. References to “including”, “includes” or similar expressions shall be interpreted as meaning “including without limitation”."
+    },
+    {
+      "type": "hr"
+    },
+    {
+      "type": "h2",
+      "text": "Final Legal Statement",
+      "id": "final-legal-statement"
+    },
+    {
+      "type": "p",
+      "text": "These Terms and Conditions constitute the complete contractual agreement governing access to and use of the Travelo Services Platform by Passengers, Drivers, Fleet Operators, Corporate Customers and other authorised users. By creating an Account, accessing the Platform, requesting or accepting a Booking, using any payment service, or otherwise using the Platform, each user confirms that they have read, understood and agreed to be legally bound by these Terms. Users who do not agree to these Terms must immediately discontinue use of the Platform."
+    }
+  ]
+}
