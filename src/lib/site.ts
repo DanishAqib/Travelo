@@ -27,11 +27,11 @@ export const site = {
   // The apps are not public yet, so the store badges show "Coming Soon". Add the listing URLs when the client sends them.
   appStoreUrl: undefined as string | undefined,
   playStoreUrl: undefined as string | undefined,
-  // TODO: the client is sending the official profile URLs. Profiles without a URL are hidden; the row disappears if none are set.
+  // Official profiles from the client (tracking parameters removed). Profiles without a URL are hidden.
   social: [
-    { network: "facebook", name: "Facebook", href: undefined },
-    { network: "instagram", name: "Instagram", href: undefined },
-    { network: "tiktok", name: "TikTok", href: undefined },
+    { network: "facebook", name: "Facebook", href: "https://www.facebook.com/profile.php?id=100089640798209" },
+    { network: "instagram", name: "Instagram", href: "https://www.instagram.com/travelo_taxi/" },
+    { network: "tiktok", name: "TikTok", href: "https://www.tiktok.com/@travelo.services" },
   ] as { network: "facebook" | "instagram" | "tiktok"; name: string; href?: string }[],
 } as const;
 
