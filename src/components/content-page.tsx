@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 
-import { LiveBadge } from "@/components/home/hero";
+import { ComingSoonBadge } from "@/components/home/bidding-launch";
 import { cx, DownloadAppButton } from "@/components/ui";
 
 /** Dark long-form layout used by the About, Become a Driver and Services pages. */
@@ -86,7 +86,7 @@ export function Block({ children, className }: { children: ReactNode; className?
   return <section className={cx("reveal mt-16 first:mt-0", className)}>{children}</section>;
 }
 
-/** Closing call-to-action shared by the long-form pages, with the floating "live" badge from the design. */
+/** Closing call-to-action shared by the long-form pages, with a floating "coming soon" badge. */
 export function ClosingCta({
   heading,
   className,
@@ -102,7 +102,9 @@ export function ClosingCta({
         {heading}
         <DownloadAppButton className={cx("mt-14", buttonClassName)} />
       </section>
-      <LiveBadge className="fixed bottom-5 left-5 z-40 hidden shadow-[0_8px_30px_rgb(0_0_0/0.5)] backdrop-blur-md lg:inline-flex" />
+      <ComingSoonBadge className="fixed bottom-5 left-5 z-40 hidden shadow-[0_8px_30px_rgb(0_0_0/0.5)] backdrop-blur-md lg:inline-flex">
+        Coming soon · UK · Malta · Pakistan
+      </ComingSoonBadge>
     </>
   );
 }

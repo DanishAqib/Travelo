@@ -1,5 +1,5 @@
 import { ContactForm } from "@/components/contact-form";
-import { InfoIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/icons";
+import { InfoIcon, MailIcon, MapPinIcon } from "@/components/icons";
 import { Pill, stagger } from "@/components/ui";
 import { inboxes, mailtoWithDetails, type Inbox } from "@/lib/contact";
 import { pageMetadata } from "@/lib/seo";
@@ -10,8 +10,6 @@ export const metadata = pageMetadata({
   description:
     "Contact Travelo Services for bookings, account enquiries, payments, lost property, complaints, driver support or business enquiries across the UK, Malta and Pakistan.",
 });
-
-const { contact } = site;
 
 const emailCards: { inbox: Inbox; title: string; detail: string }[] = [
   { inbox: "support", title: "Passenger support", detail: "Bookings, payments, lost property & complaints" },
@@ -64,33 +62,16 @@ export default function ContactPage() {
           ))}
         </ul>
 
-        <ul className="mt-4 grid gap-4 sm:grid-cols-2">
-          <li style={stagger(0)} className={cardClass}>
-            <span className={iconClass}>
-              <PhoneIcon className="size-[22px]" />
-            </span>
-            <div>
-              <p className={labelClass}>Phone</p>
-              <a href={`tel:${contact.phoneE164}`} className="text-sm leading-[22.75px] font-semibold hover:text-pink">
-                {contact.phone}
-              </a>
-              <p className="mt-1 text-xs leading-relaxed text-white/40">Lines open {contact.supportHours}</p>
-            </div>
-          </li>
-          <li style={stagger(1)} className={cardClass}>
-            <span className={iconClass}>
-              <MapPinIcon className="size-[22px]" />
-            </span>
-            <div>
-              <p className={labelClass}>Registered Address</p>
-              <address className="text-sm leading-[22.75px] font-semibold not-italic">
-                {site.name} {contact.address.postalCode},
-                <br />
-                {contact.address.country}
-              </address>
-            </div>
-          </li>
-        </ul>
+        <div style={stagger(0)} className={`${cardClass} mt-4`}>
+          <span className={iconClass}>
+            <MapPinIcon className="size-[22px]" />
+          </span>
+          <div>
+            <p className={labelClass}>Location</p>
+            <p className="text-sm leading-[22.75px] font-semibold">{site.contact.location}</p>
+            <p className="mt-1 text-xs leading-relaxed text-white/40">Coming soon to the UK, Malta and Pakistan</p>
+          </div>
+        </div>
 
         <section
           aria-labelledby="support-title"
@@ -108,13 +89,6 @@ export default function ContactPage() {
                 We aim to respond to all enquiries as quickly as possible. When emailing us directly, please include{" "}
                 <span className="font-semibold text-white/70">your country</span> and{" "}
                 <span className="font-semibold text-white/70">booking or reference number</span> so we can help faster.
-              </p>
-              <p className="mt-1 text-sm leading-[22.75px] text-white/50">
-                For urgent booking enquiries, please call{" "}
-                <a href={`tel:${contact.phoneE164}`} className="font-bold text-pink hover:underline">
-                  {contact.phone}
-                </a>{" "}
-                — lines are open <span className="font-semibold text-white/70">{contact.supportHours}</span>.
               </p>
             </div>
           </div>

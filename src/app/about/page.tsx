@@ -15,9 +15,9 @@ const mission = [
 ];
 
 const locations = [
-  { flag: "🇬🇧", name: "United Kingdom", text: "Providing dependable transport solutions for local communities." },
-  { flag: "🇲🇹", name: "Malta", text: "Supporting visitors and residents with convenient travel options." },
-  { flag: "🇵🇰", name: "Pakistan", text: "Connecting customers with safe and accessible transport services." },
+  { flag: "🇬🇧", name: "United Kingdom", text: "Coming soon: dependable transport for local communities." },
+  { flag: "🇲🇹", name: "Malta", text: "Coming soon: convenient travel for visitors and residents." },
+  { flag: "🇵🇰", name: "Pakistan", text: "Coming soon: safe and accessible transport for passengers." },
 ];
 
 const reasons = [
@@ -72,10 +72,10 @@ export default function AboutPage() {
         </Block>
 
         <Block>
-          <BigHeading id="our-locations">Our Locations</BigHeading>
+          <BigHeading id="our-locations">Regions</BigHeading>
           <Prose className="mt-16 text-center">
-            <Kicker as="h3">Serving Communities Across the World</Kicker>
-            <p>Travelo is expanding its services across:</p>
+            <Kicker as="h3">UK · Malta · Pakistan</Kicker>
+            <p>Travelo is launching in all three countries at the same time:</p>
             <ul className="flex flex-col gap-[30.875px]">
               {locations.map((location) => (
                 <li key={location.name}>

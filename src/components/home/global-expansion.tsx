@@ -1,26 +1,22 @@
-import { Accent, cx, SectionIntro, stagger } from "@/components/ui";
+import Image from "next/image";
+
+import { Accent, SectionIntro, stagger } from "@/components/ui";
 
 const regions = [
   {
     flag: "🇬🇧",
     name: "United Kingdom",
-    status: "Active",
-    body: "Serving major cities and towns across England, Scotland, Wales, and Northern Ireland with a rapidly growing driver network.",
-    cities: ["Manchester", "London", "Birmingham", "Leeds", "Sheffield"],
+    body: "Bringing passenger bidding to taxi and private hire journeys in towns and cities across the UK.",
   },
   {
     flag: "🇲🇹",
     name: "Malta",
-    status: "Active",
-    body: "Operating across Malta and Gozo, connecting passengers throughout the Maltese Islands with trusted local drivers.",
-    cities: ["Valletta", "Sliema", "St. Julian's", "Mdina", "Gozo"],
+    body: "Connecting passengers with trusted local drivers across the Maltese Islands.",
   },
   {
     flag: "🇵🇰",
     name: "Pakistan",
-    status: "Expanding",
-    body: "Rapidly expanding across major Pakistani cities, bringing modern ride-hailing technology to millions of new passengers.",
-    cities: ["Karachi", "Lahore", "Islamabad", "Rawalpindi", "Faisalabad"],
+    body: "Bringing a fair, transparent way to agree fares to passengers and drivers in Pakistan.",
   },
 ];
 
@@ -34,34 +30,26 @@ export function GlobalExpansion() {
       <div className="container-site">
         <SectionIntro
           id="regions-title"
-          pill="Global Reach"
+          pill="Regions"
           title={
             <>
-              Expanding Smarter Travel
-              <br className="hidden sm:block" /> <Accent>Across Multiple Regions</Accent>
+              UK · Malta · Pakistan
+              <br className="hidden sm:block" /> <Accent>Launching Together</Accent>
             </>
           }
-          lead="From the heart of the United Kingdom to the Mediterranean islands and the subcontinent of Pakistan — Travelo is growing fast and building the future of transportation."
+          lead="Travelo is launching in all three countries at the same time, with the same bidding system for passengers and drivers."
           leadClassName="text-white/45"
         />
 
-        <div className="reveal mt-20 overflow-hidden rounded-3xl border border-white/6 bg-night-650 p-8">
-          <ol className="flex flex-col items-center justify-center gap-5 sm:flex-row sm:gap-8">
-            {regions.map((region, index) => (
-              <li key={region.name} className="flex items-center gap-3">
-                <span
-                  aria-hidden="true"
-                  className="size-3 rounded-full bg-maroon shadow-[0_0_20px_rgb(107_15_26/0.38),0_0_0_4px_rgb(107_15_26/0.19)]"
-                />
-                <span className="text-sm leading-5 font-semibold text-white/60">
-                  <span aria-hidden="true">{region.flag}</span> {region.name}
-                </span>
-                {index < regions.length - 1 ? (
-                  <span aria-hidden="true" className="hidden h-px w-12 bg-maroon/25 sm:block" />
-                ) : null}
-              </li>
-            ))}
-          </ol>
+        <div className="reveal relative mx-auto mt-14 aspect-[620/282] w-full max-w-[720px]">
+          <Image
+            src="/images/coverage-map.svg"
+            alt="Map highlighting the United Kingdom, Malta and Pakistan"
+            width={940}
+            height={536}
+            unoptimized
+            className="absolute top-1/2 left-1/2 w-[151.6%] max-w-none -translate-x-1/2 -translate-y-1/2"
+          />
         </div>
 
         <ul className="mt-14 grid gap-6 md:grid-cols-3">
@@ -75,29 +63,12 @@ export function GlobalExpansion() {
                 <span aria-hidden="true" className="text-5xl leading-none">
                   {region.flag}
                 </span>
-                <span
-                  className={cx(
-                    "rounded-full border px-2.5 py-1 text-[10px] leading-[15px] font-extrabold tracking-[0.05em] uppercase",
-                    region.status === "Active"
-                      ? "border-go/30 bg-go/15 text-go-light"
-                      : "border-maroon/25 bg-maroon/13 text-pink",
-                  )}
-                >
-                  {region.status}
+                <span className="rounded-full border border-maroon/25 bg-maroon/13 px-2.5 py-1 text-[10px] leading-[15px] font-extrabold tracking-[0.05em] text-pink uppercase">
+                  Coming soon
                 </span>
               </div>
               <h3 className="mt-5 text-xl leading-7 font-extrabold">{region.name}</h3>
               <p className="mt-3 text-sm leading-[22.75px] text-white/40">{region.body}</p>
-              <ul className="mt-6 flex flex-wrap gap-2" aria-label={`Cities in ${region.name}`}>
-                {region.cities.map((city) => (
-                  <li
-                    key={city}
-                    className="rounded-full border border-maroon/16 bg-maroon/9 px-3 py-1.5 text-xs leading-4 font-semibold text-pink"
-                  >
-                    {city}
-                  </li>
-                ))}
-              </ul>
             </li>
           ))}
         </ul>

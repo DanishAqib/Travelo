@@ -6,7 +6,7 @@ import { twMerge } from "tailwind-merge";
 
 import { GooglePlayLogo } from "@/components/brand-icons";
 import { AppleIcon, ArrowRightIcon, CheckIcon, ListCheckIcon } from "@/components/icons";
-import { site } from "@/lib/site";
+import { nav, site } from "@/lib/site";
 
 export function cx(...classes: (string | false | null | undefined)[]) {
   return twMerge(classes.filter(Boolean).join(" "));
@@ -67,10 +67,11 @@ export function Button({ href, variant = "primary", size = "md", className, chil
   );
 }
 
+/** Points to the app section. The apps are not public yet, so it reads "App Coming Soon" by default. */
 export function DownloadAppButton({
   variant = "primary",
   size = "md",
-  label = "Download App",
+  label = nav.download.label,
   className,
 }: {
   variant?: "primary" | "white";
@@ -79,8 +80,7 @@ export function DownloadAppButton({
   className?: string;
 }) {
   return (
-    <Button href="/#download" variant={variant} size={size} className={className}>
-      <AppleIcon className={size === "lg" ? "size-5" : "size-5"} />
+    <Button href={nav.download.href} variant={variant} size={size} className={className}>
       {label}
     </Button>
   );
@@ -95,26 +95,49 @@ export function ArrowLabel({ children }: { children: ReactNode }) {
   );
 }
 
+const stores = [
+  { name: "App Store", action: "Download on the", href: site.appStoreUrl, Logo: AppleIcon, logoClass: "size-7" },
+  { name: "Google Play", action: "Get it on", href: site.playStoreUrl, Logo: GooglePlayLogo, logoClass: "size-6" },
+];
+
+/** Store badges; a store without a listing URL shows "Coming soon" and is not a link. */
 export function StoreButtons({ className }: { className?: string }) {
-  const base =
-    "inline-flex items-center gap-3 rounded-2xl bg-white px-6 py-3.5 text-ink-soft shadow-[0_8px_30px_rgb(255_255_255/0.12)] transition-transform duration-200 hover:-translate-y-0.5";
+  const base = "inline-flex items-center gap-3 rounded-2xl bg-white px-6 py-3.5 text-ink-soft";
   return (
-    <div className={cx("flex flex-wrap gap-4", className)}>
-      <a href={site.appStoreUrl} target="_blank" rel="noopener noreferrer" className={base}>
-        <AppleIcon className="size-7" />
-        <span className="flex flex-col">
-          <span className="text-[10px] leading-[10px] font-semibold text-store">Download on the</span>
-          <span className="text-sm leading-[17.5px] font-extrabold">App Store</span>
-        </span>
-      </a>
-      <a href={site.playStoreUrl} target="_blank" rel="noopener noreferrer" className={base}>
-        <GooglePlayLogo className="size-6" />
-        <span className="flex flex-col">
-          <span className="text-[10px] leading-[10px] font-semibold text-store">Get it on</span>
-          <span className="text-sm leading-[17.5px] font-extrabold">Google Play</span>
-        </span>
-      </a>
-    </div>
+    <ul className={cx("flex flex-wrap gap-4", className)}>
+      {stores.map(({ name, action, href, Logo, logoClass }) => {
+        const content = (
+          <>
+            <Logo className={logoClass} />
+            <span className="flex flex-col">
+              <span className="text-[10px] leading-[10px] font-semibold text-store">
+                {href ? action : "Coming soon to"}
+              </span>
+              <span className="text-sm leading-[17.5px] font-extrabold">{name}</span>
+            </span>
+          </>
+        );
+        return (
+          <li key={name}>
+            {href ? (
+              <a
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cx(
+                  base,
+                  "shadow-[0_8px_30px_rgb(255_255_255/0.12)] transition-transform duration-200 hover:-translate-y-0.5",
+                )}
+              >
+                {content}
+              </a>
+            ) : (
+              <span className={cx(base, "opacity-80")}>{content}</span>
+            )}
+          </li>
+        );
+      })}
+    </ul>
   );
 }
 

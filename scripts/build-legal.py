@@ -15,7 +15,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_DIR = os.path.join(ROOT, "src", "content", "legal")
 
 # The PDFs reference a temporary Figma preview URL; the live domain replaces it.
-REPLACEMENTS = {"https://gala-motion-22193860.figma.site/": "https://traveloservices.com"}
+REPLACEMENTS = {
+    "https://gala-motion-22193860.figma.site/": "https://traveloservices.com",
+    # Client: use the domain inboxes instead of the Gmail address.
+    "traveloservices1@gmail.com": "support@traveloservices.com",
+}
+# Client: show only "Wirral, United Kingdom" as the location, and no phone number or registered address.
+LOCATION = "Wirral, United Kingdom"
+PHONE = "0151 650 0000"
+ADDRESS_PARTS = {"CH49 4XL", "CH49 4XL, United Kingdom", "United Kingdom"}
 
 H2 = re.compile(r"^(\d+)\.\s+([A-Z0-9][A-Z0-9 ,’'&()/\-–—.:]+)$")
 H3 = re.compile(r"^(\d+\.\d+(?:\.\d+)?)\s+(\S.*)$")
@@ -127,7 +135,37 @@ def tidy(blocks, pdf, heading):
             continue
         out.append(b)
     out = [b for i, b in enumerate(out) if not (b["type"] == "hr" and i and out[i - 1]["type"] == "hr")]
-    return replace_placeholders(out)
+    return replace_placeholders(contact_details(out))
+
+
+def contact_details(blocks):
+    """Swaps the PDFs' phone number and registered address for the contact details the client approved."""
+    out = []
+    i = 0
+    while i < len(blocks):
+        b = blocks[i]
+        text = b.get("text", "") if b["type"] == "p" else ""
+        nxt = blocks[i + 1].get("text", "") if i + 1 < len(blocks) else ""
+        if text.endswith("Telephone:") and nxt == PHONE:
+            i += 2
+            continue
+        if text.endswith("Telephone: " + PHONE):
+            i += 1
+            continue
+        if text == "Registered Address:":
+            out.append({"type": "p", "text": "Location:"})
+            out.append({"type": "p", "text": LOCATION})
+            i += 1
+            while i < len(blocks) and blocks[i].get("text") in ADDRESS_PARTS:
+                i += 1
+            continue
+        if text.startswith("Registered Address: "):
+            out.append({"type": "p", "text": "Location: " + LOCATION})
+            i += 1
+            continue
+        out.append(b)
+        i += 1
+    return out
 
 
 def replace_placeholders(value):

@@ -1,6 +1,7 @@
 import { AppDownload } from "@/components/home/app-download";
 import { AutoAccept } from "@/components/home/auto-accept";
 import { BiddingFeature } from "@/components/home/bidding-feature";
+import { BiddingLaunch } from "@/components/home/bidding-launch";
 import { FinalCta } from "@/components/home/final-cta";
 import { GlobalExpansion } from "@/components/home/global-expansion";
 import { Hero } from "@/components/home/hero";
@@ -16,6 +17,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <BiddingLaunch />
       <HowItWorks />
       <BiddingFeature />
       <AutoAccept />

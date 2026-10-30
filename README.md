@@ -16,7 +16,7 @@ npm run build   # production build; every page is statically prerendered
 | `RESEND_API_KEY`       | Resend API key for the contact form |
 | `CONTACT_FROM_EMAIL`   | Sender on a Resend-verified domain, e.g. `Travelo Website <website@traveloservices.com>` |
 
-The contact form routes each enquiry type to `drivers@`, `support@` or `info@traveloservices.com` (see `src/lib/contact.ts`), with country and enquiry type in the subject. Without the Resend variables it asks visitors to email the right inbox directly.
+The contact form routes each enquiry type to `driver@`, `support@` or `info@traveloservices.com` (see `src/lib/contact.ts`), with country and enquiry type in the subject. Without the Resend variables it asks visitors to email the right inbox directly.
 
 ## Where things live
 

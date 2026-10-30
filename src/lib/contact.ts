@@ -1,7 +1,7 @@
 // Contact routing from the client's "Email Setup Requirements" brief. Safe to import on the client.
 
 export const inboxes = {
-  drivers: { address: "drivers@traveloservices.com", label: "Driver support" },
+  drivers: { address: "driver@traveloservices.com", label: "Driver support" },
   support: { address: "support@traveloservices.com", label: "Passenger enquiries & complaints" },
   info: { address: "info@traveloservices.com", label: "General & business enquiries" },
 } as const;

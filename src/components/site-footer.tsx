@@ -1,20 +1,12 @@
 import { cacheLife } from "next/cache";
 import Link from "next/link";
 
-import {
-  FacebookLogo,
-  GlobeIcon,
-  InstagramLogo,
-  LinkedInLogo,
-  MailLineIcon,
-  PhoneLineIcon,
-  XLogo,
-} from "@/components/brand-icons";
+import { FacebookLogo, GlobeIcon, InstagramLogo, MailLineIcon, TikTokLogo } from "@/components/brand-icons";
 import { LogoMark } from "@/components/site-header";
 import { inboxes, mailtoWithDetails } from "@/lib/contact";
 import { footerColumns, site } from "@/lib/site";
 
-const socialIcons = { x: XLogo, facebook: FacebookLogo, linkedin: LinkedInLogo, instagram: InstagramLogo };
+const socialIcons = { facebook: FacebookLogo, instagram: InstagramLogo, tiktok: TikTokLogo };
 
 const linkClass = "block py-2 text-sm leading-5 text-white/28 transition-colors hover:text-white/70 sm:inline sm:py-0";
 
@@ -30,15 +22,16 @@ export async function SiteFooter() {
   return (
     <footer className="bg-night-950 pt-16 pb-8">
       <div className="container-site">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
+        <div className="grid gap-10 sm:grid-cols-[2fr_1fr_1fr]">
           <div>
             <Link href="/" className="flex items-center gap-3">
               <LogoMark />
               <span className="text-base leading-6 font-extrabold tracking-[-0.025em]">{site.name}</span>
             </Link>
             <p className="mt-4 max-w-[349px] text-sm leading-relaxed text-white/28">
-              The next-generation taxi and private hire platform expanding across the UK, Malta, and Pakistan.
+              The next-generation taxi and private hire platform, coming soon to the UK, Malta and Pakistan.
             </p>
+            <p className="mt-3 text-sm leading-relaxed text-white/28">Based in {site.contact.location}</p>
             {profiles.length > 0 ? (
               <ul className="flex gap-2.5 py-6" aria-label="Social media">
                 {profiles.map((social) => {
@@ -66,13 +59,9 @@ export async function SiteFooter() {
               <ul className="mt-3 flex flex-col text-sm leading-5 sm:mt-5 sm:gap-3">
                 {column.links.map((link) => (
                   <li key={link.label}>
-                    {link.href ? (
-                      <Link href={link.href} className={linkClass}>
-                        {link.label}
-                      </Link>
-                    ) : (
-                      <span className="block py-2 text-sm leading-5 text-white/28 sm:inline sm:py-0">{link.label}</span>
-                    )}
+                    <Link href={link.href} className={linkClass}>
+                      {link.label}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -81,14 +70,14 @@ export async function SiteFooter() {
         </div>
 
         <ul className="mt-16 grid gap-6 rounded-2xl border border-white/6 bg-white/[0.024] p-6 text-center sm:grid-cols-3">
-          <FooterContact icon={<MailLineIcon className="size-5" />} label="Email">
-            <a href={mailtoWithDetails("info")} className="hover:text-white">
+          <FooterContact icon={<MailLineIcon className="size-5" />} label="General enquiries">
+            <a href={mailtoWithDetails("info")} className="break-all hover:text-white">
               {inboxes.info.address}
             </a>
           </FooterContact>
-          <FooterContact icon={<PhoneLineIcon className="size-5" />} label="Phone">
-            <a href={`tel:${site.contact.phoneE164}`} className="hover:text-white">
-              {site.contact.phone}
+          <FooterContact icon={<MailLineIcon className="size-5" />} label="Customer support">
+            <a href={mailtoWithDetails("support")} className="break-all hover:text-white">
+              {inboxes.support.address}
             </a>
           </FooterContact>
           <FooterContact icon={<GlobeIcon className="size-5" />} label="Regions">
@@ -100,24 +89,12 @@ export async function SiteFooter() {
           <p className="text-xs leading-4 text-white/22">
             © {year} {site.legalName}. All rights reserved.
           </p>
-          <ul className="flex gap-6 text-xs leading-4">
-            <li>
-              <Link
-                href="/privacy-policy"
-                className="inline-block py-2 text-xs leading-4 text-white/22 hover:text-white/60 sm:py-0"
-              >
-                Privacy Policy
-              </Link>
-            </li>
-            <li>
-              <Link
-                href="/terms-and-conditions"
-                className="inline-block py-2 text-xs leading-4 text-white/22 hover:text-white/60 sm:py-0"
-              >
-                Terms &amp; Conditions
-              </Link>
-            </li>
-          </ul>
+          <a
+            href={mailtoWithDetails("drivers")}
+            className="inline-block py-2 text-xs leading-4 text-white/22 hover:text-white/60 sm:py-0"
+          >
+            Driver enquiries: {inboxes.drivers.address}
+          </a>
         </div>
       </div>
     </footer>

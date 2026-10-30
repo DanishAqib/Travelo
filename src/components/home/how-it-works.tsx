@@ -46,15 +46,15 @@ const steps: Step[] = [
   {
     number: "04",
     title: "Confirm & Travel",
-    body: "Accept your preferred offer, track your driver live on the map, and travel with complete confidence.",
+    body: "Accept your preferred offer, track your driver on the map, and travel with complete confidence.",
     icon: CircleCheckIcon,
   },
 ];
 
 const highlights = [
-  { value: "Up to 40%", label: "Average saving" },
-  { value: "3 sec", label: "Avg. bid time" },
-  { value: "10K+", label: "Active drivers" },
+  { value: "You", label: "Propose the fare" },
+  { value: "Drivers", label: "Accept or counter" },
+  { value: "3", label: "Launch countries" },
 ];
 
 export function HowItWorks() {

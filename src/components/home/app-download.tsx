@@ -1,5 +1,5 @@
 import phoneWelcome from "@/assets/phone-welcome.png";
-import { StarIcon } from "@/components/icons";
+import { ClockIcon } from "@/components/icons";
 import { Pill, PhoneMockup, StoreButtons } from "@/components/ui";
 
 const features = [
@@ -26,15 +26,16 @@ export function AppDownload() {
       />
       <div className="container-site relative">
         <div className="reveal flex flex-col items-center text-center">
-          <Pill className="border-maroon/31">Available on iOS &amp; Android</Pill>
+          <Pill className="border-maroon/31">Coming Soon to iOS &amp; Android</Pill>
           <h2 id="download-title" className="heading-xl mt-6 text-balance">
-            Download the{" "}
+            The{" "}
             <span className="bg-[linear-gradient(135deg,#ffffff_30%,#f0a0aa_100%)] bg-clip-text text-transparent">
               Travelo App
             </span>
           </h2>
           <p className="lead mt-4 max-w-[576px] text-white/50">
-            One tap to book. Real bids from real drivers. Available right now in the UK.
+            Propose your fare and agree the price with your driver. The apps are not available yet, but they are on the
+            way.
           </p>
         </div>
 
@@ -56,19 +57,18 @@ export function AppDownload() {
             </ul>
 
             <div className="mt-10 flex items-center gap-5 rounded-2xl border border-maroon/31 bg-[linear-gradient(135deg,#1c0d10_0%,#130709_100%)] p-5 shadow-[0_8px_40px_rgb(107_15_26/0.094)]">
-              <div className="shrink-0">
-                <p className="text-[30px] leading-[30px] font-extrabold">4.9</p>
-                <p className="flex gap-0.5 pt-1 text-pink" role="img" aria-label="Rated 4.9 out of 5">
-                  {Array.from({ length: 5 }, (_, index) => (
-                    <StarIcon key={index} className="size-3" />
-                  ))}
-                </p>
-              </div>
+              <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-maroon text-white">
+                <ClockIcon className="size-6" />
+              </span>
               <span aria-hidden="true" className="h-[46px] w-px bg-white/20" />
               <p className="text-sm leading-[22.75px] text-white/70">
-                Rated by over <strong className="font-extrabold text-white">2,400+ riders</strong> across the UK.
+                <strong className="font-extrabold text-white">
+                  Launching in the UK, Malta and Pakistan at the same time.
+                </strong>
                 <br />
-                <span className="font-semibold text-pink">Launching soon in Malta &amp; Pakistan.</span>
+                <span className="font-semibold text-pink">
+                  Store links will be added here as soon as the apps are live.
+                </span>
               </p>
             </div>
 

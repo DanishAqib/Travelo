@@ -5,7 +5,7 @@ const modes = [
   {
     title: "Bidding Mode",
     tagline: "Compare. Negotiate. Choose.",
-    badge: "Active by Default",
+    badge: "Default Mode",
     body: "Receive competing offers from multiple nearby drivers. Review their prices, ratings and estimated arrival times, then pick the deal that works best for you — or counter-offer to negotiate further.",
     items: [
       "Multiple drivers compete for your journey",
