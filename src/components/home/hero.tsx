@@ -17,12 +17,18 @@ export function Hero() {
       <div className="container-site pt-28 pb-16 sm:pb-20 lg:pt-36 lg:pb-24">
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16">
           <div>
-            <p className="enter inline-flex items-center gap-2.5 rounded-full border border-brand/35 bg-maroon/25 py-1.5 pr-4 pl-1.5 text-[13px] leading-5 font-semibold sm:text-sm">
-              <span className="rounded-full bg-brand px-2.5 py-1 text-[11px] leading-4 font-extrabold tracking-[0.08em] text-night-900 uppercase">
+            <p className="enter inline-flex items-center gap-3 rounded-full border border-white/12 bg-white/[0.04] px-4 py-2 text-sm leading-5 backdrop-blur-sm sm:gap-3.5 sm:px-5 sm:py-2.5">
+              <span className="flex items-center gap-2 text-xs leading-4 font-extrabold tracking-[0.12em] text-brand uppercase">
+                <span aria-hidden="true" className="relative flex size-2">
+                  <span className="absolute inset-0 rounded-full bg-brand opacity-60 motion-safe:animate-ping" />
+                  <span className="relative size-2 rounded-full bg-brand" />
+                </span>
                 Coming soon
               </span>
-              <span className="sm:hidden">UK · Malta · Pakistan</span>
-              <span className="hidden sm:inline">Fare bidding in 🇬🇧 UK · 🇲🇹 Malta · 🇵🇰 Pakistan</span>
+              <span aria-hidden="true" className="h-4 w-px bg-white/15" />
+              <span className="font-medium text-white/80">
+                <span className="hidden sm:inline">Fare bidding in </span>UK · Malta · Pakistan
+              </span>
             </p>
             <h1
               id="hero-title"
