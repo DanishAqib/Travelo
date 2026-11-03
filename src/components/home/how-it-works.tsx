@@ -1,7 +1,6 @@
-import phoneDriverOffers from "@/assets/phone-driver-offers.png";
 import { BiddingTabs } from "@/components/home/bidding-tabs";
 import { CheckIcon, XIcon } from "@/components/icons";
-import { Accent, cx, PhoneMockup, SectionIntro, stagger } from "@/components/ui";
+import { Accent, cx, SectionIntro, stagger } from "@/components/ui";
 
 const comparison = [
   {
@@ -70,15 +69,8 @@ export function HowItWorks() {
           ))}
         </ul>
 
-        <div className="mt-16 grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_268px] lg:gap-16">
-          <div className="reveal">
-            <BiddingTabs />
-          </div>
-          <PhoneMockup
-            src={phoneDriverOffers}
-            alt="Travelo app screen listing offers from several drivers for one journey"
-            className="hidden lg:block"
-          />
+        <div className="reveal mt-12 sm:mt-16">
+          <BiddingTabs />
         </div>
       </div>
     </section>

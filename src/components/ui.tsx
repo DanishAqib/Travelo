@@ -306,3 +306,21 @@ export function PhoneMockup({
     </div>
   );
 }
+
+/** CSS phone bezel for live app screens (exported Figma screens or HTML mock-ups), 375×812 aspect. */
+export function PhoneFrame({ children, className }: { children: ReactNode; className?: string }) {
+  return (
+    <div className={cx("relative mx-auto w-[268px] shrink-0", className)}>
+      <div aria-hidden="true" className="absolute -inset-10 rounded-full bg-maroon opacity-30 blur-[64px]" />
+      <div className="relative rounded-[46px] bg-[#0a0a0e] p-[9px] shadow-[0_0_0_1.5px_rgb(255_255_255/0.14),0_50px_100px_rgb(0_0_0/0.8)]">
+        <div className="relative aspect-[375/812] overflow-hidden rounded-[37px] bg-white">
+          {children}
+          <span
+            aria-hidden="true"
+            className="absolute top-[7px] left-1/2 h-[22px] w-[78px] -translate-x-1/2 rounded-full bg-[#0a0a0e]"
+          />
+        </div>
+      </div>
+    </div>
+  );
+}
