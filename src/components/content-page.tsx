@@ -93,7 +93,7 @@ export function ClosingCta({
   buttonClassName,
 }: {
   heading: ReactNode;
-  /** Replaces the default "App Coming Soon" button. */
+  /** Replaces the default "Get the App" button. */
   action?: ReactNode;
   className?: string;
   buttonClassName?: string;

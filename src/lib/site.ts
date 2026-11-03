@@ -42,7 +42,7 @@ export const nav = {
     { label: "Contact Us", href: "/contact" },
   ],
   driver: { label: "Become a Driver", href: "/become-a-driver" },
-  download: { label: "App Coming Soon", href: "/#download" },
+  download: { label: "Get the App", href: "/#download" },
 } as const;
 
 export type FooterLink = { label: string; href: string };

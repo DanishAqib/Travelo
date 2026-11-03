@@ -74,7 +74,7 @@ export function Button({ href, variant = "primary", size = "md", className, chil
   );
 }
 
-/** Points to the app section. The apps are not public yet, so it reads "App Coming Soon" by default. */
+/** Points to the app section, which shows the apps as Coming Soon until store links are added. */
 export function DownloadAppButton({
   variant = "primary",
   size = "md",

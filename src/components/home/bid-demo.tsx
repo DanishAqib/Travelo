@@ -226,8 +226,8 @@ export function BidDemo() {
             </div>
           </div>
         </PhoneFrame>
-        <span className="absolute -top-3 -right-4 rotate-6 rounded-full bg-brand px-3 py-1.5 text-[11px] leading-4 font-extrabold tracking-[0.06em] text-night-900 uppercase shadow-[0_8px_20px_rgb(0_0_0/0.4)] sm:-right-8">
-          Coming soon
+        <span className="absolute -top-3 -right-4 rotate-6 rounded-full border border-white/15 bg-night-700 px-3 py-1.5 text-[11px] leading-4 font-extrabold tracking-[0.06em] text-white/80 uppercase shadow-[0_8px_20px_rgb(0_0_0/0.4)] sm:-right-8">
+          App preview
         </span>
       </div>
       <figcaption className="sr-only">

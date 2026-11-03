@@ -27,7 +27,7 @@ export function Hero() {
               </span>
               <span aria-hidden="true" className="h-4 w-px bg-white/15" />
               <span className="font-medium text-white/80">
-                <span className="hidden sm:inline">Fare bidding in </span>UK · Malta · Pakistan
+                <span className="hidden sm:inline">Launching in the </span>UK, Malta &amp; Pakistan
               </span>
             </p>
             <h1
