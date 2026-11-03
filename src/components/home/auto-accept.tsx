@@ -1,5 +1,5 @@
 import { ChevronsUpDownIcon, SlidersIcon, ZapIcon } from "@/components/icons";
-import { Accent, Button, CheckList, cx, SectionIntro, stagger } from "@/components/ui";
+import { Accent, CheckList, cx, DownloadAppButton, SectionIntro, stagger } from "@/components/ui";
 
 const modes = [
   {
@@ -41,26 +41,26 @@ export function AutoAccept() {
           id="auto-accept-title"
           title={
             <>
-              Auto-Accept — <Accent>Book Instantly</Accent>
+              Auto-Accept — <Accent tone="light">Book Instantly</Accent>
             </>
           }
           lead="Don't want to wait for competing offers? Enable Auto-Accept and Travelo automatically connects you with the first suitable available driver — getting you moving in seconds."
         />
 
-        <div className="mt-16 grid gap-6 lg:grid-cols-2">
+        <div className="mt-10 grid gap-4 sm:mt-16 sm:gap-6 lg:grid-cols-2">
           {modes.map((mode, index) => (
             <article
               key={mode.title}
               style={stagger(index)}
               className={cx(
-                "reveal lift flex flex-col rounded-3xl border p-8 sm:p-10",
+                "reveal lift flex flex-col rounded-3xl border p-6 sm:p-10",
                 mode.dark ? "border-maroon/27 bg-night-750 text-white" : "border-line bg-mist",
               )}
             >
               <div className="flex items-start justify-between gap-4 pb-7">
                 <span
                   className={cx(
-                    "flex size-16 items-center justify-center rounded-2xl",
+                    "flex size-12 items-center justify-center rounded-2xl sm:size-16",
                     mode.dark ? "bg-maroon text-white" : "bg-maroon/8 text-maroon",
                   )}
                 >
@@ -81,7 +81,7 @@ export function AutoAccept() {
               <p className={cx("mt-1 text-sm leading-5 font-semibold", mode.dark ? "text-pink" : "text-maroon")}>
                 {mode.tagline}
               </p>
-              <p className={cx("mt-5 text-[15px] leading-[24.375px]", mode.dark ? "text-white/50" : "text-steel")}>
+              <p className={cx("mt-5 text-[15px] leading-[24.375px]", mode.dark ? "text-white/65" : "text-steel")}>
                 {mode.body}
               </p>
               <CheckList
@@ -100,14 +100,12 @@ export function AutoAccept() {
             </span>
             <div>
               <p className="text-base leading-6 font-extrabold">Switch modes any time, on any journey</p>
-              <p className="mt-0.5 text-sm leading-5 text-white/40">
+              <p className="mt-0.5 text-sm leading-5 text-white/60">
                 Your preference is saved and can be changed instantly from the app settings.
               </p>
             </div>
           </div>
-          <Button href="/#download" variant="solid" className="self-start px-7 py-3.5 text-sm leading-5 sm:self-auto">
-            Download App
-          </Button>
+          <DownloadAppButton className="self-start px-7 py-3.5 text-sm leading-5 sm:self-auto" />
         </div>
       </div>
     </section>

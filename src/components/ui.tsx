@@ -60,6 +60,13 @@ export function Button({ href, variant = "primary", size = "md", className, chil
       </a>
     );
   }
+  if (href.startsWith("mailto:")) {
+    return (
+      <a href={href} className={classes} {...rest}>
+        {children}
+      </a>
+    );
+  }
   return (
     <Link href={href} className={classes} {...rest}>
       {children}
@@ -199,7 +206,7 @@ export function SectionIntro({
         <p
           className={cx(
             "lead mt-4 max-w-[672px] text-pretty",
-            tone === "light" ? "text-mute" : "text-white/50",
+            tone === "light" ? "text-steel" : "text-white/65",
             leadClassName,
           )}
         >
@@ -210,8 +217,17 @@ export function SectionIntro({
   );
 }
 
-export function Accent({ children, className }: { children: ReactNode; className?: string }) {
-  return <span className={cx("text-maroon", className)}>{children}</span>;
+/** Highlighted words in a heading: brand red on dark sections, maroon on light ones (both pass WCAG AA). */
+export function Accent({
+  tone = "dark",
+  children,
+  className,
+}: {
+  tone?: "dark" | "light";
+  children: ReactNode;
+  className?: string;
+}) {
+  return <span className={cx(tone === "light" ? "text-maroon" : "text-brand", className)}>{children}</span>;
 }
 
 /* ------------------------------------------------------------------ Pieces */
@@ -285,7 +301,7 @@ export function PhoneMockup({
         sizes="268px"
         preload={preload}
         placeholder="empty"
-        className="relative rounded-[51px] shadow-[0_0_0_2px_rgb(255_255_255/0.12),0_50px_100px_rgb(0_0_0/0.8)]"
+        className="relative h-auto w-full rounded-[40px] shadow-[0_0_0_2px_rgb(255_255_255/0.12),0_50px_100px_rgb(0_0_0/0.8)] sm:rounded-[51px]"
       />
     </div>
   );

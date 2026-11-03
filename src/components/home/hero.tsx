@@ -1,72 +1,74 @@
-import phoneHero from "@/assets/phone-hero.png";
-import { ComingSoonBadge } from "@/components/home/bidding-launch";
-import { Accent, ArrowLabel, Button, enterStep, PhoneMockup } from "@/components/ui";
+import { BidDemo } from "@/components/home/bid-demo";
+import { Accent, ArrowLabel, Button, enterStep } from "@/components/ui";
 import { nav } from "@/lib/site";
 
-const stats = [
-  { value: "3", label: "Launch countries" },
-  { value: "Your fare", label: "Propose your own price" },
-  { value: "iOS & Android", label: "Apps coming soon" },
+const points = [
+  { title: "You propose the fare", body: "Offer the price you think is fair." },
+  { title: "Drivers accept or counter", body: "See real offers from nearby drivers." },
+  { title: "You choose", body: "The price is agreed before you set off." },
 ];
 
 export function Hero() {
   return (
     <section
       aria-labelledby="hero-title"
-      className="relative overflow-hidden bg-night-800 bg-[radial-gradient(853px_871px_at_80%_50%,rgb(107_15_26/0.19)_0%,transparent_65%)]"
+      className="relative overflow-hidden bg-night-800 bg-[radial-gradient(900px_700px_at_85%_40%,rgb(107_15_26/0.28)_0%,transparent_65%)]"
     >
-      <span
-        aria-hidden="true"
-        className="absolute top-[79px] left-[39px] hidden size-2.5 rounded-full bg-maroon/70 lg:block"
-      />
-      <div className="container-site pt-28 pb-20 lg:pt-[112px]">
-        <div className="grid items-center gap-16 lg:grid-cols-[minmax(0,672px)_268px] lg:justify-between lg:gap-10">
+      <div className="container-site pt-28 pb-16 sm:pb-20 lg:pt-36 lg:pb-24">
+        <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16">
           <div>
-            <div className="enter">
-              <ComingSoonBadge>Bidding system coming soon · UK · Malta · Pakistan</ComingSoonBadge>
-            </div>
+            <p className="enter inline-flex items-center gap-2.5 rounded-full border border-brand/35 bg-maroon/25 py-1.5 pr-4 pl-1.5 text-[13px] leading-5 font-semibold sm:text-sm">
+              <span className="rounded-full bg-brand px-2.5 py-1 text-[11px] leading-4 font-extrabold tracking-[0.08em] text-night-900 uppercase">
+                Coming soon
+              </span>
+              <span className="sm:hidden">UK · Malta · Pakistan</span>
+              <span className="hidden sm:inline">Fare bidding in 🇬🇧 UK · 🇲🇹 Malta · 🇵🇰 Pakistan</span>
+            </p>
             <h1
               id="hero-title"
               style={enterStep(1)}
-              className="enter mt-8 text-[52px] leading-[1.04] font-extrabold tracking-[-0.025em] sm:text-[68px] lg:text-[82px]"
+              className="enter mt-7 text-[44px] leading-[1.05] font-extrabold tracking-[-0.03em] text-balance sm:text-[64px] lg:text-[76px]"
             >
-              Travel with
-              <br />
-              <Accent>Travelo</Accent>
+              Name your fare. <Accent>Choose your driver.</Accent>
             </h1>
             <p
               style={enterStep(2)}
-              className="enter mt-6 max-w-[520px] text-[17px] leading-relaxed text-white/55 sm:text-[19px]"
+              className="enter mt-6 max-w-[560px] text-[17px] leading-relaxed text-white/70 sm:text-xl"
             >
-              A smarter way to travel. Propose your own fare, let drivers accept or counter, and agree the price before
-              you set off.
+              Travelo is a new taxi and private hire app where you propose the price. Nearby drivers accept it or send a
+              counter-offer, and you pick the one that suits you.
             </p>
-            <div style={enterStep(3)} className="enter mt-10 flex flex-wrap gap-4">
-              <Button href="#coming-soon">How Bidding Works</Button>
-              <Button href={nav.driver.href} variant="ghost" className="gap-2">
-                <ArrowLabel>Become a Driver</ArrowLabel>
+            <ul style={enterStep(3)} className="enter mt-8 grid gap-3 sm:grid-cols-3 sm:gap-4">
+              {points.map((point, index) => (
+                <li key={point.title} className="flex gap-3 sm:flex-col sm:gap-2">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-7 shrink-0 items-center justify-center rounded-full bg-maroon text-xs font-extrabold"
+                  >
+                    {index + 1}
+                  </span>
+                  <span>
+                    <span className="block text-[15px] leading-5 font-bold">{point.title}</span>
+                    <span className="mt-0.5 block text-sm leading-5 text-white/60">{point.body}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+            <div style={enterStep(4)} className="enter mt-10 flex flex-col gap-3 sm:flex-row sm:gap-4">
+              <Button href="#how-it-works">
+                <ArrowLabel>See How It Works</ArrowLabel>
+              </Button>
+              <Button href={nav.driver.href} variant="ghost">
+                Drive with Travelo
               </Button>
             </div>
-            <dl
-              style={enterStep(4)}
-              className="enter mt-14 flex flex-wrap gap-x-10 gap-y-6 border-t border-white/7 pt-10"
-            >
-              {stats.map((stat) => (
-                <div key={stat.label} className="flex flex-col-reverse">
-                  <dt className="pt-0.5 text-xs leading-4 font-semibold tracking-[0.025em] text-white/30">
-                    {stat.label}
-                  </dt>
-                  <dd className="text-2xl leading-8 font-extrabold">{stat.value}</dd>
-                </div>
-              ))}
-            </dl>
+            <p style={enterStep(5)} className="enter mt-6 text-sm leading-relaxed text-white/60">
+              Already popular in Pakistan, fare bidding is now coming to the UK and Malta.
+            </p>
           </div>
-          <PhoneMockup
-            src={phoneHero}
-            alt="Travelo app home screen showing pickup and destination search with Book Now and Pre-Booking options"
-            preload
-            className="enter-phone lg:-mt-[14px]"
-          />
+          <div style={enterStep(3)} className="enter">
+            <BidDemo />
+          </div>
         </div>
       </div>
     </section>

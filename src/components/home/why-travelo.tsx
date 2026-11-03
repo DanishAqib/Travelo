@@ -38,7 +38,7 @@ const reasons: Feature[] = [
 
 export function WhyTravelo() {
   return (
-    <section id="why-travelo" aria-labelledby="why-title" className="bg-white py-24 lg:py-28">
+    <section id="why-travelo" aria-labelledby="why-title" className="bg-white py-16 sm:py-24 lg:py-28">
       <div className="container-site">
         <SectionIntro
           id="why-title"
@@ -55,8 +55,8 @@ export function WhyTravelo() {
           lead="Travelo is not just another taxi app. It is a completely new model of mobility — built entirely around passenger power and choice."
           leadClassName="max-w-[576px]"
         />
-        <div className="mt-16">
-          <FeatureGrid features={reasons} cardClassName="bg-mist" bodyClassName="mt-2.5" />
+        <div className="mt-10 sm:mt-16">
+          <FeatureGrid features={reasons} cardClassName="bg-mist" bodyClassName="sm:mt-2.5" />
         </div>
       </div>
     </section>

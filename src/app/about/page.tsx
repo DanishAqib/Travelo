@@ -100,8 +100,8 @@ export default function AboutPage() {
             <dl className="flex flex-col gap-[30.875px]">
               {reasons.map((reason) => (
                 <div key={reason.title}>
-                  <dt className="text-maroon">{reason.title}</dt>
-                  <dd className="text-white/45">{reason.text}</dd>
+                  <dt className="text-brand">{reason.title}</dt>
+                  <dd className="text-white/60">{reason.text}</dd>
                 </div>
               ))}
             </dl>
@@ -114,7 +114,7 @@ export default function AboutPage() {
               <h2 className="text-[28px] leading-tight font-extrabold uppercase underline decoration-[0.1em] underline-offset-[0.2em] sm:text-[40px]">
                 Your Journey Starts With Travelo
               </h2>
-              <p className="mt-8 max-w-[800px] text-[17px] leading-[30.875px] text-white/45 sm:text-[19px]">
+              <p className="mt-8 max-w-[800px] text-[17px] leading-[30.875px] text-white/60 sm:text-[19px]">
                 Whether you’re travelling across town or planning a longer journey, Travelo is here to help you get
                 there.
               </p>

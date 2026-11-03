@@ -8,7 +8,7 @@ import { footerColumns, site } from "@/lib/site";
 
 const socialIcons = { facebook: FacebookLogo, instagram: InstagramLogo, tiktok: TikTokLogo };
 
-const linkClass = "block py-2 text-sm leading-5 text-white/28 transition-colors hover:text-white/70 sm:inline sm:py-0";
+const linkClass = "block py-2 text-sm leading-5 text-white/55 transition-colors hover:text-white/70 sm:inline sm:py-0";
 
 async function currentYear() {
   "use cache";
@@ -22,16 +22,16 @@ export async function SiteFooter() {
   return (
     <footer className="bg-night-950 pt-16 pb-8">
       <div className="container-site">
-        <div className="grid gap-10 sm:grid-cols-[2fr_1fr_1fr]">
-          <div>
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-[2fr_1fr_1fr]">
+          <div className="col-span-2 sm:col-span-1">
             <Link href="/" className="flex items-center gap-3">
               <LogoMark />
               <span className="text-base leading-6 font-extrabold tracking-[-0.025em]">{site.name}</span>
             </Link>
-            <p className="mt-4 max-w-[349px] text-sm leading-relaxed text-white/28">
+            <p className="mt-4 max-w-[349px] text-sm leading-relaxed text-white/55">
               The next-generation taxi and private hire platform, coming soon to the UK, Malta and Pakistan.
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-white/28">Based in {site.contact.location}</p>
+            <p className="mt-3 text-sm leading-relaxed text-white/55">Based in {site.contact.location}</p>
             {profiles.length > 0 ? (
               <ul className="flex gap-2.5 py-6" aria-label="Social media">
                 {profiles.map((social) => {
@@ -43,7 +43,7 @@ export async function SiteFooter() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${site.name} on ${social.name}`}
-                        className="flex size-8 items-center justify-center rounded-lg bg-white/5 text-white/35 transition-colors hover:bg-white/10 hover:text-white"
+                        className="flex size-8 items-center justify-center rounded-lg bg-white/5 text-white/55 transition-colors hover:bg-white/10 hover:text-white"
                       >
                         <Icon className="size-3.5" />
                       </a>
@@ -86,12 +86,12 @@ export async function SiteFooter() {
         </ul>
 
         <div className="mt-10 flex flex-col gap-4 border-t border-white/5.5 pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs leading-4 text-white/22">
+          <p className="text-xs leading-4 text-white/55">
             © {year} {site.legalName}. All rights reserved.
           </p>
           <a
             href={mailtoWithDetails("drivers")}
-            className="inline-block py-2 text-xs leading-4 text-white/22 hover:text-white/60 sm:py-0"
+            className="inline-block py-2 text-xs leading-4 text-white/55 hover:text-white/60 sm:py-0"
           >
             Driver enquiries: {inboxes.drivers.address}
           </a>
@@ -105,8 +105,8 @@ function FooterContact({ icon, label, children }: { icon: React.ReactNode; label
   return (
     <li className="flex flex-col items-center">
       <span className="flex h-7 items-center text-pink/80">{icon}</span>
-      <p className="mt-1.5 text-[10px] leading-[15px] font-bold tracking-[0.1em] text-white/22 uppercase">{label}</p>
-      <p className="mt-1 text-sm leading-5 font-medium text-white/50">{children}</p>
+      <p className="mt-1.5 text-[10px] leading-[15px] font-bold tracking-[0.1em] text-white/55 uppercase">{label}</p>
+      <p className="mt-1 text-sm leading-5 font-medium text-white/65">{children}</p>
     </li>
   );
 }

@@ -61,7 +61,7 @@ const services = [
   },
 ];
 
-const kickerClass = "text-sm leading-[26px] text-maroon uppercase underline underline-offset-2 sm:text-base";
+const kickerClass = "text-sm leading-[26px] font-bold tracking-[0.06em] text-brand uppercase sm:text-base";
 
 export default function ServicesPage() {
   return (
@@ -69,7 +69,7 @@ export default function ServicesPage() {
       <header className="reveal mx-auto max-w-[960px] px-5 text-center sm:px-8">
         <h1 className="text-[44px] leading-[1.5] font-extrabold tracking-[-0.025em] sm:text-[56px]">Our Services</h1>
         <p className={`${kickerClass} mt-5`}>Reliable transport solutions designed around your journey</p>
-        <p className="mx-auto mt-[26px] max-w-[560px] text-base leading-[26px] text-white/45">
+        <p className="mx-auto mt-[26px] max-w-[560px] text-base leading-[26px] text-white/60">
           At Travelo, we provide safe, comfortable and convenient transport services for individuals, families and
           businesses. Whether you need a quick local trip or a planned journey, we are here to help.
         </p>
@@ -87,13 +87,13 @@ export default function ServicesPage() {
               {service.title}
             </h2>
             <p className={kickerClass}>{service.kicker}</p>
-            <p className="mt-[26px] max-w-[460px] text-base leading-[26px] text-white/45">{service.text}</p>
+            <p className="mt-[26px] max-w-[460px] text-base leading-[26px] text-white/60">{service.text}</p>
           </li>
         ))}
       </ul>
 
       <section className="reveal mt-20 flex flex-col items-center px-5 text-center">
-        <h2 className="text-[28px] leading-[26px] font-extrabold text-maroon uppercase underline underline-offset-4 sm:text-[32px]">
+        <h2 className="text-[28px] leading-[26px] font-extrabold text-brand uppercase sm:text-[32px]">
           Ready to Travel?
         </h2>
         <p className="mt-[26px] text-xl leading-[1.3] font-semibold sm:text-2xl">
@@ -101,7 +101,7 @@ export default function ServicesPage() {
         </p>
         <Link
           href="/#download"
-          className="mt-2 inline-block py-2 text-base leading-[26px] font-extrabold text-white/45 underline underline-offset-4 hover:text-white"
+          className="mt-2 inline-block py-2 text-base leading-[26px] font-extrabold text-white/60 underline underline-offset-4 hover:text-white"
         >
           Book Now
         </Link>

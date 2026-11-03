@@ -1,6 +1,5 @@
 import type { ReactNode } from "react";
 
-import { ComingSoonBadge } from "@/components/home/bidding-launch";
 import { cx, DownloadAppButton } from "@/components/ui";
 
 /** Dark long-form layout used by the About, Become a Driver and Services pages. */
@@ -19,11 +18,11 @@ export function ContentPage({ children, className }: { children: ReactNode; clas
 export function PageTitle({ children, lead }: { children: ReactNode; lead?: ReactNode }) {
   return (
     <header className="reveal mx-auto max-w-[1240px] px-5 text-center sm:px-8">
-      <h1 className="text-[44px] leading-[1.04] font-extrabold tracking-[-0.025em] text-balance sm:text-6xl lg:text-[82px]">
+      <h1 className="text-[40px] leading-[1.05] font-extrabold tracking-[-0.03em] text-balance sm:text-6xl lg:text-[76px]">
         {children}
       </h1>
       {lead ? (
-        <p className="mx-auto mt-6 max-w-[720px] text-lg leading-[1.29] text-pretty text-white/55 sm:text-2xl">
+        <p className="mx-auto mt-6 max-w-[680px] text-lg leading-relaxed text-pretty text-white/70 sm:text-xl">
           {lead}
         </p>
       ) : null}
@@ -31,13 +30,13 @@ export function PageTitle({ children, lead }: { children: ReactNode; lead?: Reac
   );
 }
 
-/** Large underlined section heading ("Who We Are", "Our Mission"...). */
+/** Large section heading ("Who We Are", "Our Mission"...). */
 export function BigHeading({ id, children, className }: { id?: string; children: ReactNode; className?: string }) {
   return (
     <h2
       id={id}
       className={cx(
-        "scroll-mt-28 text-center text-[40px] leading-[1.04] font-extrabold tracking-[-0.025em] text-balance underline decoration-[0.075em] underline-offset-[0.14em] sm:text-6xl lg:text-[82px]",
+        "scroll-mt-28 text-center text-[32px] leading-[1.1] font-extrabold tracking-[-0.025em] text-balance sm:text-5xl lg:text-[60px]",
         className,
       )}
     >
@@ -46,7 +45,7 @@ export function BigHeading({ id, children, className }: { id?: string; children:
   );
 }
 
-/** Maroon, uppercase, underlined kicker above body copy. */
+/** Brand-red, uppercase kicker above body copy. */
 export function Kicker({
   children,
   className,
@@ -59,7 +58,7 @@ export function Kicker({
   return (
     <Tag
       className={cx(
-        "text-[17px] leading-[30.875px] font-extrabold text-maroon uppercase underline decoration-1 underline-offset-4 sm:text-[19px]",
+        "text-sm leading-6 font-extrabold tracking-[0.08em] text-brand uppercase sm:text-[15px]",
         className,
       )}
     >
@@ -73,7 +72,7 @@ export function Prose({ children, className }: { children: ReactNode; className?
   return (
     <div
       className={cx(
-        "mx-auto max-w-[720px] px-5 text-[17px] leading-[30.875px] sm:px-0 sm:text-[19px] [&>*+*]:mt-[30.875px]",
+        "mx-auto max-w-[720px] px-5 text-[17px] leading-[1.75] text-white/80 max-sm:text-left! sm:px-0 sm:text-lg [&>*+*]:mt-6",
         className,
       )}
     >
@@ -83,16 +82,19 @@ export function Prose({ children, className }: { children: ReactNode; className?
 }
 
 export function Block({ children, className }: { children: ReactNode; className?: string }) {
-  return <section className={cx("reveal mt-16 first:mt-0", className)}>{children}</section>;
+  return <section className={cx("reveal mt-20 first:mt-0 sm:mt-28", className)}>{children}</section>;
 }
 
 /** Closing call-to-action shared by the long-form pages, with a floating "coming soon" badge. */
 export function ClosingCta({
   heading,
+  action,
   className,
   buttonClassName,
 }: {
   heading: ReactNode;
+  /** Replaces the default "App Coming Soon" button. */
+  action?: ReactNode;
   className?: string;
   buttonClassName?: string;
 }) {
@@ -100,11 +102,14 @@ export function ClosingCta({
     <>
       <section className={cx("reveal mt-16 flex flex-col items-center px-5 text-center", className)}>
         {heading}
-        <DownloadAppButton className={cx("mt-14", buttonClassName)} />
+        {action ?? <DownloadAppButton className={cx("mt-14", buttonClassName)} />}
       </section>
-      <ComingSoonBadge className="fixed bottom-5 left-5 z-40 hidden shadow-[0_8px_30px_rgb(0_0_0/0.5)] backdrop-blur-md lg:inline-flex">
-        Coming soon · UK · Malta · Pakistan
-      </ComingSoonBadge>
+      <p className="fixed bottom-5 left-5 z-40 hidden items-center gap-2 rounded-full border border-brand/35 bg-night-800/90 py-1.5 pr-4 pl-1.5 text-xs leading-4 font-semibold shadow-[0_8px_30px_rgb(0_0_0/0.5)] backdrop-blur-md lg:inline-flex">
+        <span className="rounded-full bg-brand px-2 py-0.5 text-[10px] font-extrabold tracking-[0.06em] text-night-900 uppercase">
+          Coming soon
+        </span>
+        Fare bidding in the UK · Malta · Pakistan
+      </p>
     </>
   );
 }

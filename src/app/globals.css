@@ -5,6 +5,8 @@
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
 
   --color-maroon: #6b0f1a;
+  /* Brand red for text and accents on dark surfaces: maroon itself is only 1.6:1 on black (brand: 5.8:1). */
+  --color-brand: #ea5b6f;
   --color-maroon-deep: #4a0a12;
   --color-pink: #f0a0aa;
   --color-coral: #ff6467;
@@ -85,7 +87,7 @@
   }
 
   .heading-xl {
-    @apply text-[2.375rem] leading-[1.25] font-extrabold sm:text-5xl lg:text-[58px];
+    @apply text-[2rem] leading-[1.2] font-extrabold sm:text-5xl lg:text-[58px];
   }
 
   .lead {

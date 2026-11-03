@@ -25,7 +25,7 @@ export function GlobalExpansion() {
     <section
       id="regions"
       aria-labelledby="regions-title"
-      className="relative overflow-hidden bg-night-800 bg-[radial-gradient(931px_540px_at_50%_100%,rgb(107_15_26/0.125)_0%,transparent_65%)] py-24 lg:py-28"
+      className="relative overflow-hidden bg-night-800 bg-[radial-gradient(931px_540px_at_50%_100%,rgb(107_15_26/0.125)_0%,transparent_65%)] py-16 sm:py-24 lg:py-28"
     >
       <div className="container-site">
         <SectionIntro
@@ -38,10 +38,10 @@ export function GlobalExpansion() {
             </>
           }
           lead="Travelo is launching in all three countries at the same time, with the same bidding system for passengers and drivers."
-          leadClassName="text-white/45"
+          leadClassName="text-white/60"
         />
 
-        <div className="reveal relative mx-auto mt-14 aspect-[620/282] w-full max-w-[720px]">
+        <div className="reveal relative mx-auto mt-8 aspect-[620/282] w-full max-w-[720px] sm:mt-14">
           <Image
             src="/images/coverage-map.svg"
             alt="Map highlighting the United Kingdom, Malta and Pakistan"
@@ -52,23 +52,23 @@ export function GlobalExpansion() {
           />
         </div>
 
-        <ul className="mt-14 grid gap-6 md:grid-cols-3">
+        <ul className="mt-8 grid gap-3 sm:mt-14 sm:gap-6 md:grid-cols-3">
           {regions.map((region, index) => (
             <li
               key={region.name}
               style={stagger(index)}
-              className="reveal lift rounded-3xl border border-white/7 bg-night-650 p-8"
+              className="reveal lift rounded-2xl border border-white/8 bg-night-650 p-5 sm:rounded-3xl sm:p-8"
             >
               <div className="flex items-start justify-between">
-                <span aria-hidden="true" className="text-5xl leading-none">
+                <span aria-hidden="true" className="text-4xl leading-none sm:text-5xl">
                   {region.flag}
                 </span>
                 <span className="rounded-full border border-maroon/25 bg-maroon/13 px-2.5 py-1 text-[10px] leading-[15px] font-extrabold tracking-[0.05em] text-pink uppercase">
                   Coming soon
                 </span>
               </div>
-              <h3 className="mt-5 text-xl leading-7 font-extrabold">{region.name}</h3>
-              <p className="mt-3 text-sm leading-[22.75px] text-white/40">{region.body}</p>
+              <h3 className="mt-3 text-xl leading-7 font-extrabold sm:mt-5">{region.name}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-white/65 sm:mt-3">{region.body}</p>
             </li>
           ))}
         </ul>

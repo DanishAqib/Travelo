@@ -10,7 +10,7 @@ const services: Feature[] = [
   },
   {
     title: "Long Distance Travel",
-    body: "Comfortable long-distance travel between cities and regions. Fixed prices, verified drivers, seamless journeys.",
+    body: "Comfortable long-distance travel between cities and regions, with the fare agreed before you set off.",
     icon: RouteIcon,
   },
   {
@@ -37,7 +37,7 @@ const services: Feature[] = [
 
 export function Services() {
   return (
-    <section aria-labelledby="services-title" className="bg-mist py-24 lg:py-28">
+    <section aria-labelledby="services-title" className="bg-mist py-16 sm:py-24 lg:py-28">
       <div className="container-site">
         <SectionIntro
           id="services-title"
@@ -45,9 +45,9 @@ export function Services() {
           pillTone="light"
           pill="Our Services"
           title="Transportation for Every Need"
-          lead="From everyday commutes to long-haul journeys and executive travel — Travelo connects you with the right driver at the right price."
+          lead="From everyday commutes to long-haul journeys and executive travel — Travelo connects you with the right driver at a price you agree."
         />
-        <div className="mt-16">
+        <div className="mt-10 sm:mt-16">
           <FeatureGrid features={services} cardClassName="bg-white" />
         </div>
       </div>

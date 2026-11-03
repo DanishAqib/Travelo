@@ -35,7 +35,7 @@ export function SiteHeader() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="text-sm leading-5 font-semibold text-white/50 transition-colors hover:text-white"
+                  className="text-sm leading-5 font-semibold text-white/65 transition-colors hover:text-white"
                 >
                   {item.label}
                 </Link>
@@ -46,7 +46,7 @@ export function SiteHeader() {
         <div className="hidden items-center gap-4 md:flex">
           <Link
             href={nav.driver.href}
-            className="text-sm leading-5 font-semibold text-white/50 transition-colors hover:text-white"
+            className="text-sm leading-5 font-semibold text-white/65 transition-colors hover:text-white"
           >
             {nav.driver.label}
           </Link>

@@ -21,7 +21,7 @@ const cardClass =
   "reveal lift flex gap-5 rounded-2xl border border-white/7 bg-[linear-gradient(180deg,#141414_0%,#0f0f0f_100%)] p-6 shadow-[0_4px_24px_rgb(0_0_0/0.35)]";
 const iconClass =
   "flex size-11 shrink-0 items-center justify-center rounded-xl border border-maroon/27 bg-maroon/13 text-pink";
-const labelClass = "pb-1 text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/35 uppercase";
+const labelClass = "pb-1 text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/55 uppercase";
 
 export default function ContactPage() {
   return (
@@ -36,7 +36,7 @@ export default function ContactPage() {
           <h1 className="mt-6 text-[44px] leading-[1.5] font-extrabold tracking-[-0.025em] sm:text-[56px]">
             Contact Us
           </h1>
-          <p className="mt-5 max-w-[576px] text-base leading-relaxed text-white/45">
+          <p className="mt-5 max-w-[576px] text-base leading-relaxed text-white/60">
             Our support team is here to help with bookings, account enquiries, payments, lost property, complaints, or
             any general enquiries. We&apos;d love to hear from you.
           </p>
@@ -56,7 +56,7 @@ export default function ContactPage() {
                 >
                   {inboxes[inbox].address}
                 </a>
-                <p className="mt-1 text-xs leading-relaxed text-white/40">{detail}</p>
+                <p className="mt-1 text-xs leading-relaxed text-white/60">{detail}</p>
               </div>
             </li>
           ))}
@@ -69,7 +69,7 @@ export default function ContactPage() {
           <div>
             <p className={labelClass}>Location</p>
             <p className="text-sm leading-[22.75px] font-semibold">{site.contact.location}</p>
-            <p className="mt-1 text-xs leading-relaxed text-white/40">Coming soon to the UK, Malta and Pakistan</p>
+            <p className="mt-1 text-xs leading-relaxed text-white/60">Coming soon to the UK, Malta and Pakistan</p>
           </div>
         </div>
 
@@ -85,7 +85,7 @@ export default function ContactPage() {
               <h2 id="support-title" className="text-base leading-6 font-extrabold">
                 Customer Support
               </h2>
-              <p className="mt-2 text-sm leading-[22.75px] text-white/50">
+              <p className="mt-2 text-sm leading-[22.75px] text-white/65">
                 We aim to respond to all enquiries as quickly as possible. When emailing us directly, please include{" "}
                 <span className="font-semibold text-white/70">your country</span> and{" "}
                 <span className="font-semibold text-white/70">booking or reference number</span> so we can help faster.
@@ -101,7 +101,7 @@ export default function ContactPage() {
           <h2 id="form-title" className="text-2xl leading-8 font-extrabold">
             Send us a message
           </h2>
-          <p className="mt-2 mb-8 text-sm leading-relaxed text-white/45">
+          <p className="mt-2 mb-8 text-sm leading-relaxed text-white/60">
             Tell us where you are and what it&apos;s about, and we&apos;ll pass it straight to the right team.
           </p>
           <ContactForm />

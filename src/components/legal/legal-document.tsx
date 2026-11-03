@@ -73,7 +73,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
     case "title":
       return (
         <p className="mt-12 flex gap-2 text-lg leading-[27px] font-extrabold tracking-[-0.02em] sm:text-[22px] sm:leading-[33px]">
-          <span aria-hidden="true" className="text-maroon">
+          <span aria-hidden="true" className="text-brand">
             —
           </span>
           {block.text}
@@ -85,7 +85,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
           id={block.id}
           className="mt-12 flex scroll-mt-28 gap-2 text-lg leading-[27px] font-extrabold tracking-[-0.02em] sm:text-[22px] sm:leading-[33px]"
         >
-          <span aria-hidden="true" className="text-maroon">
+          <span aria-hidden="true" className="text-brand">
             —
           </span>
           <a href={`#${block.id}`} className="hover:text-white/80">
@@ -105,7 +105,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
     case "p":
       return (
         <p
-          className={`text-sm leading-[22.75px] break-words text-white/45 ${previous?.type === "h3" ? "mt-3" : "mt-4"}`}
+          className={`text-sm leading-[22.75px] break-words text-white/60 ${previous?.type === "h3" ? "mt-3" : "mt-4"}`}
         >
           <Rich text={block.text} />
         </p>
@@ -114,11 +114,11 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
       return <hr className="mt-10 border-white/7" />;
     case "list":
       return (
-        <ul className="mt-4 flex flex-col gap-2 text-sm leading-[22.75px] text-white/45">
+        <ul className="mt-4 flex flex-col gap-2 text-sm leading-[22.75px] text-white/60">
           {block.items.map((item, index) => (
             <li key={index} className="flex gap-3">
               {item.marker ? (
-                <span className="shrink-0 text-white/30">({item.marker})</span>
+                <span className="shrink-0 text-white/55">({item.marker})</span>
               ) : (
                 <span aria-hidden="true" className="mt-[9px] size-1.5 shrink-0 rounded-full bg-maroon" />
               )}
@@ -135,7 +135,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
           <table
             className={`w-full text-left text-sm leading-[22.75px] ${block.head.length > 2 ? "min-w-[480px]" : ""}`}
           >
-            <thead className="bg-white/[0.03] text-[11px] leading-4 font-extrabold tracking-[0.08em] text-white/50 uppercase">
+            <thead className="bg-white/[0.03] text-[11px] leading-4 font-extrabold tracking-[0.08em] text-white/65 uppercase">
               <tr>
                 {block.head.map((cell) => (
                   <th key={cell} scope="col" className="px-4 py-3 font-extrabold">
@@ -157,7 +157,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
                         {cell}
                       </th>
                     ) : (
-                      <td key={cellIndex} className="px-4 py-3 text-white/45">
+                      <td key={cellIndex} className="px-4 py-3 text-white/60">
                         {cell}
                       </td>
                     ),
@@ -186,7 +186,7 @@ export function LegalDocument({ title, document }: { title: string; document: Le
         <header className="reveal flex flex-col items-center text-center">
           <Pill className="px-4 text-[11px] leading-[16.5px] tracking-[0.1em]">Legal Documentation</Pill>
           <h1 className="mt-6 text-4xl leading-[1.5] font-extrabold tracking-[-0.025em] sm:text-5xl">{title}</h1>
-          <p className="mt-3 text-sm leading-5 text-white/40">{meta.join(" · ")}</p>
+          <p className="mt-3 text-sm leading-5 text-white/60">{meta.join(" · ")}</p>
         </header>
 
         <LegalSearch label={`Search ${title.toLowerCase()}`} toc={document.toc}>

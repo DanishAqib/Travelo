@@ -3,7 +3,7 @@ import { nav } from "@/lib/site";
 
 export function FinalCta() {
   return (
-    <section aria-labelledby="cta-title" className="relative overflow-hidden bg-maroon py-24 lg:py-28">
+    <section aria-labelledby="cta-title" className="relative overflow-hidden bg-maroon py-16 sm:py-24 lg:py-28">
       <span
         aria-hidden="true"
         className="absolute -top-24 -left-24 size-96 rounded-full bg-maroon-deep opacity-20 blur-[70px]"
@@ -22,12 +22,12 @@ export function FinalCta() {
           <br />
           Smarter?
         </h2>
-        <p className="mt-6 max-w-[672px] text-lg leading-relaxed text-white/65 sm:text-xl">
-          Travelo is coming soon to the UK, Malta and Pakistan. Find out how the bidding system works, or register your
-          interest in driving with Travelo.
+        <p className="mt-6 max-w-[672px] text-lg leading-relaxed text-white/80 sm:text-xl">
+          Travelo is coming soon to the UK, Malta and Pakistan. Find out how the bidding system works, or how you can
+          drive with Travelo.
         </p>
         <div className="mt-12 flex flex-wrap justify-center gap-4">
-          <Button href="/#coming-soon" variant="white" size="lg">
+          <Button href="/#how-it-works" variant="white" size="lg">
             How Bidding Works
           </Button>
           <Button href={nav.driver.href} variant="whiteOutline" size="lg">

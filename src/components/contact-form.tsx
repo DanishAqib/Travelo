@@ -130,7 +130,7 @@ export function ContactForm() {
       </div>
 
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p aria-live="polite" className={cx("text-sm", state.status === "error" ? "text-coral" : "text-white/40")}>
+        <p aria-live="polite" className={cx("text-sm", state.status === "error" ? "text-coral" : "text-white/60")}>
           {state.status === "error" ? state.message : "We route your message to the right team automatically."}
         </p>
         <button
@@ -150,7 +150,7 @@ function Chevron() {
     <svg
       viewBox="0 0 24 24"
       aria-hidden="true"
-      className="pointer-events-none absolute top-1/2 right-3.5 size-4 -translate-y-1/2 text-white/50"
+      className="pointer-events-none absolute top-1/2 right-3.5 size-4 -translate-y-1/2 text-white/65"
       fill="none"
       stroke="currentColor"
       strokeWidth={2}
@@ -166,11 +166,11 @@ function Label({ htmlFor, optional, children }: { htmlFor: string; optional?: bo
   return (
     <label
       htmlFor={htmlFor}
-      className="mb-2 block text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/45 uppercase"
+      className="mb-2 block text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/60 uppercase"
     >
       {children}
       {optional ? (
-        <span className="ml-1.5 font-semibold tracking-normal text-white/30 normal-case">(if applicable)</span>
+        <span className="ml-1.5 font-semibold tracking-normal text-white/55 normal-case">(if applicable)</span>
       ) : null}
     </label>
   );

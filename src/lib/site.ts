@@ -38,6 +38,7 @@ export const site = {
 export const nav = {
   primary: [
     { label: "Home", href: "/" },
+    { label: "How It Works", href: "/#how-it-works" },
     { label: "Contact Us", href: "/contact" },
   ],
   driver: { label: "Become a Driver", href: "/become-a-driver" },
