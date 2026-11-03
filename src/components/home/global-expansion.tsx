@@ -33,8 +33,11 @@ export function GlobalExpansion() {
           pill="Regions"
           title={
             <>
-              UK · Malta · Pakistan
-              <br className="hidden sm:block" /> <Accent>Launching Together</Accent>
+              <span className="text-[26px] whitespace-nowrap min-[400px]:text-[30px] sm:text-[length:inherit]">
+                UK · Malta · Pakistan
+              </span>
+              <br />
+              <Accent>Launching Together</Accent>
             </>
           }
           lead="Travelo is launching in all three countries at the same time, with the same bidding system for passengers and drivers."
