@@ -35,7 +35,7 @@ export function Hero() {
               style={enterStep(1)}
               className="enter mt-7 text-[44px] leading-[1.05] font-extrabold tracking-[-0.03em] text-balance sm:text-[64px] lg:text-[76px]"
             >
-              Name your fare. <Accent>Choose your driver.</Accent>
+              Set your fare. <Accent>Choose your ride.</Accent>
             </h1>
             <p
               style={enterStep(2)}
