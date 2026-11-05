@@ -24,17 +24,17 @@ export const enterStep = (step: number) => ({ "--d": step }) as CSSProperties;
 
 const buttonVariants = {
   primary: "bg-maroon text-white shadow-[0_8px_36px_rgb(107_15_26/0.33)] hover:bg-[#7d1220]",
-  ghost: "border border-white/22 text-white hover:border-white/40 hover:bg-white/5",
+  ghost: "border-2 border-white/60 text-white hover:border-white hover:bg-white/10",
   solid: "bg-maroon text-white hover:bg-[#7d1220]",
-  outline: "border border-white/18 text-white hover:border-white/40 hover:bg-white/5",
+  outline: "border-2 border-white/60 text-white hover:border-white hover:bg-white/10",
   white:
     "bg-white text-maroon shadow-[0_8px_10px_-6px_rgb(0_0_0/0.1),0_20px_25px_-5px_rgb(0_0_0/0.1)] hover:bg-white/90",
-  whiteOutline: "border-2 border-white/40 text-white hover:border-white/70 hover:bg-white/5",
+  whiteOutline: "border-2 border-white text-white hover:bg-white/10",
 } as const;
 
 const buttonSizes = {
   sm: "gap-2 px-5 py-2.5 text-sm leading-5 font-bold",
-  md: "gap-2.5 px-7 py-4 text-[15px] leading-[22.5px] font-bold",
+  md: "gap-2.5 px-7 py-4 text-base leading-6 font-bold",
   lg: "gap-3 px-8 py-4 text-base leading-6 font-extrabold",
 } as const;
 
@@ -117,10 +117,8 @@ export function StoreButtons({ className }: { className?: string }) {
           <>
             <Logo className={logoClass} />
             <span className="flex flex-col">
-              <span className="text-[10px] leading-[10px] font-semibold text-store">
-                {href ? action : "Coming soon to"}
-              </span>
-              <span className="text-sm leading-[17.5px] font-extrabold">{name}</span>
+              <span className="text-[13px] leading-4 font-semibold text-slate">{href ? action : "Coming soon to"}</span>
+              <span className="text-[15px] leading-5 font-extrabold">{name}</span>
             </span>
           </>
         );
@@ -139,7 +137,7 @@ export function StoreButtons({ className }: { className?: string }) {
                 {content}
               </a>
             ) : (
-              <span className={cx(base, "opacity-80")}>{content}</span>
+              <span className={base}>{content}</span>
             )}
           </li>
         );
@@ -159,19 +157,7 @@ export function Pill({
   className?: string;
   children: ReactNode;
 }) {
-  return (
-    <span
-      className={cx(
-        "pill",
-        tone === "dark" && "pill-dark",
-        tone === "light" && "pill-light",
-        tone === "white" && "bg-white/15 text-white",
-        className,
-      )}
-    >
-      {children}
-    </span>
-  );
+  return <span className={cx("pill", tone === "white" && "bg-white text-maroon", className)}>{children}</span>;
 }
 
 /** Centered pill + heading + lead paragraph used to open most sections. */
@@ -206,7 +192,7 @@ export function SectionIntro({
         <p
           className={cx(
             "lead mt-4 max-w-[672px] text-pretty",
-            tone === "light" ? "text-steel" : "text-white/65",
+            tone === "light" ? "text-slate" : "text-white/90",
             leadClassName,
           )}
         >
@@ -217,7 +203,7 @@ export function SectionIntro({
   );
 }
 
-/** Highlighted words in a heading: brand red on dark sections, maroon on light ones (both pass WCAG AA). */
+/** Highlighted words in a heading: white on a maroon marker on black, plain maroon on white. */
 export function Accent({
   tone = "dark",
   children,
@@ -227,7 +213,7 @@ export function Accent({
   children: ReactNode;
   className?: string;
 }) {
-  return <span className={cx(tone === "light" ? "text-maroon" : "text-brand", className)}>{children}</span>;
+  return <span className={cx(tone === "light" ? "text-maroon" : "accent-mark", className)}>{children}</span>;
 }
 
 /* ------------------------------------------------------------------ Pieces */
@@ -239,7 +225,7 @@ export function IconTile({ className, children }: { className?: string; children
 
 const checkTones = {
   maroon: "bg-maroon text-white",
-  soft: "bg-maroon/9 text-maroon",
+  white: "bg-white text-maroon",
 } as const;
 
 export function CheckList({
@@ -261,7 +247,7 @@ export function CheckList({
             aria-hidden="true"
             className={cx("mt-[3px] flex size-5 shrink-0 items-center justify-center rounded-full", checkTones[tone])}
           >
-            <ListCheckIcon className="size-[7px] overflow-visible" />
+            <ListCheckIcon className="size-2 overflow-visible" />
           </span>
           <span>{item}</span>
         </li>
@@ -308,11 +294,29 @@ export function PhoneMockup({
 }
 
 /** CSS phone bezel for live app screens (exported Figma screens or HTML mock-ups), 375×812 aspect. */
-export function PhoneFrame({ children, className }: { children: ReactNode; className?: string }) {
+export function PhoneFrame({
+  children,
+  tone = "dark",
+  className,
+}: {
+  children: ReactNode;
+  /** The maroon glow only suits black sections; on white it turns pink. */
+  tone?: "dark" | "light";
+  className?: string;
+}) {
   return (
     <div className={cx("relative mx-auto w-[268px] shrink-0", className)}>
-      <div aria-hidden="true" className="absolute -inset-10 rounded-full bg-maroon opacity-30 blur-[64px]" />
-      <div className="relative rounded-[46px] bg-[#0a0a0e] p-[9px] shadow-[0_0_0_1.5px_rgb(255_255_255/0.14),0_50px_100px_rgb(0_0_0/0.8)]">
+      {tone === "dark" ? (
+        <div aria-hidden="true" className="absolute -inset-10 rounded-full bg-maroon opacity-30 blur-[64px]" />
+      ) : null}
+      <div
+        className={cx(
+          "relative rounded-[46px] bg-[#0a0a0e] p-[9px]",
+          tone === "dark"
+            ? "shadow-[0_0_0_1.5px_rgb(255_255_255/0.14),0_50px_100px_rgb(0_0_0/0.8)]"
+            : "shadow-[0_24px_50px_-12px_rgb(0_0_0/0.35)]",
+        )}
+      >
         <div className="relative aspect-[375/812] overflow-hidden rounded-[37px] bg-white">
           {children}
           <span

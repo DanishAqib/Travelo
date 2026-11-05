@@ -127,7 +127,7 @@ export function BiddingTabs() {
           role="tablist"
           aria-label="Who is it for"
           onKeyDown={onKeyDown}
-          className="inline-flex w-full rounded-full border border-white/10 bg-night-700 p-1 sm:w-auto"
+          className="inline-flex w-full rounded-full border border-line bg-mist p-1 sm:w-auto"
         >
           {audiences.map((audience, index) => {
             const Icon = audience.icon;
@@ -146,10 +146,8 @@ export function BiddingTabs() {
                 tabIndex={selected ? 0 : -1}
                 onClick={() => selectTab(index)}
                 className={cx(
-                  "flex flex-1 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold transition-colors sm:flex-none",
-                  selected
-                    ? "bg-maroon text-white shadow-[0_4px_20px_rgb(107_15_26/0.45)]"
-                    : "text-white/65 hover:text-white",
+                  "flex flex-1 items-center justify-center gap-2 rounded-full px-4 py-2.5 text-[15px] font-bold transition-colors sm:flex-none sm:px-5",
+                  selected ? "bg-maroon text-white" : "text-ink hover:text-maroon",
                 )}
               >
                 <Icon className="size-4" />
@@ -181,26 +179,28 @@ export function BiddingTabs() {
                     }}
                     className={cx(
                       "flex h-full w-full gap-4 rounded-2xl border p-5 text-left transition-colors sm:flex-col sm:gap-3 sm:p-6",
-                      current
-                        ? "surface-maroon border-brand/45 shadow-[0_8px_30px_rgb(107_15_26/0.25)]"
-                        : "border-white/8 bg-night-700 hover:border-white/20",
+                      current ? "surface-maroon border-maroon" : "border-line bg-mist text-ink hover:border-maroon",
                     )}
                   >
                     <span
                       aria-hidden="true"
                       className={cx(
                         "flex size-9 shrink-0 items-center justify-center rounded-xl text-sm font-extrabold transition-colors",
-                        current ? "bg-brand text-night-900" : "bg-maroon text-white",
+                        current ? "bg-white text-maroon" : "bg-maroon text-white",
                       )}
                     >
                       {stepIndex + 1}
                     </span>
                     <span>
-                      <span className="block text-base leading-6 font-bold">
+                      <span className="block text-[17px] leading-6 font-bold">
                         <span className="sr-only">Step {stepIndex + 1}: </span>
                         {item.title}
                       </span>
-                      <span className="mt-1 block text-sm leading-relaxed text-white/65">{item.body}</span>
+                      <span
+                        className={cx("mt-1 block text-[15px] leading-relaxed", current ? "text-white" : "text-slate")}
+                      >
+                        {item.body}
+                      </span>
                     </span>
                   </button>
                 </li>
@@ -210,7 +210,7 @@ export function BiddingTabs() {
         ))}
       </div>
 
-      <PhoneFrame className="order-first w-[220px] sm:w-[268px] lg:order-none">
+      <PhoneFrame tone="light" className="order-first w-[240px] sm:w-[268px] lg:order-none">
         {audiences.map((audience, index) =>
           audience.steps.map((item, stepIndex) => {
             const shown = index === active && stepIndex === step;
@@ -220,7 +220,7 @@ export function BiddingTabs() {
                 src={item.screen}
                 alt={shown ? item.alt : ""}
                 aria-hidden={!shown}
-                sizes="(min-width: 640px) 250px, 202px"
+                sizes="(min-width: 640px) 250px, 222px"
                 placeholder="blur"
                 className={cx(
                   "absolute inset-0 size-full object-cover transition-opacity duration-500",

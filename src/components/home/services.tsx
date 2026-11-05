@@ -37,7 +37,7 @@ const services: Feature[] = [
 
 export function Services() {
   return (
-    <section aria-labelledby="services-title" className="bg-mist py-16 sm:py-24 lg:py-28">
+    <section aria-labelledby="services-title" className="bg-white py-16 text-ink sm:py-24 lg:py-28">
       <div className="container-site">
         <SectionIntro
           id="services-title"
@@ -48,7 +48,7 @@ export function Services() {
           lead="From everyday commutes to long-haul journeys and executive travel — Travelo connects you with the right driver at a price you agree."
         />
         <div className="mt-10 sm:mt-16">
-          <FeatureGrid features={services} cardClassName="bg-white" />
+          <FeatureGrid features={services} cardClassName="bg-mist" />
         </div>
       </div>
     </section>

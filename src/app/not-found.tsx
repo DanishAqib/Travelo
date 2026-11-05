@@ -13,9 +13,9 @@ export default function NotFound() {
       <div className="flex flex-col items-center">
         <Pill>Error 404</Pill>
         <h1 className="mt-6 text-5xl leading-[1.1] font-extrabold tracking-[-0.025em] sm:text-7xl">
-          Wrong <span className="text-brand">turn</span>
+          Wrong <span className="accent-mark">turn</span>
         </h1>
-        <p className="mt-5 max-w-md text-lg leading-relaxed text-white/65">
+        <p className="mt-5 max-w-md text-lg leading-relaxed font-medium text-white/90">
           The page you’re looking for doesn’t exist or has moved. Let’s get you back on the road.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-4">

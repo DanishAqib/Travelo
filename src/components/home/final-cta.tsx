@@ -6,11 +6,11 @@ export function FinalCta() {
     <section aria-labelledby="cta-title" className="relative overflow-hidden bg-maroon py-16 sm:py-24 lg:py-28">
       <span
         aria-hidden="true"
-        className="absolute -top-24 -left-24 size-96 rounded-full bg-maroon-deep opacity-20 blur-[70px]"
+        className="absolute -top-24 -left-24 size-96 rounded-full bg-maroon-deep opacity-40 blur-[70px]"
       />
       <span
         aria-hidden="true"
-        className="absolute top-[343px] -right-24 size-96 rounded-full bg-maroon-deep opacity-20 blur-[70px]"
+        className="absolute top-[343px] -right-24 size-96 rounded-full bg-maroon-deep opacity-40 blur-[70px]"
       />
       <div className="reveal relative mx-auto flex max-w-[896px] flex-col items-center px-6 text-center">
         <Pill tone="white">Coming Soon</Pill>
@@ -22,7 +22,7 @@ export function FinalCta() {
           <br />
           Smarter?
         </h2>
-        <p className="mt-6 max-w-[672px] text-lg leading-relaxed text-white/80 sm:text-xl">
+        <p className="mt-6 max-w-[672px] text-lg leading-relaxed font-medium text-white sm:text-xl">
           Travelo is coming soon to the UK, Malta and Pakistan. Find out how the bidding system works, or how you can
           drive with Travelo.
         </p>

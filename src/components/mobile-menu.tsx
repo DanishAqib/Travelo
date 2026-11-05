@@ -51,7 +51,7 @@ export function MobileMenu() {
         aria-controls={panelId}
         aria-label={open ? "Close menu" : "Open menu"}
         onClick={() => setOpen((value) => !value)}
-        className="relative z-10 flex size-10 items-center justify-center rounded-xl border border-white/10 bg-white/5"
+        className="relative z-10 flex size-10 items-center justify-center rounded-xl border border-white/30 bg-night-800"
       >
         <span aria-hidden="true" className="relative block h-3 w-4">
           <span
@@ -68,16 +68,16 @@ export function MobileMenu() {
       <div
         id={panelId}
         hidden={!open}
-        className="menu-panel fixed inset-x-0 top-[72px] bottom-0 overflow-y-auto border-t border-white/5 bg-night-800/98 px-5 pt-6 pb-10 backdrop-blur-lg"
+        className="menu-panel absolute inset-x-0 top-full h-[calc(100dvh-72px)] overflow-y-auto border-t border-white/15 bg-night-800 px-5 pt-6 pb-10 backdrop-blur-lg"
       >
         <nav aria-label="Mobile">
           <ul className="flex flex-col">
             {links.map((item) => (
-              <li key={item.href} className="border-b border-white/6">
+              <li key={item.href} className="border-b border-white/15">
                 <Link
                   href={item.href}
                   aria-current={pathname === item.href ? "page" : undefined}
-                  className="block py-4 text-lg font-semibold text-white/70 aria-[current=page]:text-white"
+                  className="block py-4 text-lg font-semibold text-white"
                 >
                   {item.label}
                 </Link>

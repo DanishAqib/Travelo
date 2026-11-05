@@ -33,17 +33,19 @@ export default function AboutPage() {
         About <Accent>Travelo</Accent>
       </PageTitle>
 
-      <Prose className="mt-24 text-center">
-        <p>
-          At Travelo, we are committed to making every journey simple, comfortable, and dependable. From everyday trips
-          to important occasions, we provide transport services designed around our customers’ needs.
-        </p>
-      </Prose>
+      <Block className="pb-0 sm:pb-0">
+        <Prose className="text-center">
+          <p>
+            At Travelo, we are committed to making every journey simple, comfortable, and dependable. From everyday
+            trips to important occasions, we provide transport services designed around our customers’ needs.
+          </p>
+        </Prose>
+      </Block>
 
-      <div className="mt-16">
+      <div>
         <Block>
           <BigHeading id="who-we-are">Who We Are</BigHeading>
-          <Prose className="mt-16 text-center">
+          <Prose className="mt-8 text-center sm:mt-12">
             <Kicker as="h3">More Than Just Transport</Kicker>
             <p>
               Travelo is a growing transport service built around one simple goal — making travel easier for everyone.
@@ -56,38 +58,40 @@ export default function AboutPage() {
           </Prose>
         </Block>
 
-        <Block>
+        <Block tone="mist">
           <BigHeading id="our-mission">Our Mission</BigHeading>
-          <Prose className="mt-16 text-center">
+          <Prose className="mt-8 text-center sm:mt-12">
             <Kicker as="h3">Making Every Journey Count</Kicker>
             <p>Our mission is to deliver:</p>
-            <ul className="flex flex-col gap-[30.875px]">
+            <ul className="flex flex-col gap-5">
               {mission.map((item) => (
                 <li key={item.term}>
-                  <Accent>{item.term}</Accent> — {item.text}
+                  <strong className="font-extrabold text-maroon">{item.term}</strong> — {item.text}
                 </li>
               ))}
             </ul>
           </Prose>
         </Block>
 
-        <Block>
+        <Block tone="dark">
           <BigHeading id="our-locations">Regions</BigHeading>
-          <Prose className="mt-16 text-center">
+          <Prose className="mt-8 text-center sm:mt-12">
             <Kicker as="h3">UK · Malta · Pakistan</Kicker>
             <p>Travelo is launching in all three countries at the same time:</p>
-            <ul className="flex flex-col gap-[30.875px]">
+            <ul className="flex flex-col gap-5">
               {locations.map((location) => (
                 <li key={location.name}>
-                  <span aria-hidden="true">{location.flag}</span> {location.name}
+                  <strong className="font-extrabold text-white">
+                    <span aria-hidden="true">{location.flag}</span> {location.name}
+                  </strong>
                   <br />
                   {location.text}
                 </li>
               ))}
             </ul>
           </Prose>
-          <div className="mt-14 flex justify-center">
-            <Button href="/services" variant="solid" className="px-12 py-2.5 text-[19px] leading-[25px]">
+          <div className="mt-10 flex justify-center">
+            <Button href="/services" variant="white" size="lg">
               Learn More<span className="sr-only"> about our services</span>
             </Button>
           </div>
@@ -95,13 +99,13 @@ export default function AboutPage() {
 
         <Block>
           <BigHeading id="why-choose-travelo">Why Choose Travelo?</BigHeading>
-          <Prose className="mt-16 text-center">
+          <Prose className="mt-8 text-center sm:mt-12">
             <Kicker as="h3">A Service You Can Trust</Kicker>
-            <dl className="flex flex-col gap-[30.875px]">
+            <dl className="flex flex-col gap-5">
               {reasons.map((reason) => (
                 <div key={reason.title}>
-                  <dt className="text-brand">{reason.title}</dt>
-                  <dd className="text-white/60">{reason.text}</dd>
+                  <dt className="font-extrabold text-maroon">{reason.title}</dt>
+                  <dd>{reason.text}</dd>
                 </div>
               ))}
             </dl>
@@ -111,10 +115,10 @@ export default function AboutPage() {
         <ClosingCta
           heading={
             <>
-              <h2 className="text-[28px] leading-tight font-extrabold uppercase underline decoration-[0.1em] underline-offset-[0.2em] sm:text-[40px]">
+              <h2 className="text-[30px] leading-tight font-extrabold sm:text-[44px]">
                 Your Journey Starts With Travelo
               </h2>
-              <p className="mt-8 max-w-[800px] text-[17px] leading-[30.875px] text-white/60 sm:text-[19px]">
+              <p className="mt-5 text-lg leading-relaxed font-medium text-white sm:text-xl">
                 Whether you’re travelling across town or planning a longer journey, Travelo is here to help you get
                 there.
               </p>

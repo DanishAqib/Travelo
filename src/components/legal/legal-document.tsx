@@ -1,5 +1,6 @@
 import { Fragment } from "react";
 
+import { PageHeader } from "@/components/content-page";
 import { LegalSearch } from "@/components/legal/legal-search";
 import { Pill } from "@/components/ui";
 import { site } from "@/lib/site";
@@ -50,14 +51,14 @@ function Rich({ text }: { text: string }) {
       {parts.map((part, index) => {
         if (IS_EMAIL.test(part)) {
           return (
-            <a key={index} href={`mailto:${part}`} className="text-pink underline-offset-2 hover:underline">
+            <a key={index} href={`mailto:${part}`} className="font-semibold text-maroon underline underline-offset-2">
               {part}
             </a>
           );
         }
         if (IS_LINK.test(part)) {
           return (
-            <a key={index} href={part} className="text-pink underline-offset-2 hover:underline">
+            <a key={index} href={part} className="font-semibold text-maroon underline underline-offset-2">
               {part}
             </a>
           );
@@ -73,7 +74,7 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
     case "title":
       return (
         <p className="mt-12 flex gap-2 text-lg leading-[27px] font-extrabold tracking-[-0.02em] sm:text-[22px] sm:leading-[33px]">
-          <span aria-hidden="true" className="text-brand">
+          <span aria-hidden="true" className="text-maroon">
             —
           </span>
           {block.text}
@@ -85,10 +86,10 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
           id={block.id}
           className="mt-12 flex scroll-mt-28 gap-2 text-lg leading-[27px] font-extrabold tracking-[-0.02em] sm:text-[22px] sm:leading-[33px]"
         >
-          <span aria-hidden="true" className="text-brand">
+          <span aria-hidden="true" className="text-maroon">
             —
           </span>
-          <a href={`#${block.id}`} className="hover:text-white/80">
+          <a href={`#${block.id}`} className="hover:text-maroon">
             {block.text}
           </a>
         </h2>
@@ -97,30 +98,28 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
       return (
         <h3
           id={block.id}
-          className={`scroll-mt-28 text-[15px] leading-[22.5px] font-bold text-white/75 ${previous?.type === "hr" ? "mt-10" : "mt-8"}`}
+          className={`scroll-mt-28 text-[17px] leading-6 font-bold text-ink ${previous?.type === "hr" ? "mt-10" : "mt-8"}`}
         >
           {block.text}
         </h3>
       );
     case "p":
       return (
-        <p
-          className={`text-sm leading-[22.75px] break-words text-white/60 ${previous?.type === "h3" ? "mt-3" : "mt-4"}`}
-        >
+        <p className={`text-base leading-relaxed break-words text-slate ${previous?.type === "h3" ? "mt-3" : "mt-4"}`}>
           <Rich text={block.text} />
         </p>
       );
     case "hr":
-      return <hr className="mt-10 border-white/7" />;
+      return <hr className="mt-10 border-line" />;
     case "list":
       return (
-        <ul className="mt-4 flex flex-col gap-2 text-sm leading-[22.75px] text-white/60">
+        <ul className="mt-4 flex flex-col gap-2 text-base leading-relaxed text-slate">
           {block.items.map((item, index) => (
             <li key={index} className="flex gap-3">
               {item.marker ? (
-                <span className="shrink-0 text-white/55">({item.marker})</span>
+                <span className="shrink-0 font-semibold text-ink">({item.marker})</span>
               ) : (
-                <span aria-hidden="true" className="mt-[9px] size-1.5 shrink-0 rounded-full bg-maroon" />
+                <span aria-hidden="true" className="mt-[10px] size-1.5 shrink-0 rounded-full bg-maroon" />
               )}
               <span className="min-w-0 break-words">
                 <Rich text={item.text} />
@@ -131,11 +130,9 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
       );
     case "table":
       return (
-        <div className="mt-5 overflow-x-auto rounded-2xl border border-white/7">
-          <table
-            className={`w-full text-left text-sm leading-[22.75px] ${block.head.length > 2 ? "min-w-[480px]" : ""}`}
-          >
-            <thead className="bg-white/[0.03] text-[11px] leading-4 font-extrabold tracking-[0.08em] text-white/65 uppercase">
+        <div className="mt-5 overflow-x-auto rounded-2xl border border-line">
+          <table className={`w-full text-left text-[15px] leading-6 ${block.head.length > 2 ? "min-w-[480px]" : ""}`}>
+            <thead className="bg-maroon text-sm leading-5 font-bold text-white">
               <tr>
                 {block.head.map((cell) => (
                   <th key={cell} scope="col" className="px-4 py-3 font-extrabold">
@@ -146,18 +143,14 @@ function Block({ block, previous }: { block: LegalBlock; previous?: LegalBlock }
             </thead>
             <tbody>
               {block.rows.map((row, index) => (
-                <tr key={index} className="border-t border-white/6 align-top">
+                <tr key={index} className="border-t border-line align-top">
                   {row.map((cell, cellIndex) =>
                     cellIndex === 0 ? (
-                      <th
-                        key={cellIndex}
-                        scope="row"
-                        className="px-4 py-3 font-semibold text-white/70 sm:whitespace-nowrap"
-                      >
+                      <th key={cellIndex} scope="row" className="px-4 py-3 font-bold text-ink sm:whitespace-nowrap">
                         {cell}
                       </th>
                     ) : (
-                      <td key={cellIndex} className="px-4 py-3 text-white/60">
+                      <td key={cellIndex} className="px-4 py-3 text-slate">
                         {cell}
                       </td>
                     ),
@@ -177,20 +170,16 @@ export function LegalDocument({ title, document }: { title: string; document: Le
   const meta = [`Version ${document.version ?? "1.0"}`, ...(date ? [`Effective ${date}`] : [])];
 
   return (
-    <div className="relative bg-night-900">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[861px] bg-[radial-gradient(70%_60%_at_50%_0%,rgb(107_15_26/0.1)_0%,transparent_60%)]"
-      />
-      <div className="relative mx-auto w-full max-w-legal px-5 pt-32 pb-24 sm:px-8 lg:pt-36">
-        <header className="reveal flex flex-col items-center text-center">
-          <Pill className="px-4 text-[11px] leading-[16.5px] tracking-[0.1em]">Legal Documentation</Pill>
-          <h1 className="mt-6 text-4xl leading-[1.5] font-extrabold tracking-[-0.025em] sm:text-5xl">{title}</h1>
-          <p className="mt-3 text-sm leading-5 text-white/60">{meta.join(" · ")}</p>
-        </header>
+    <div className="bg-white text-ink">
+      <PageHeader>
+        <Pill>Legal Documentation</Pill>
+        <h1 className="mt-5 text-4xl leading-[1.2] font-extrabold tracking-[-0.025em] sm:text-5xl">{title}</h1>
+        <p className="mt-3 text-[15px] leading-6 font-medium text-white/90">{meta.join(" · ")}</p>
+      </PageHeader>
 
+      <div className="mx-auto w-full max-w-legal px-5 pb-20 scheme-light sm:px-8">
         <LegalSearch label={`Search ${title.toLowerCase()}`} toc={document.toc}>
-          <article className="mt-8 rounded-[32px] border border-white/7 bg-[linear-gradient(180deg,#131313_0%,#0e0e0e_100%)] p-6 shadow-[inset_0_1px_0_rgb(255_255_255/0.05),0_40px_80px_rgb(0_0_0/0.5)] sm:p-14">
+          <article className="mt-4 sm:mt-8">
             {sections.map((section) => (
               <section key={section.id} data-legal-section="">
                 {section.blocks.map((block, index) => (

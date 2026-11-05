@@ -1,7 +1,5 @@
-import Link from "next/link";
-
-import { ContentPage } from "@/components/content-page";
-import { Accent, stagger } from "@/components/ui";
+import { ClosingCta, ContentPage, PageHeader } from "@/components/content-page";
+import { Button, stagger } from "@/components/ui";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
@@ -61,51 +59,52 @@ const services = [
   },
 ];
 
-const kickerClass = "text-sm leading-[26px] font-bold tracking-[0.06em] text-brand uppercase sm:text-base";
-
 export default function ServicesPage() {
   return (
-    <ContentPage className="lg:pt-[134px]">
-      <header className="reveal mx-auto max-w-[960px] px-5 text-center sm:px-8">
-        <h1 className="text-[44px] leading-[1.5] font-extrabold tracking-[-0.025em] sm:text-[56px]">Our Services</h1>
-        <p className={`${kickerClass} mt-5`}>Reliable transport solutions designed around your journey</p>
-        <p className="mx-auto mt-[26px] max-w-[560px] text-base leading-[26px] text-white/60">
+    <ContentPage>
+      <PageHeader>
+        <h1 className="text-[44px] leading-[1.15] font-extrabold tracking-[-0.025em] sm:text-[56px]">Our Services</h1>
+        <p className="mt-4 text-lg leading-7 font-bold text-white sm:text-xl">
+          Reliable transport solutions designed around your journey
+        </p>
+        <p className="mx-auto mt-4 max-w-[600px] text-[17px] leading-relaxed text-white/90">
           At Travelo, we provide safe, comfortable and convenient transport services for individuals, families and
           businesses. Whether you need a quick local trip or a planned journey, we are here to help.
         </p>
-      </header>
+      </PageHeader>
 
-      <ul className="mx-auto mt-32 grid w-full max-w-[1551px] gap-8 px-5 md:grid-cols-2 md:gap-x-10 lg:gap-x-16 xl:gap-x-[290px] xl:px-[60px]">
+      <ul className="mx-auto grid w-full max-w-site gap-4 px-5 py-14 sm:gap-6 sm:px-8 sm:py-24 md:grid-cols-2">
         {services.map((service, index) => (
           <li
             key={service.id}
             id={service.id}
             style={stagger(index % 2)}
-            className="reveal lift flex min-h-[227px] scroll-mt-28 flex-col items-center justify-start rounded-[54px] bg-night-500/45 px-8 pt-4 pb-8 text-center"
+            className="reveal lift scroll-mt-28 rounded-3xl border border-line bg-mist p-6 hover:border-maroon sm:p-8"
           >
-            <h2 className="text-[32px] leading-[60px] font-extrabold tracking-[-0.035em] sm:text-[40px] sm:leading-[84px]">
+            <h2 className="text-[26px] leading-8 font-extrabold tracking-[-0.02em] text-ink sm:text-3xl sm:leading-9">
               {service.title}
             </h2>
-            <p className={kickerClass}>{service.kicker}</p>
-            <p className="mt-[26px] max-w-[460px] text-base leading-[26px] text-white/60">{service.text}</p>
+            <p className="mt-2 text-[17px] leading-6 font-bold text-maroon">{service.kicker}</p>
+            <p className="mt-3 text-base leading-relaxed text-slate">{service.text}</p>
           </li>
         ))}
       </ul>
 
-      <section className="reveal mt-20 flex flex-col items-center px-5 text-center">
-        <h2 className="text-[28px] leading-[26px] font-extrabold text-brand uppercase sm:text-[32px]">
-          Ready to Travel?
-        </h2>
-        <p className="mt-[26px] text-xl leading-[1.3] font-semibold sm:text-2xl">
-          Book your journey with <Accent>Travelo</Accent> today and experience safe, reliable transport.
-        </p>
-        <Link
-          href="/#download"
-          className="mt-2 inline-block py-2 text-base leading-[26px] font-extrabold text-white/60 underline underline-offset-4 hover:text-white"
-        >
-          Book Now
-        </Link>
-      </section>
+      <ClosingCta
+        heading={
+          <>
+            <h2 className="text-[30px] leading-tight font-extrabold sm:text-[44px]">Ready to Travel?</h2>
+            <p className="mt-5 text-lg leading-relaxed font-medium text-white sm:text-xl">
+              Book your journey with Travelo today and experience safe, reliable transport.
+            </p>
+          </>
+        }
+        action={
+          <Button href="/#download" variant="white" className="mt-8">
+            Book Now
+          </Button>
+        }
+      />
     </ContentPage>
   );
 }

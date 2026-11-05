@@ -20,15 +20,16 @@ export function HowItWorks() {
     <section
       id="how-it-works"
       aria-labelledby="how-it-works-title"
-      className="relative overflow-hidden bg-night-900 bg-[radial-gradient(1200px_700px_at_50%_0%,rgb(107_15_26/0.16)_0%,transparent_60%)] py-16 sm:py-24 lg:py-28"
+      className="bg-white py-16 text-ink sm:py-24 lg:py-28"
     >
       <div className="container-site">
         <SectionIntro
           id="how-it-works-title"
+          tone="light"
           pill="Coming Soon"
           title={
             <>
-              How <Accent>fare bidding</Accent> works
+              How <Accent tone="light">fare bidding</Accent> works
             </>
           }
           lead="Most taxi apps set the price for you. With Travelo, passengers and drivers agree it together, before the journey starts."
@@ -41,27 +42,25 @@ export function HowItWorks() {
               style={stagger(index)}
               className={cx(
                 "reveal rounded-3xl border p-6 sm:p-8",
-                column.good
-                  ? "surface-maroon border-brand/35 shadow-[0_8px_40px_rgb(107_15_26/0.2)]"
-                  : "border-white/8 bg-night-700",
+                column.good ? "surface-maroon border-maroon" : "border-line bg-mist",
               )}
             >
-              <h3 className={cx("text-lg leading-7 font-extrabold", column.good ? "text-white" : "text-white/75")}>
+              <h3 className={cx("text-lg leading-7 font-extrabold", column.good ? "text-white" : "text-ink")}>
                 {column.title}
               </h3>
               <ul className="mt-4 grid gap-3">
                 {column.items.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-[15px] leading-6">
+                  <li key={item} className="flex items-start gap-3 text-base leading-6">
                     <span
                       aria-hidden="true"
                       className={cx(
                         "mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full",
-                        column.good ? "bg-go text-white" : "bg-white/10 text-white/60",
+                        column.good ? "bg-white text-maroon" : "bg-steel text-white",
                       )}
                     >
                       {column.good ? <CheckIcon className="size-3" /> : <XIcon className="size-3" />}
                     </span>
-                    <span className={column.good ? "text-white/90" : "text-white/65"}>{item}</span>
+                    <span className={cx("font-medium", column.good ? "text-white" : "text-slate")}>{item}</span>
                   </li>
                 ))}
               </ul>

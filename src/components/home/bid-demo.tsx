@@ -97,10 +97,8 @@ export function BidDemo() {
             }}
             aria-pressed={index === marketIndex}
             className={cx(
-              "rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors",
-              index === marketIndex
-                ? "border-brand/50 bg-brand/15 text-white"
-                : "border-white/12 text-white/65 hover:text-white",
+              "rounded-full border-2 px-3.5 py-2 text-sm font-bold text-white transition-colors",
+              index === marketIndex ? "border-maroon bg-maroon" : "border-white/40 hover:border-white",
             )}
           >
             <span aria-hidden="true">{item.flag}</span> {item.country}
@@ -108,10 +106,10 @@ export function BidDemo() {
         ))}
       </div>
 
-      <div className="relative mt-6">
-        <PhoneFrame className="w-[268px] sm:w-[290px]">
+      <div className="relative mt-6 w-full">
+        <PhoneFrame className="w-full max-w-[310px] sm:max-w-[330px] lg:max-w-[min(330px,calc((100svh-170px)/2.2))]">
           <div aria-hidden="true" className="absolute inset-0 flex flex-col bg-white px-3.5 pt-3 pb-4 text-[#0a0a0e]">
-            <div className="flex items-center justify-between px-2.5 text-[11px] font-semibold">
+            <div className="flex items-center justify-between px-2.5 text-xs font-semibold">
               <span>9:41</span>
               <span className="flex items-center gap-1">
                 <span className="flex items-end gap-px">
@@ -125,33 +123,33 @@ export function BidDemo() {
               </span>
             </div>
 
-            <p className="mt-5 text-center text-[14px] font-semibold tracking-[-0.01em]">
+            <p className="mt-5 text-center text-base font-bold tracking-[-0.01em]">
               {step === 0 ? "Finding Drivers" : "Driver Offerings"}
             </p>
 
-            <div className="mt-3 rounded-[12px] bg-[#f4f4f5] p-2.5">
-              <p className="flex items-center gap-2 truncate text-[10.5px] font-medium">
+            <div className="mt-3 rounded-[12px] bg-[#f4f4f5] p-3">
+              <p className="flex items-center gap-2 truncate text-[13px] font-semibold">
                 <span className="size-1.5 shrink-0 rounded-full bg-[#0a0a0e]" />
                 {market.from}
               </p>
               <span className="ml-[2.5px] block h-2 w-px bg-[#0a0a0e]/25" />
-              <p className="flex items-center gap-2 truncate text-[10.5px] font-medium">
-                <span className="size-1.5 shrink-0 rounded-sm bg-[#950706]" />
+              <p className="flex items-center gap-2 truncate text-[13px] font-semibold">
+                <span className="size-1.5 shrink-0 rounded-sm bg-[#6b0f1a]" />
                 {market.to}
               </p>
             </div>
 
-            <div className="mt-2 flex items-center justify-between rounded-[12px] border border-[#950706]/30 bg-[#950706]/[0.06] px-3 py-2">
-              <span className="text-[10.5px] font-medium text-[#0a0a0e]/70">Your fare</span>
-              <span className="text-[13px] font-bold text-[#950706]">{market.fare}</span>
+            <div className="mt-2 flex items-center justify-between rounded-[12px] border-2 border-[#6b0f1a] px-3 py-2">
+              <span className="text-[13px] font-semibold">Your fare</span>
+              <span className="text-base font-extrabold text-[#6b0f1a]">{market.fare}</span>
             </div>
 
-            <p className="mt-3 mb-2 flex items-center gap-1.5 px-0.5 text-[10px] font-medium text-[#0a0a0e]/60">
+            <p className="mt-3 mb-2 flex items-center gap-1.5 px-0.5 text-xs font-semibold text-[#0a0a0e]">
               {step === 0 ? (
                 <>
                   <span className="relative flex size-1.5">
-                    <span className="absolute inset-0 rounded-full bg-[#950706] motion-safe:animate-ping" />
-                    <span className="relative size-1.5 rounded-full bg-[#950706]" />
+                    <span className="absolute inset-0 rounded-full bg-[#6b0f1a] motion-safe:animate-ping" />
+                    <span className="relative size-1.5 rounded-full bg-[#6b0f1a]" />
                   </span>
                   Sending your fare to nearby drivers…
                 </>
@@ -173,25 +171,25 @@ export function BidDemo() {
                       "rounded-[12px] border px-3 py-2 transition-all duration-500",
                       visible ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0",
                       picked
-                        ? "border-[#950706] bg-[#950706] text-white shadow-[0_6px_16px_rgb(149_7_6/0.35)]"
+                        ? "border-[#6b0f1a] bg-[#6b0f1a] text-white shadow-[0_6px_16px_rgb(107_15_26/0.35)]"
                         : chosen
-                          ? "border-[#ececee] opacity-45"
-                          : "border-[#ececee] bg-white shadow-[0_2px_8px_rgb(10_10_14/0.06)]",
+                          ? "border-[#d4d4d8] opacity-60"
+                          : "border-[#d4d4d8] bg-white",
                     )}
                   >
                     <div className="flex items-center justify-between gap-2">
-                      <p className="truncate text-[12px] font-medium">
+                      <p className="truncate text-sm font-semibold">
                         {offer.driver}
-                        <span className="ml-2 font-bold">{offer.price}</span>
+                        <span className="ml-2 font-extrabold">{offer.price}</span>
                       </p>
                       <span
                         className={cx(
-                          "rounded-full px-1.5 py-px text-[8.5px] font-bold uppercase",
+                          "rounded-full px-2 py-0.5 text-[11px] font-bold uppercase",
                           picked
-                            ? "bg-white text-[#950706]"
+                            ? "bg-white text-[#6b0f1a]"
                             : offer.kind === "accept"
-                              ? "bg-[#0a0a0e]/8 text-[#0a0a0e]/70"
-                              : "bg-[#950706]/10 text-[#950706]",
+                              ? "bg-[#0a0a0e] text-white"
+                              : "bg-[#6b0f1a] text-white",
                         )}
                       >
                         {picked ? "Agreed" : offer.kind === "accept" ? "Accepts" : "Counter"}
@@ -199,8 +197,8 @@ export function BidDemo() {
                     </div>
                     <div
                       className={cx(
-                        "mt-0.5 flex justify-between text-[9.5px]",
-                        picked ? "text-white/80" : "text-[#0a0a0e]/55",
+                        "mt-0.5 flex justify-between text-xs font-medium",
+                        picked ? "text-white" : "text-[#3f3f46]",
                       )}
                     >
                       <span>
@@ -214,11 +212,13 @@ export function BidDemo() {
             </ul>
 
             <div className="mt-auto grid grid-cols-2 gap-2">
-              <span className="rounded-full bg-[#0a0a0e] py-2.5 text-center text-[11.5px] text-white">Bid Now</span>
+              <span className="rounded-full bg-[#0a0a0e] py-2.5 text-center text-sm font-semibold text-white">
+                Bid Now
+              </span>
               <span
                 className={cx(
-                  "rounded-full bg-[#950706] py-2.5 text-center text-[11.5px] text-white transition-shadow",
-                  chosen && "shadow-[0_0_0_3px_rgb(149_7_6/0.25)]",
+                  "rounded-full bg-[#6b0f1a] py-2.5 text-center text-sm font-semibold text-white transition-shadow",
+                  chosen && "shadow-[0_0_0_3px_rgb(107_15_26/0.25)]",
                 )}
               >
                 Book Ride

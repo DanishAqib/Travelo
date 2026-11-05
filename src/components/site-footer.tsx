@@ -8,7 +8,7 @@ import { footerColumns, site } from "@/lib/site";
 
 const socialIcons = { facebook: FacebookLogo, instagram: InstagramLogo, tiktok: TikTokLogo };
 
-const linkClass = "block py-2 text-sm leading-5 text-white/55 transition-colors hover:text-white/70 sm:inline sm:py-0";
+const linkClass = "block py-2 text-[15px] leading-5 text-white transition-colors hover:underline sm:inline sm:py-0";
 
 async function currentYear() {
   "use cache";
@@ -28,10 +28,10 @@ export async function SiteFooter() {
               <LogoMark />
               <span className="text-base leading-6 font-extrabold tracking-[-0.025em]">{site.name}</span>
             </Link>
-            <p className="mt-4 max-w-[349px] text-sm leading-relaxed text-white/55">
+            <p className="mt-4 max-w-[349px] text-[15px] leading-relaxed text-white/90">
               The next-generation taxi and private hire platform, coming soon to the UK, Malta and Pakistan.
             </p>
-            <p className="mt-3 text-sm leading-relaxed text-white/55">Based in {site.contact.location}</p>
+            <p className="mt-3 text-[15px] leading-relaxed text-white/90">Based in {site.contact.location}</p>
             {profiles.length > 0 ? (
               <ul className="flex gap-2.5 py-6" aria-label="Social media">
                 {profiles.map((social) => {
@@ -43,9 +43,9 @@ export async function SiteFooter() {
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label={`${site.name} on ${social.name}`}
-                        className="flex size-8 items-center justify-center rounded-lg bg-white/5 text-white/55 transition-colors hover:bg-white/10 hover:text-white"
+                        className="flex size-11 items-center justify-center rounded-xl bg-white/12 text-white transition-colors hover:bg-maroon"
                       >
-                        <Icon className="size-3.5" />
+                        <Icon className="size-[18px]" />
                       </a>
                     </li>
                   );
@@ -55,7 +55,7 @@ export async function SiteFooter() {
           </div>
           {footerColumns.map((column) => (
             <nav key={column.title} aria-label={column.title}>
-              <h2 className="text-sm leading-5 font-extrabold tracking-[0.02em]">{column.title}</h2>
+              <h2 className="text-base leading-6 font-extrabold">{column.title}</h2>
               <ul className="mt-3 flex flex-col text-sm leading-5 sm:mt-5 sm:gap-3">
                 {column.links.map((link) => (
                   <li key={link.label}>
@@ -69,14 +69,14 @@ export async function SiteFooter() {
           ))}
         </div>
 
-        <ul className="mt-16 grid gap-6 rounded-2xl border border-white/6 bg-white/[0.024] p-6 text-center sm:grid-cols-3">
+        <ul className="mt-16 grid gap-6 rounded-2xl border border-white/20 p-6 text-center sm:grid-cols-3">
           <FooterContact icon={<MailLineIcon className="size-5" />} label="General enquiries">
-            <a href={mailtoWithDetails("info")} className="break-all hover:text-white">
+            <a href={mailtoWithDetails("info")} className="break-all hover:underline">
               {inboxes.info.address}
             </a>
           </FooterContact>
           <FooterContact icon={<MailLineIcon className="size-5" />} label="Customer support">
-            <a href={mailtoWithDetails("support")} className="break-all hover:text-white">
+            <a href={mailtoWithDetails("support")} className="break-all hover:underline">
               {inboxes.support.address}
             </a>
           </FooterContact>
@@ -85,13 +85,13 @@ export async function SiteFooter() {
           </FooterContact>
         </ul>
 
-        <div className="mt-10 flex flex-col gap-4 border-t border-white/5.5 pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs leading-4 text-white/55">
+        <div className="mt-10 flex flex-col gap-4 border-t border-white/20 pt-8 sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-sm leading-5 text-white/90">
             © {year} {site.legalName}. All rights reserved.
           </p>
           <a
             href={mailtoWithDetails("drivers")}
-            className="inline-block py-2 text-xs leading-4 text-white/55 hover:text-white/60 sm:py-0"
+            className="inline-block py-2 text-sm leading-5 text-white/90 hover:underline sm:py-0"
           >
             Driver enquiries: {inboxes.drivers.address}
           </a>
@@ -104,9 +104,9 @@ export async function SiteFooter() {
 function FooterContact({ icon, label, children }: { icon: React.ReactNode; label: string; children: React.ReactNode }) {
   return (
     <li className="flex flex-col items-center">
-      <span className="flex h-7 items-center text-pink/80">{icon}</span>
-      <p className="mt-1.5 text-[10px] leading-[15px] font-bold tracking-[0.1em] text-white/55 uppercase">{label}</p>
-      <p className="mt-1 text-sm leading-5 font-medium text-white/65">{children}</p>
+      <span className="flex h-7 items-center text-white">{icon}</span>
+      <p className="mt-1.5 text-[13px] leading-5 font-bold tracking-[0.04em] text-white/90 uppercase">{label}</p>
+      <p className="mt-1 text-[15px] leading-5 font-semibold text-white">{children}</p>
     </li>
   );
 }

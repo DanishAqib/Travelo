@@ -9,7 +9,7 @@ import { countries, enquiryTypes } from "@/lib/contact";
 const initialState: ContactState = { status: "idle" };
 
 const fieldClass =
-  "w-full rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 text-sm text-white placeholder:text-white/30 transition-colors focus:border-maroon/70 focus:bg-white/[0.06] focus:outline-none aria-[invalid=true]:border-coral/60";
+  "w-full rounded-xl border border-[#9ca3af] bg-white px-4 py-3 text-base text-ink placeholder:text-steel transition-colors focus:border-maroon focus:ring-1 focus:ring-maroon focus:outline-none aria-[invalid=true]:border-danger";
 
 export function ContactForm() {
   const [state, formAction, pending] = useActionState(sendEnquiry, initialState);
@@ -18,9 +18,9 @@ export function ContactForm() {
 
   if (state.status === "success" && state.message) {
     return (
-      <div role="status" className="rounded-2xl border border-go/30 bg-go/10 p-8 text-center">
+      <div role="status" className="rounded-2xl border border-go bg-white p-8 text-center">
         <p className="text-lg font-extrabold">Message sent</p>
-        <p className="mt-2 text-sm leading-relaxed text-white/60">{state.message}</p>
+        <p className="mt-2 text-base leading-relaxed text-slate">{state.message}</p>
       </div>
     );
   }
@@ -34,7 +34,7 @@ export function ContactForm() {
 
   const error = (name: keyof NonNullable<ContactState["errors"]>) =>
     state.errors?.[name] ? (
-      <p id={`${id}-${name}-error`} className="mt-1.5 text-xs text-coral">
+      <p id={`${id}-${name}-error`} className="mt-1.5 text-sm font-semibold text-danger">
         {state.errors[name]}
       </p>
     ) : null;
@@ -65,14 +65,14 @@ export function ContactForm() {
             defaultValue={values.country ?? ""}
             className={cx(
               fieldClass,
-              'bg-[url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23ffffff80%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E")] appearance-none bg-[length:16px] bg-[position:right_14px_center] bg-no-repeat pr-10',
+              'bg-[url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%234b5563%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E")] appearance-none bg-[length:16px] bg-[position:right_14px_center] bg-no-repeat pr-10',
             )}
           >
             <option value="" disabled>
               Select your country
             </option>
             {countries.map((country) => (
-              <option key={country} value={country} className="bg-night-800">
+              <option key={country} value={country}>
                 {country}
               </option>
             ))}
@@ -89,14 +89,14 @@ export function ContactForm() {
             defaultValue={values.enquiryType ?? ""}
             className={cx(
               fieldClass,
-              'bg-[url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%23ffffff80%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E")] appearance-none bg-[length:16px] bg-[position:right_14px_center] bg-no-repeat pr-10',
+              'bg-[url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%234b5563%27 stroke-width=%272%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E")] appearance-none bg-[length:16px] bg-[position:right_14px_center] bg-no-repeat pr-10',
             )}
           >
             <option value="" disabled>
               What is it about?
             </option>
             {enquiryTypes.map((type) => (
-              <option key={type.value} value={type.value} className="bg-night-800">
+              <option key={type.value} value={type.value}>
                 {type.label}
               </option>
             ))}
@@ -130,13 +130,16 @@ export function ContactForm() {
       </div>
 
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">
-        <p aria-live="polite" className={cx("text-sm", state.status === "error" ? "text-coral" : "text-white/60")}>
+        <p
+          aria-live="polite"
+          className={cx("text-[15px]", state.status === "error" ? "font-semibold text-danger" : "text-slate")}
+        >
           {state.status === "error" ? state.message : "We route your message to the right team automatically."}
         </p>
         <button
           type="submit"
           disabled={pending}
-          className="inline-flex shrink-0 items-center justify-center rounded-full bg-maroon px-7 py-3.5 text-sm leading-5 font-bold text-white shadow-[0_8px_36px_rgb(107_15_26/0.33)] transition-[background-color,scale] hover:bg-[#7d1220] active:scale-[0.98] disabled:opacity-60"
+          className="inline-flex shrink-0 items-center justify-center rounded-full bg-maroon px-7 py-3.5 text-base leading-6 font-bold text-white transition-[background-color,scale] hover:bg-[#7d1220] active:scale-[0.98] disabled:opacity-60"
         >
           {pending ? "Sending…" : "Send message"}
         </button>
@@ -150,7 +153,7 @@ function Chevron() {
     <svg
       viewBox="0 0 24 24"
       aria-hidden="true"
-      className="pointer-events-none absolute top-1/2 right-3.5 size-4 -translate-y-1/2 text-white/65"
+      className="pointer-events-none absolute top-1/2 right-3.5 size-4 -translate-y-1/2 text-steel"
       fill="none"
       stroke="currentColor"
       strokeWidth={2}
@@ -164,14 +167,9 @@ function Chevron() {
 
 function Label({ htmlFor, optional, children }: { htmlFor: string; optional?: boolean; children: React.ReactNode }) {
   return (
-    <label
-      htmlFor={htmlFor}
-      className="mb-2 block text-[11px] leading-[16.5px] font-extrabold tracking-[0.1em] text-white/60 uppercase"
-    >
+    <label htmlFor={htmlFor} className="mb-2 block text-[15px] leading-5 font-bold text-ink">
       {children}
-      {optional ? (
-        <span className="ml-1.5 font-semibold tracking-normal text-white/55 normal-case">(if applicable)</span>
-      ) : null}
+      {optional ? <span className="ml-1.5 font-medium text-slate">(if applicable)</span> : null}
     </label>
   );
 }

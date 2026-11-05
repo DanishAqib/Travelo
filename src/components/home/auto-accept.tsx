@@ -32,7 +32,7 @@ const modes = [
 
 export function AutoAccept() {
   return (
-    <section aria-labelledby="auto-accept-title" className="bg-white py-24 text-ink lg:py-28">
+    <section aria-labelledby="auto-accept-title" className="bg-mist py-16 text-ink sm:py-24 lg:py-28">
       <div className="container-site">
         <SectionIntro
           tone="light"
@@ -54,22 +54,22 @@ export function AutoAccept() {
               style={stagger(index)}
               className={cx(
                 "reveal lift flex flex-col rounded-3xl border p-6 sm:p-10",
-                mode.dark ? "border-maroon/27 bg-night-750 text-white" : "border-line bg-mist",
+                mode.dark ? "border-night-800 bg-night-800 text-white" : "border-line bg-white",
               )}
             >
               <div className="flex items-start justify-between gap-4 pb-7">
                 <span
                   className={cx(
                     "flex size-12 items-center justify-center rounded-2xl sm:size-16",
-                    mode.dark ? "bg-maroon text-white" : "bg-maroon/8 text-maroon",
+                    "bg-maroon text-white",
                   )}
                 >
                   {mode.dark ? <ZapIcon className="size-7" /> : <SlidersIcon className="size-[29px]" />}
                 </span>
                 <span
                   className={cx(
-                    "rounded-full px-3 py-1.5 text-[10px] leading-[15px] font-extrabold tracking-[0.05em] uppercase",
-                    mode.dark ? "border border-maroon/33 bg-maroon/19 text-pink" : "bg-maroon/7 text-maroon",
+                    "rounded-full px-3 py-1.5 text-[13px] leading-4 font-bold tracking-[0.04em] uppercase",
+                    mode.dark ? "bg-white text-maroon" : "bg-maroon text-white",
                   )}
                 >
                   {mode.badge}
@@ -78,34 +78,34 @@ export function AutoAccept() {
               <h3 className={cx("text-2xl leading-8 font-extrabold", mode.dark ? "text-white" : "text-ink-soft")}>
                 {mode.title}
               </h3>
-              <p className={cx("mt-1 text-sm leading-5 font-semibold", mode.dark ? "text-pink" : "text-maroon")}>
+              <p className={cx("mt-1 text-base leading-6 font-bold", mode.dark ? "text-white" : "text-maroon")}>
                 {mode.tagline}
               </p>
-              <p className={cx("mt-5 text-[15px] leading-[24.375px]", mode.dark ? "text-white/65" : "text-steel")}>
+              <p className={cx("mt-5 text-base leading-relaxed", mode.dark ? "text-white/90" : "text-slate")}>
                 {mode.body}
               </p>
               <CheckList
                 items={mode.items}
-                tone={mode.dark ? "maroon" : "soft"}
-                className={cx("mt-auto pt-8 text-sm leading-[22.75px]", mode.dark ? "text-white/60" : "text-slate")}
+                tone="maroon"
+                className={cx("mt-auto pt-8 text-[15px] leading-6 font-medium", mode.dark ? "text-white" : "text-ink")}
               />
             </article>
           ))}
         </div>
 
-        <div className="reveal mt-8 flex flex-col gap-6 rounded-3xl border border-white/7 bg-night-800 px-6 py-8 text-white sm:flex-row sm:items-center sm:justify-between sm:px-10">
+        <div className="reveal surface-maroon mt-8 flex flex-col gap-6 rounded-3xl px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-10">
           <div className="flex items-center gap-5">
-            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-maroon">
-              <ChevronsUpDownIcon className="size-[17px] text-white" />
+            <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-white">
+              <ChevronsUpDownIcon className="size-[17px] text-maroon" />
             </span>
             <div>
-              <p className="text-base leading-6 font-extrabold">Switch modes any time, on any journey</p>
-              <p className="mt-0.5 text-sm leading-5 text-white/60">
+              <p className="text-lg leading-6 font-extrabold">Switch modes any time, on any journey</p>
+              <p className="mt-1 text-[15px] leading-[22px] text-white">
                 Your preference is saved and can be changed instantly from the app settings.
               </p>
             </div>
           </div>
-          <DownloadAppButton className="self-start px-7 py-3.5 text-sm leading-5 sm:self-auto" />
+          <DownloadAppButton variant="white" className="self-start px-7 py-3.5 sm:self-auto" />
         </div>
       </div>
     </section>

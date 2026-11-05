@@ -46,7 +46,7 @@ const steps = [
 
 const qualities = ["Reliable", "Professional", "Customer-focused", "Committed to excellent service"];
 
-const card = "rounded-3xl border border-white/8 bg-night-700 p-6 sm:p-8";
+const card = "rounded-3xl border border-line bg-mist p-6 text-ink sm:p-8";
 
 export default function BecomeADriverPage() {
   return (
@@ -55,36 +55,42 @@ export default function BecomeADriverPage() {
         Drive with <Accent>Travelo</Accent>
       </PageTitle>
 
-      <div className="mx-auto mt-16 max-w-narrow px-5 sm:px-8">
+      <div>
         <Block>
           <BigHeading id="why-drive">Why drive with Travelo</BigHeading>
-          <ul className="mt-10 grid gap-4 sm:mt-14 sm:grid-cols-2">
+          <ul className="mt-8 grid gap-4 sm:mt-14 sm:grid-cols-2">
             {benefits.map((benefit, index) => (
               <li
                 key={benefit.title}
                 style={stagger(index % 2)}
-                className={cx("reveal", card, benefit.highlight && "surface-maroon border-brand/35 sm:col-span-2")}
+                className={cx("reveal", card, benefit.highlight && "border-maroon bg-maroon text-white sm:col-span-2")}
               >
                 {benefit.highlight ? (
-                  <span className="mb-3 inline-block rounded-full bg-brand px-2.5 py-1 text-[10px] font-extrabold tracking-[0.06em] text-night-900 uppercase">
+                  <span className="mb-3 inline-block rounded-full bg-white px-3 py-1 text-[13px] font-bold tracking-[0.04em] text-maroon uppercase">
                     Coming soon
                   </span>
                 ) : null}
                 <h3 className="text-xl leading-7 font-extrabold">{benefit.title}</h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-white/70">{benefit.text}</p>
+                <p className={cx("mt-2 text-base leading-relaxed", benefit.highlight ? "text-white" : "text-slate")}>
+                  {benefit.text}
+                </p>
               </li>
             ))}
           </ul>
         </Block>
 
-        <Block>
+        <Block tone="dark">
           <BigHeading id="how-it-works">How it works</BigHeading>
-          <ol className="mt-10 grid gap-4 sm:mt-14 md:grid-cols-3">
+          <ol className="mt-8 grid gap-4 sm:mt-14 md:grid-cols-3">
             {steps.map((step, index) => (
-              <li key={step.title} style={stagger(index)} className={cx("reveal", card)}>
+              <li
+                key={step.title}
+                style={stagger(index)}
+                className={cx("reveal", card, "border-white/15 bg-night-600 text-white")}
+              >
                 <span
                   aria-hidden="true"
-                  className="flex size-10 items-center justify-center rounded-xl bg-maroon text-base font-extrabold"
+                  className="flex size-10 items-center justify-center rounded-xl bg-maroon text-base font-extrabold text-white"
                 >
                   {index + 1}
                 </span>
@@ -92,7 +98,7 @@ export default function BecomeADriverPage() {
                   <span className="sr-only">Step {index + 1}: </span>
                   {step.title}
                 </h3>
-                <p className="mt-1.5 text-[15px] leading-relaxed text-white/70">{step.text}</p>
+                <p className="mt-1.5 text-base leading-relaxed text-white">{step.text}</p>
               </li>
             ))}
           </ol>
@@ -100,15 +106,15 @@ export default function BecomeADriverPage() {
 
         <Block>
           <BigHeading id="requirements">Requirements</BigHeading>
-          <div className="mt-10 grid gap-4 sm:mt-14 md:grid-cols-[3fr_2fr]">
+          <div className="mt-8 grid gap-4 sm:mt-14 md:grid-cols-[3fr_2fr]">
             <div className={card}>
               <h3 className="text-lg leading-7 font-extrabold">To drive with Travelo, you must:</h3>
               <ul className="mt-4 grid gap-3">
                 {requirements.map((item) => (
-                  <li key={item} className="flex items-start gap-3 text-[15px] leading-6 text-white/80">
+                  <li key={item} className="flex items-start gap-3 text-base leading-6 font-medium text-ink">
                     <span
                       aria-hidden="true"
-                      className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-maroon"
+                      className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-maroon text-white"
                     >
                       <CheckIcon className="size-3" />
                     </span>
@@ -116,19 +122,16 @@ export default function BecomeADriverPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm text-white/60">Requirements may vary depending on location.</p>
+              <p className="mt-4 text-[15px] text-slate">Requirements may vary depending on location.</p>
             </div>
             <div className={card}>
               <h3 className="text-lg leading-7 font-extrabold">Who can join?</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-white/70">
+              <p className="mt-2 text-base leading-relaxed text-slate">
                 Experienced professional drivers and people looking for a new opportunity who are:
               </p>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {qualities.map((quality) => (
-                  <li
-                    key={quality}
-                    className="rounded-full border border-brand/30 bg-maroon/20 px-3 py-1.5 text-sm font-semibold"
-                  >
+                  <li key={quality} className="rounded-full bg-maroon px-3 py-1.5 text-sm font-semibold text-white">
                     {quality}
                   </li>
                 ))}
@@ -139,19 +142,22 @@ export default function BecomeADriverPage() {
       </div>
 
       <ClosingCta
-        className="mt-24"
         heading={
           <>
-            <BigHeading id="ready-to-start">Ready to start?</BigHeading>
-            <p className="mt-5 max-w-[560px] text-lg leading-relaxed text-white/70">
+            <BigHeading id="ready-to-start" className="max-sm:text-center">
+              Ready to start?
+            </BigHeading>
+            <p className="mt-5 max-w-[560px] text-lg leading-relaxed font-medium text-white">
               Driver sign-ups open closer to launch. Register your interest and we will be in touch.
             </p>
           </>
         }
         action={
-          <div className="mt-10 flex flex-col items-center gap-3">
-            <Button href={mailtoWithDetails("drivers")}>Register your interest</Button>
-            <p className="text-sm text-white/60">{inboxes.drivers.address}</p>
+          <div className="mt-8 flex flex-col items-center gap-3">
+            <Button href={mailtoWithDetails("drivers")} variant="white">
+              Register your interest
+            </Button>
+            <p className="text-[15px] font-medium text-white">{inboxes.drivers.address}</p>
           </div>
         }
       />

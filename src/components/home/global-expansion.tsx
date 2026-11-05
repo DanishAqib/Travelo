@@ -1,5 +1,4 @@
-import Image from "next/image";
-
+import { RegionsMap } from "@/components/home/regions-map";
 import { Accent, SectionIntro, stagger } from "@/components/ui";
 
 const regions = [
@@ -41,37 +40,24 @@ export function GlobalExpansion() {
             </>
           }
           lead="Travelo is launching in all three countries at the same time, with the same bidding system for passengers and drivers."
-          leadClassName="text-white/60"
         />
 
-        <div className="reveal relative mx-auto mt-8 aspect-[620/282] w-full max-w-[720px] sm:mt-14">
-          <Image
-            src="/images/coverage-map.svg"
-            alt="Map highlighting the United Kingdom, Malta and Pakistan"
-            width={940}
-            height={536}
-            unoptimized
-            className="absolute top-1/2 left-1/2 w-[151.6%] max-w-none -translate-x-1/2 -translate-y-1/2"
-          />
-        </div>
+        <RegionsMap className="reveal -mx-5 mt-12 sm:mx-auto sm:mt-14 sm:max-w-[860px]" />
 
-        <ul className="mt-8 grid gap-3 sm:mt-14 sm:gap-6 md:grid-cols-3">
+        <ul className="mt-10 grid gap-3 sm:mt-12 sm:gap-4 md:grid-cols-3">
           {regions.map((region, index) => (
             <li
               key={region.name}
               style={stagger(index)}
-              className="reveal lift rounded-2xl border border-white/8 bg-night-650 p-5 sm:rounded-3xl sm:p-8"
+              className="reveal lift flex items-center gap-4 rounded-2xl border border-white/15 bg-night-600 p-4 sm:p-5"
             >
-              <div className="flex items-start justify-between">
-                <span aria-hidden="true" className="text-4xl leading-none sm:text-5xl">
-                  {region.flag}
-                </span>
-                <span className="rounded-full border border-maroon/25 bg-maroon/13 px-2.5 py-1 text-[10px] leading-[15px] font-extrabold tracking-[0.05em] text-pink uppercase">
-                  Coming soon
-                </span>
+              <span aria-hidden="true" className="text-4xl leading-none">
+                {region.flag}
+              </span>
+              <div>
+                <h3 className="text-lg leading-6 font-extrabold">{region.name}</h3>
+                <p className="mt-1 text-[15px] leading-snug font-medium text-white">{region.body}</p>
               </div>
-              <h3 className="mt-3 text-xl leading-7 font-extrabold sm:mt-5">{region.name}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-white/65 sm:mt-3">{region.body}</p>
             </li>
           ))}
         </ul>
