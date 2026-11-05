@@ -2,7 +2,7 @@ import { cacheLife } from "next/cache";
 import Link from "next/link";
 
 import { FacebookLogo, GlobeIcon, InstagramLogo, MailLineIcon, TikTokLogo } from "@/components/brand-icons";
-import { LogoMark } from "@/components/site-header";
+import { Logo } from "@/components/site-header";
 import { inboxes, mailtoWithDetails } from "@/lib/contact";
 import { footerColumns, site } from "@/lib/site";
 
@@ -24,10 +24,7 @@ export async function SiteFooter() {
       <div className="container-site">
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-[2fr_1fr_1fr]">
           <div className="col-span-2 sm:col-span-1">
-            <Link href="/" className="flex items-center gap-3">
-              <LogoMark />
-              <span className="text-base leading-6 font-extrabold tracking-[-0.025em]">{site.name}</span>
-            </Link>
+            <Logo className="w-fit" />
             <p className="mt-4 max-w-[349px] text-[15px] leading-relaxed text-white/90">
               The next-generation taxi and private hire platform, coming soon to the UK, Malta and Pakistan.
             </p>

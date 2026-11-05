@@ -1,25 +1,15 @@
+import Image from "next/image";
 import Link from "next/link";
 
 import { MobileMenu } from "@/components/mobile-menu";
 import { Button } from "@/components/ui";
 import { nav, site } from "@/lib/site";
 
-export function LogoMark({ className }: { className?: string }) {
+export function Logo({ className }: { className?: string }) {
   return (
-    <span
-      aria-hidden="true"
-      className={`flex size-9 items-center justify-center rounded-xl bg-maroon text-lg leading-7 font-extrabold text-white ${className ?? ""}`}
-    >
-      T
-    </span>
-  );
-}
-
-export function Logo() {
-  return (
-    <Link href="/" className="flex items-center gap-3">
-      <LogoMark />
-      <span className="text-base leading-6 font-extrabold tracking-[-0.025em] text-white">{site.name}</span>
+    <Link href="/" className={`block shrink-0 ${className ?? ""}`}>
+      {/* White lettering: only use on black surfaces. */}
+      <Image src="/images/logo.png" alt={site.name} width={900} height={296} priority className="h-12 w-auto" />
     </Link>
   );
 }
