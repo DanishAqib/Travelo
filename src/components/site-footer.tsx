@@ -8,6 +8,12 @@ import { footerColumns, site } from "@/lib/site";
 
 const socialIcons = { facebook: FacebookLogo, instagram: InstagramLogo, tiktok: TikTokLogo };
 
+const contacts = [
+  { label: "General enquiries", inbox: "info" },
+  { label: "Customer support", inbox: "support" },
+  { label: "Driver enquiries", inbox: "drivers" },
+] as const;
+
 const linkClass = "block py-2 text-[15px] leading-5 text-white transition-colors hover:underline sm:inline sm:py-0";
 
 async function currentYear() {
@@ -22,15 +28,13 @@ export async function SiteFooter() {
   return (
     <footer className="bg-night-950 pt-16 pb-8">
       <div className="container-site">
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-[2fr_1fr_1fr]">
-          <div className="col-span-2 sm:col-span-1">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[2fr_1fr_1fr_1fr]">
+          <div className="col-span-2 lg:col-span-1">
             <Logo className="w-fit" />
-            <p className="mt-4 max-w-[349px] text-[15px] leading-relaxed text-white/90">
-              The next-generation taxi and private hire platform, coming soon to the UK, Malta and Pakistan.
-            </p>
-            <p className="mt-3 text-[15px] leading-relaxed text-white/90">Based in {site.contact.location}</p>
+            <p className="mt-4 text-[15px] leading-relaxed font-medium text-white">Set your fare. Choose your ride.</p>
+            <p className="mt-1 text-[15px] leading-relaxed text-white/90">Based in {site.contact.location}</p>
             {profiles.length > 0 ? (
-              <ul className="flex gap-2.5 py-6" aria-label="Social media">
+              <ul className="flex gap-2.5 pt-5" aria-label="Social media">
                 {profiles.map((social) => {
                   const Icon = socialIcons[social.network];
                   return (
@@ -64,46 +68,52 @@ export async function SiteFooter() {
               </ul>
             </nav>
           ))}
+          <div className="hidden lg:block">
+            <h2 className="text-base leading-6 font-extrabold">Regions</h2>
+            <p className="mt-5 text-[15px] leading-5 text-white">{site.regions.join(" · ")}</p>
+            <ComingSoon className="mt-3" />
+          </div>
         </div>
 
-        <ul className="mt-16 grid gap-6 rounded-2xl border border-white/20 p-6 text-center sm:grid-cols-3">
-          <FooterContact icon={<MailLineIcon className="size-5" />} label="General enquiries">
-            <a href={mailtoWithDetails("info")} className="break-all hover:underline">
-              {inboxes.info.address}
-            </a>
-          </FooterContact>
-          <FooterContact icon={<MailLineIcon className="size-5" />} label="Customer support">
-            <a href={mailtoWithDetails("support")} className="break-all hover:underline">
-              {inboxes.support.address}
-            </a>
-          </FooterContact>
-          <FooterContact icon={<GlobeIcon className="size-5" />} label="Regions">
-            {site.regions.join(" · ")}
-          </FooterContact>
-        </ul>
-
-        <div className="mt-10 flex flex-col gap-4 border-t border-white/20 pt-8 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm leading-5 text-white/90">
-            © {year} {site.legalName}. All rights reserved.
-          </p>
-          <a
-            href={mailtoWithDetails("drivers")}
-            className="inline-block py-2 text-sm leading-5 text-white/90 hover:underline sm:py-0"
-          >
-            Driver enquiries: {inboxes.drivers.address}
-          </a>
+        <div className="mt-12 rounded-2xl border border-white/20 p-4 sm:p-5 lg:mt-14 lg:px-2 lg:py-6">
+          <ul className="flex flex-col gap-5 lg:grid lg:grid-cols-3 lg:gap-0 lg:divide-x lg:divide-white/20">
+            {contacts.map(({ label, inbox }) => (
+              <li key={inbox} className="flex items-center gap-3 sm:gap-4 lg:flex-col lg:gap-1.5 lg:px-4 lg:text-center">
+                <MailLineIcon className="size-5 shrink-0 text-white" />
+                <div className="min-w-0">
+                  <p className="text-[13px] leading-5 font-bold tracking-[0.04em] text-white/90 uppercase">{label}</p>
+                  <a
+                    href={mailtoWithDetails(inbox)}
+                    className="block text-[15px] leading-6 font-semibold wrap-anywhere text-white hover:underline max-[359px]:text-sm"
+                  >
+                    {inboxes[inbox].address}
+                  </a>
+                </div>
+              </li>
+            ))}
+          </ul>
+          <div className="mt-5 flex flex-col items-center border-t border-white/20 pt-5 text-center lg:hidden">
+            <GlobeIcon className="size-5 text-white" />
+            <h2 className="mt-2 text-[13px] leading-5 font-bold tracking-[0.04em] text-white/90 uppercase">Regions</h2>
+            <p className="mt-1 text-[15px] leading-6 font-semibold text-white">{site.regions.join(" · ")}</p>
+            <ComingSoon className="mt-3" />
+          </div>
         </div>
+
+        <p className="mt-10 border-t border-white/20 pt-8 text-sm leading-5 text-white/90">
+          © {year} {site.legalName}. All rights reserved.
+        </p>
       </div>
     </footer>
   );
 }
 
-function FooterContact({ icon, label, children }: { icon: React.ReactNode; label: string; children: React.ReactNode }) {
+function ComingSoon({ className }: { className?: string }) {
   return (
-    <li className="flex flex-col items-center">
-      <span className="flex h-7 items-center text-white">{icon}</span>
-      <p className="mt-1.5 text-[13px] leading-5 font-bold tracking-[0.04em] text-white/90 uppercase">{label}</p>
-      <p className="mt-1 text-[15px] leading-5 font-semibold text-white">{children}</p>
-    </li>
+    <p
+      className={`w-fit rounded-full border border-white/70 px-3 py-0.5 text-[13px] leading-5 font-semibold text-white ${className ?? ""}`}
+    >
+      Coming Soon
+    </p>
   );
 }
