@@ -1,6 +1,7 @@
 "use server";
 
 import { headers } from "next/headers";
+import nodemailer from "nodemailer";
 import { z } from "zod";
 
 import { countries, enquiryTypes, inboxes } from "@/lib/contact";
@@ -33,6 +34,10 @@ const schema = z.object({
     .min(10, "Please add a little more detail.")
     .max(5000, "Please keep it under 5,000 characters."),
 });
+
+// Namecheap Private Email. Enquiries are sent from this mailbox, with replies going to the visitor.
+const SMTP_HOST = "mail.privateemail.com";
+const SMTP_USER = inboxes.info.address;
 
 // Best-effort, per-instance throttle: 5 submissions per IP per 10 minutes.
 const WINDOW_MS = 10 * 60 * 1000;
@@ -87,10 +92,9 @@ export async function sendEnquiry(previous: ContactState, formData: FormData): P
     };
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const from = process.env.CONTACT_FROM_EMAIL;
-  if (!apiKey || !from) {
-    console.error("Contact form is not configured: set RESEND_API_KEY and CONTACT_FROM_EMAIL.");
+  const password = process.env.SMTP_PASSWORD;
+  if (!password) {
+    console.error("Contact form is not configured: set SMTP_PASSWORD.");
     return {
       status: "error",
       message: `Our contact form is temporarily unavailable. Please email ${inbox.address} and include your country and booking reference.`,
@@ -115,13 +119,22 @@ export async function sendEnquiry(previous: ContactState, formData: FormData): P
   ].join("\n");
 
   try {
-    const response = await fetch("https://api.resend.com/emails", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from, to: [inbox.address], reply_to: data.email, subject, text }),
-      signal: AbortSignal.timeout(10_000),
-    });
-    if (!response.ok) throw new Error(`Resend responded ${response.status}`);
+    await nodemailer
+      .createTransport({
+        host: SMTP_HOST,
+        port: 465,
+        secure: true,
+        auth: { user: SMTP_USER, pass: password },
+        connectionTimeout: 10_000,
+        socketTimeout: 10_000,
+      })
+      .sendMail({
+        from: `"Travelo Website" <${SMTP_USER}>`,
+        to: inbox.address,
+        replyTo: data.email,
+        subject,
+        text,
+      });
   } catch (error) {
     console.error("Contact form delivery failed", error);
     return {
