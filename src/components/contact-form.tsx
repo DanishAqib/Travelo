@@ -16,7 +16,7 @@ export function ContactForm() {
   const id = useId();
   const values = state.values ?? {};
 
-  if (state.status === "success" && state.message) {
+  if (state.status === "success") {
     return (
       <div role="status" className="rounded-2xl border border-go bg-white p-8 text-center">
         <p className="text-lg font-extrabold">Message sent</p>
@@ -123,10 +123,10 @@ export function ContactForm() {
         {error("message")}
       </div>
 
-      {/* Honeypot for bots; hidden from people and assistive technology. */}
+      {/* Honeypot for bots; hidden from people and assistive technology, and named so autofill skips it. */}
       <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
-        <label htmlFor={`${id}-company-website`}>Company website</label>
-        <input id={`${id}-company-website`} name="company_website" tabIndex={-1} autoComplete="off" />
+        <label htmlFor={`${id}-hp`}>Leave this empty</label>
+        <input id={`${id}-hp`} name="hp_field" tabIndex={-1} autoComplete="off" data-1p-ignore data-lpignore="true" />
       </div>
 
       <div className="flex flex-col gap-4 sm:col-span-2 sm:flex-row sm:items-center sm:justify-between">

@@ -64,8 +64,8 @@ export async function sendEnquiry(previous: ContactState, formData: FormData): P
     message: String(formData.get("message") ?? ""),
   };
 
-  // Honeypot: real visitors never see or fill this field.
-  if (formData.get("company_website")) return { status: "success" };
+  // Honeypot: bots fill it, but so can a phone's autofill, so flag the enquiry instead of dropping it.
+  const suspicious = Boolean(formData.get("hp_field"));
 
   const parsed = schema.safeParse(raw);
   if (!parsed.success) {
@@ -104,7 +104,7 @@ export async function sendEnquiry(previous: ContactState, formData: FormData): P
   }
 
   const subject = headerSafe(
-    `[${data.country}] ${type.label}${data.reference ? ` – Ref ${data.reference}` : ""} – ${data.name}`,
+    `${suspicious ? "[Possible spam] " : ""}[${data.country}] ${type.label}${data.reference ? ` – Ref ${data.reference}` : ""} – ${data.name}`,
   );
   const text = [
     `Name: ${data.name}`,
@@ -144,6 +144,8 @@ export async function sendEnquiry(previous: ContactState, formData: FormData): P
       attempt,
     };
   }
+
+  console.info(`Contact enquiry delivered to ${inbox.address}`);
 
   return {
     status: "success",
